@@ -591,8 +591,8 @@ function TeachingEditor({ onOpenStudy, preparationId, findings: initialFindings,
       )}
       {/* A.4.3: the session's title and one quiet "…"; everything else is on request. */}
       <header className="flex flex-col gap-1">
-        <div className="flex items-start gap-1">
-          <div className="min-w-0 flex-1 pt-1">
+        <div className="flex flex-wrap items-start gap-1">
+          <div className="min-w-0 flex-[1_1_12rem] pt-1">
             <TeachingField
               saveKey={`teaching:${prep.id}:title`} key={`title-${prep.id}`}
               label={t("studies.teaching.titleLabel")}
@@ -611,31 +611,32 @@ function TeachingEditor({ onOpenStudy, preparationId, findings: initialFindings,
               assistant={null}
             />
           </div>
-          {/* What the teaching becomes stays one quiet icon away (named "Materials" for everyone). */}
-          <ActionMenu
-            label={t("studies.teaching.materials.open")}
-            buttonId={`materials-${prep.id}`}
-            className="mt-1 shrink-0"
-            trigger={
-              <span className="inline-flex items-center gap-1 text-text-muted" title={t("studies.teaching.materials.open")}>
-                <FolderOpen className="size-5" aria-hidden="true" />
-                <span className="sr-only">{t("studies.teaching.materials.open")}</span>
-              </span>
-            }
-            actions={materialActions}
-          />
-          <button
-            ref={optionsToggle}
-            type="button"
-            aria-expanded={optionsOpen}
-            aria-controls={`teaching-options-${prep.id}`}
-            aria-label={t("studies.teaching.options")}
-            title={t("studies.teaching.options")}
-            onClick={() => setOptionsOpen(!optionsOpen)}
-            className="mt-1 inline-flex size-11 shrink-0 items-center justify-center rounded-aw text-text-muted hover:bg-hover hover:text-text-strong aria-expanded:bg-selected"
-          >
-            <MoreHorizontal className="size-5" aria-hidden="true" />
-          </button>
+          <div className="ml-auto flex shrink-0 items-start gap-1">
+            <ActionMenu
+              label={t("studies.teaching.materials.open")}
+              buttonId={`materials-${prep.id}`}
+              className="mt-1 shrink-0"
+              trigger={
+                <span className="inline-flex items-center gap-1.5">
+                  <FolderOpen className="size-4 shrink-0" aria-hidden="true" />
+                  {t("studies.teaching.materials.open")}
+                </span>
+              }
+              actions={materialActions}
+            />
+            <button
+              ref={optionsToggle}
+              type="button"
+              aria-expanded={optionsOpen}
+              aria-controls={`teaching-options-${prep.id}`}
+              aria-label={t("studies.teaching.options")}
+              title={t("studies.teaching.options")}
+              onClick={() => setOptionsOpen(!optionsOpen)}
+              className="mt-1 inline-flex size-11 shrink-0 items-center justify-center rounded-aw text-text-muted hover:bg-hover hover:text-text-strong aria-expanded:bg-selected"
+            >
+              <MoreHorizontal className="size-5" aria-hidden="true" />
+            </button>
+          </div>
         </div>
         {optionsOpen && (
           <div

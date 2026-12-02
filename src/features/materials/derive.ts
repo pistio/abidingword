@@ -145,6 +145,17 @@ function visiblePassages(prep: TeachingPreparation, includePrivate: boolean): Te
   ) };
 }
 
+/** Read only Scripture this particular material can quote, in its existing order. */
+export function materialScriptureReferences(
+  kind: MaterialDocument["kind"], prep: TeachingPreparation, options: MaterialOptions,
+): string[] {
+  const includePrivate = (kind === "questions" && options.leader === true)
+    || (kind === "manuscript" && options.includeNotes === true);
+  return [...new Set(visiblePassages(prep, includePrivate).passages
+    .filter((p) => p.pointId === null)
+    .map((p) => p.reference.canonical))];
+}
+
 const has = (text: string | null | undefined): text is string => !!text && text.trim().length > 0;
 const trim = (text: string) => text.trim();
 

@@ -12,7 +12,7 @@ import { fileName } from "@/features/presentation/labels";
 import type { TeachingPreparation } from "@/types/teaching";
 import { useScripture } from "@/features/scripture/ScriptureContext";
 import type { MaterialScripture } from "@/types/scripture";
-import { DEFAULT_OPTIONS, derive, outputName, toMarkdown, type Block, type MaterialDocument, type MaterialOptions } from "./derive";
+import { DEFAULT_OPTIONS, derive, materialScriptureReferences, outputName, toMarkdown, type Block, type MaterialDocument, type MaterialOptions } from "./derive";
 
 type Kind = MaterialDocument["kind"];
 
@@ -44,7 +44,8 @@ export function MaterialView({ kind, preparation, onBack }: { kind: Kind; prepar
   // The passage's text (v0.18.8), when asked for: read from the Bible chosen in the Scripture
   // pane, and only from it. While it is read, or if it cannot be, the material keeps the reference.
   const { translation } = useScripture();
-  const references = useMemo(() => preparation.passages.filter((p) => p.pointId === null).map((p) => p.reference.canonical), [preparation.passages]);
+  const { leader, includeNotes } = options;
+  const references = useMemo(() => materialScriptureReferences(kind, preparation, { leader, includeNotes }), [kind, preparation, leader, includeNotes]);
   const [scripture, setScripture] = useState<{ key: string; text: MaterialScripture | null; error: string | null } | null>(null);
   const wanted = options.includePassage && translation && references.length > 0 ? `${translation.id}|${references.join(",")}` : null;
   useEffect(() => {

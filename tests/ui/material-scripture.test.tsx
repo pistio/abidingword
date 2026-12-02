@@ -1,5 +1,5 @@
 import { screen, waitFor, within } from "@testing-library/react";
-import { beforeEach, describe, expect, it } from "vitest";
+import { beforeEach, describe, expect, it, vi } from "vitest";
 import i18n from "@/i18n";
 import { ApiError } from "@/lib/api";
 import { derive, toMarkdown } from "@/features/materials/derive";
@@ -97,6 +97,59 @@ describe("Include Bible passage, on screen", () => {
     // Turned off again: only the reference.
     await user.click(within(pane()).getByRole("checkbox", { name: "Include Bible passage (FXA)" }));
     expect(page).not.toHaveTextContent("Fixture alpha");
+  });
+});
+
+describe("Scripture choices in a participant handout", () => {
+  it.each([false, true])("reads only eligible references, with shared Scripture = %s", async (shared) => {
+    const api = createMemoryApi();
+    const bible = api.installFixtureBible("FXA", "alpha");
+    api.state.settings.scriptureTranslationId = bible.id;
+    const project = await api.projectCreate({ workspaceId: api.state.workspace.id, title: "John" });
+    const { study } = await api.studyCreate({ projectId: project.id, title: "Abiding" });
+    const teaching = await api.teachingCreate({
+      studyId: study.id, title: "Vine group", kind: "bible_study", templateVersion: 2,
+      blocks: [
+        { blockType: "qa", title: "What do you notice?", participantFacing: true },
+        { blockType: "scripture", title: "Shared reading", participantFacing: true },
+        { blockType: "scripture", title: "Private reading", participantFacing: false },
+      ],
+    });
+    if (shared) {
+      await api.teachingPassageAdd({ preparationId: teaching.id, blockId: teaching.blocks![1]!.id, reference: "JHN.15.1" });
+    }
+    await api.teachingPassageAdd({ preparationId: teaching.id, blockId: teaching.blocks![2]!.id, reference: "JHN.15.2" });
+    const read = vi.spyOn(api, "materialScripture");
+    const { user } = await renderApp(api);
+    await user.click(within(await screen.findByRole("list", { name: "Studies" })).getByRole("button", { name: /Abiding/ }));
+    const pane = within(screen.getByRole("main", { name: "Study" }));
+    await user.click(await pane.findByRole("button", { name: "Bible Teaching" }));
+    const materials = await pane.findByRole("button", { name: "Materials" });
+    expect(within(materials).getByText("Materials")).not.toHaveClass("sr-only");
+    await user.click(materials);
+    await user.click(pane.getByRole("menuitem", { name: "Question sheet" }));
+    const preview = await pane.findByRole("article", { name: /preview/i });
+    const include = () => pane.queryByRole("checkbox", { name: "Include Bible passage (FXA)" });
+    if (shared) {
+      await user.click(include()!);
+      await waitFor(() => expect(preview).toHaveTextContent("Fixture alpha JHN 15:1"));
+      expect(read).toHaveBeenLastCalledWith({ translationId: bible.id, references: ["JHN.15.1"] });
+    } else {
+      expect(include()).not.toBeInTheDocument();
+      expect(read).not.toHaveBeenCalled();
+    }
+    expect(preview).not.toHaveTextContent("John 15:2");
+
+    const leader = pane.getByRole("checkbox", { name: /Leader.s version/ });
+    await user.click(leader);
+    if (!shared) await user.click(include()!);
+    await waitFor(() => expect(preview).toHaveTextContent("Fixture alpha JHN 15:2"));
+    expect(read).toHaveBeenLastCalledWith({ translationId: bible.id, references: shared ? ["JHN.15.1", "JHN.15.2"] : ["JHN.15.2"] });
+
+    await user.click(leader);
+    expect(preview).not.toHaveTextContent("John 15:2");
+    await user.click(pane.getByRole("button", { name: "Back to the teaching" }));
+    await waitFor(() => expect(pane.getByRole("button", { name: "Materials" })).toHaveFocus());
   });
 });
 
