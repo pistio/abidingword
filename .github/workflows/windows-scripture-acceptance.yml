@@ -1,22 +1,22 @@
-name: Windows productive-use acceptance
+name: Abiding Word Windows release candidate
 
 # The draft branch can carry this file without running it. Push to the build
 # branch with the approval commit message only after explicit owner approval.
 on:
   push:
     branches:
-      - build/aw9-windows-acceptance-20261127
+      - build/aw9-normal-release-candidate-20261202
 
 permissions:
   contents: read
 
 jobs:
   acceptance:
-    if: github.event_name == 'push' && github.event.head_commit.message == 'Build approved Abiding Word 9 Windows acceptance candidate'
+    if: github.event_name == 'push' && github.event.head_commit.message == 'Build approved Abiding Word normal Windows release candidate'
     runs-on: windows-2025
     timeout-minutes: 90
     env:
-      SOURCE_SHA: db3228f6c67af28d9d88dfea4e71064c229a9e49
+      SOURCE_SHA: ed8aa2f1d1cc7211d9c483afb7902915bb004956
       CARGO_PROFILE_RELEASE_DEBUG: "0"
       CARGO_INCREMENTAL: "0"
       VITE_SELECTION_SPIKE: ""
@@ -39,16 +39,15 @@ jobs:
           targets: x86_64-pc-windows-msvc
       - name: Build and attest the unsigned acceptance installer
         run: |
-          ./scripts/windows/Build-ScriptureAcceptance.ps1 -Approved -SourceSha $env:SOURCE_SHA -OutputDirectory "$env:RUNNER_TEMP/scripture-acceptance"
+          ./scripts/windows/Build-ScriptureAcceptance.ps1 -Approved -ReleaseCandidate -SourceSha $env:SOURCE_SHA -OutputDirectory "$env:RUNNER_TEMP/scripture-acceptance"
       - name: Store the installer and smoke-test inputs
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
-          name: Abiding-Word-Scripture-Acceptance-${{ env.SOURCE_SHA }}-Windows-x64
+          name: Abiding-Word-Release-Candidate-${{ env.SOURCE_SHA }}-Windows-x64
           path: |
             ${{ runner.temp }}/scripture-acceptance/*-setup.exe
             ${{ runner.temp }}/scripture-acceptance/*.json
             ${{ runner.temp }}/scripture-acceptance/*.txt
-            ${{ runner.temp }}/scripture-acceptance/*.mjs
-            ${{ runner.temp }}/scripture-acceptance/ScriptureAcceptance.md
+            ${{ runner.temp }}/scripture-acceptance/ReleaseCandidate.md
           if-no-files-found: error
           retention-days: 14
