@@ -109,9 +109,9 @@ ordinary unsigned installers for every platform.
 ## Channel layout
 
 Update files are hosted in a **public** GitHub repository (`updatesRepository`
-in `src-tauri/updater/test-channel.json`). This source repository is
-private, and an installed app cannot authenticate to a private repository, so
-update files cannot be served from it.
+in `src-tauri/updater/test-channel.json`). This is separate from the source
+repository. The test channel uses a public endpoint so installed apps do not
+need GitHub credentials.
 
 - Each publish creates a **pre-release** `test-v<version>` holding
   `Abiding-Word_<version>_x64-setup.exe` and its `.sig`.
@@ -134,15 +134,11 @@ Test builds are `X.Y.Z-dev.N`, for example `0.5.0-dev.14`.
 
 - **N is the run number of the *Publish Windows test update* workflow**
   (`github.run_number`). It is assigned once per run, only ever increases and is
-  shared by automatic and manual runs of that workflow, so each publish is
-  newer than the last; runs that publish nothing only leave gaps. Git commit
+  used for manual runs of that workflow. Runs that publish nothing leave gaps. Git commit
   hashes are never part of the comparison (the source commit is recorded in the
   release notes of `test-v<version>`).
-- The **base** (`X.Y.Z`): automatic runs use `DEFAULT_BASE_VERSION` (set at the
-  top of the workflow, currently `0.5.0`) unless the published test build has a
-  higher base, which is then kept (`scripts/updater.mjs choose-version`). A
-  manual run uses the base typed into the input. To move to a new base, run the
-  workflow by hand once with it, and raise `DEFAULT_BASE_VERSION` in a commit.
+- The **base** (`X.Y.Z`) comes from the approved manual workflow input
+  (default `0.5.0`). Choose it with the owner before starting the run.
 - Re-running a failed run keeps its run number, so it publishes the same
   version. SemVer compares `dev.9 < dev.10` numerically and any
   `X.Y.Z-dev.N` below `X.Y.Z`.
@@ -184,14 +180,10 @@ Nothing in this repository can do these steps for you.
    - `TAURI_SIGNING_PRIVATE_KEY_PASSWORD` — its password (omit only if none)
    - `UPDATES_REPO_TOKEN` — a fine-grained personal access token limited to
      the updates repository with *Contents: read and write*
-5. **Bootstrap**: the first installation needs a published build. Merge to
-   `main` (or run *Publish Windows test update* by hand), then install the
-   resulting `…_x64-setup.exe` (from the updates repository's release) on the
-   Windows laptop. That installation is the one that later updates itself;
-   every later green `main` is offered to it automatically.
-
-(If this source repository is ever made public, the same repository can host
-the files; set `updatesRepository` to it and use the built-in token.)
+5. **Bootstrap**: a person who deliberately wants the Development/Test channel
+   installs its first signed build from an approved manually published release.
+   Later approved test-channel versions are offered by that installation’s
+   updater. Do not use this route to install an unsigned acceptance candidate.
 
 ## Manual acceptance on Windows
 
