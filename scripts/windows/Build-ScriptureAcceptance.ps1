@@ -3,12 +3,16 @@
 param(
     [Parameter(Mandatory)][ValidatePattern('^[a-f0-9]{40}$')][string]$SourceSha,
     [Parameter(Mandatory)][string]$OutputDirectory,
-    [switch]$Approved
+    [switch]$Approved,
+    [switch]$ReleaseCandidate
 )
 $ErrorActionPreference = 'Stop'
 $PSNativeCommandUseErrorActionPreference = $true
 if (!$Approved -or !$IsWindows -or [System.Runtime.InteropServices.RuntimeInformation]::OSArchitecture -ne 'X64') {
     throw 'This build requires explicit approval and Windows x64.'
+}
+if ($ReleaseCandidate -and ($env:GITHUB_ACTIONS -ne 'true' -or $env:RUNNER_ENVIRONMENT -ne 'github-hosted')) {
+    throw 'The release candidate install/reopen check must run on a disposable GitHub-hosted runner.'
 }
 $OutputDirectory = [IO.Path]::GetFullPath($OutputDirectory)
 if (Test-Path -LiteralPath $OutputDirectory) { throw 'Use a new output directory.' }
@@ -37,20 +41,25 @@ try {
     assert.ok(!config.bundle.windows?.signCommand);
 '@ | node --input-type=module - $evidence
     $overlay = Join-Path $OutputDirectory 'acceptance.conf.json'
-    @{
-        productName = 'Abiding Word Scripture Acceptance'
-        mainBinaryName = 'abiding-word-scripture-acceptance'
-        identifier = 'app.abidingword.scripture.acceptance'
-        app = @{ windows = @(@{
-            title = 'Abiding Word Scripture Acceptance'
-            width = 1280; height = 800; minWidth = 640; minHeight = 520
-            center = $true; backgroundColor = '#f6f1e6'
-        }) }
-        bundle = @{
-            createUpdaterArtifacts = $false
-            windows = @{ nsis = @{ installMode = 'currentUser' } }
-        }
-    } | ConvertTo-Json -Depth 8 | Set-Content -LiteralPath $overlay -Encoding utf8NoBOM
+    if ($ReleaseCandidate) {
+        @{ bundle = @{ windows = @{ nsis = @{ installMode = 'currentUser' } } } } |
+            ConvertTo-Json -Depth 8 | Set-Content -LiteralPath $overlay -Encoding utf8NoBOM
+    } else {
+        @{
+            productName = 'Abiding Word Scripture Acceptance'
+            mainBinaryName = 'abiding-word-scripture-acceptance'
+            identifier = 'app.abidingword.scripture.acceptance'
+            app = @{ windows = @(@{
+                title = 'Abiding Word Scripture Acceptance'
+                width = 1280; height = 800; minWidth = 640; minHeight = 520
+                center = $true; backgroundColor = '#f6f1e6'
+            }) }
+            bundle = @{
+                createUpdaterArtifacts = $false
+                windows = @{ nsis = @{ installMode = 'currentUser' } }
+            }
+        } | ConvertTo-Json -Depth 8 | Set-Content -LiteralPath $overlay -Encoding utf8NoBOM
+    }
     $env:CARGO_TARGET_DIR = Join-Path $OutputDirectory 'cargo-target'
     $env:ABIDING_WORD_ACCEPTANCE_BUILD = $null
     @(
@@ -65,6 +74,7 @@ try {
     ) | Set-Content (Join-Path $OutputDirectory 'build-environment.txt')
     npm ci
     npm run release:resources
+    if ($ReleaseCandidate) { npm audit --omit=dev --audit-level=high }
     npm run build
     # Exercise the native Windows code before packaging this exact source.
     # These checks run only as part of the separately approved build above.
@@ -74,20 +84,26 @@ try {
     try {
         cargo test --locked --lib portability::restore_journal::tests -- --nocapture 2>&1 | Tee-Object -FilePath (Join-Path $OutputDirectory 'windows-restore-tests.txt')
         cargo test --locked --lib scripture::pdf_worker -- --nocapture 2>&1 | Tee-Object -FilePath (Join-Path $OutputDirectory 'windows-pdf-worker-tests.txt')
-        cargo test --locked --test recognition_journey --test bible_text_copy --test bible_import_fidelity --test usfm_fidelity --test word_annotations --test portability --test daily_snapshot_recovery 2>&1 | Tee-Object -FilePath (Join-Path $OutputDirectory 'windows-journey-tests.txt')
+        cargo test --locked --test recognition_journey --test bible_text_copy --test bible_import_fidelity --test usfm_fidelity --test word_annotations --test portability --test daily_snapshot_recovery --test material_docx --test material_scripture 2>&1 | Tee-Object -FilePath (Join-Path $OutputDirectory 'windows-journey-tests.txt')
     } finally {
         Pop-Location
     }
-    $env:ABIDING_WORD_ACCEPTANCE_BUILD = 'scripture'
+    if (!$ReleaseCandidate) { $env:ABIDING_WORD_ACCEPTANCE_BUILD = 'scripture' }
     npx --no-install tauri build --target x86_64-pc-windows-msvc --bundles nsis --config $overlay --no-sign --ci -- --locked
     $built = Join-Path $env:CARGO_TARGET_DIR 'x86_64-pc-windows-msvc/release'
     $installers = @(Get-ChildItem (Join-Path $built 'bundle/nsis/*-setup.exe') -File)
     if ($installers.Count -ne 1 -or $installers[0].Length -eq 0) { throw 'Expected exactly one nonempty NSIS package.' }
-    $installedBinary = Join-Path $built 'abiding-word-scripture-acceptance.exe'
-    $installer = Join-Path $OutputDirectory "Abiding-Word-Scripture-Acceptance-$SourceSha-x64-setup.exe"
+    $appExe = if ($ReleaseCandidate) { 'abiding-word.exe' } else { 'abiding-word-scripture-acceptance.exe' }
+    $appIdentifier = if ($ReleaseCandidate) { 'app.abidingword.desktop' } else { 'app.abidingword.scripture.acceptance' }
+    $packageName = if ($ReleaseCandidate) { 'Abiding-Word-Candidate' } else { 'Abiding-Word-Scripture-Acceptance' }
+    $installedBinary = Join-Path $built $appExe
+    $installer = Join-Path $OutputDirectory "$packageName-$SourceSha-x64-setup.exe"
     Copy-Item -LiteralPath $installers[0].FullName -Destination $installer
     foreach ($binary in @($installer, $installedBinary)) {
         if ((Get-AuthenticodeSignature -LiteralPath $binary).Status -ne 'NotSigned') { throw 'Expected unsigned acceptance binaries.' }
+    }
+    if ($ReleaseCandidate) {
+        & (Join-Path $PSScriptRoot 'Test-ReleaseCandidateInstall.ps1') -Installer $installer -BuiltExe $installedBinary -OutputDirectory $OutputDirectory
     }
     @{
         sourceSha = $SourceSha
@@ -95,13 +111,19 @@ try {
         installerSha256 = (Get-FileHash -LiteralPath $installer).Hash.ToLowerInvariant()
         executable = Split-Path -Leaf $installedBinary
         executableSha256 = (Get-FileHash -LiteralPath $installedBinary).Hash.ToLowerInvariant()
-        identifier = 'app.abidingword.scripture.acceptance'
+        identifier = $appIdentifier
+        normalStartMenuApp = [bool]$ReleaseCandidate
+        cleanInstallSmoke = if ($ReleaseCandidate) { 'windows-install-smoke.json' } else { $null }
         architecture = 'x86_64-pc-windows-msvc'
         updater = $false
         nativeTestLogs = @('windows-restore-tests.txt', 'windows-pdf-worker-tests.txt', 'windows-journey-tests.txt')
     } | ConvertTo-Json | Set-Content (Join-Path $OutputDirectory 'acceptance-build.json')
-    foreach ($name in @('Launch-ScriptureAcceptance.mjs', 'Test-ScriptureAcceptance.mjs', 'scripture-acceptance-fixtures.mjs', 'original-epub-fixture.mjs', 'ScriptureAcceptance.md')) {
-        Copy-Item -LiteralPath (Join-Path $PSScriptRoot $name) -Destination $OutputDirectory
+    if ($ReleaseCandidate) {
+        Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'ReleaseCandidate.md') -Destination $OutputDirectory
+    } else {
+        foreach ($name in @('Launch-ScriptureAcceptance.mjs', 'Test-ScriptureAcceptance.mjs', 'scripture-acceptance-fixtures.mjs', 'original-epub-fixture.mjs', 'ScriptureAcceptance.md')) {
+            Copy-Item -LiteralPath (Join-Path $PSScriptRoot $name) -Destination $OutputDirectory
+        }
     }
 } finally {
     $env:ABIDING_WORD_ACCEPTANCE_BUILD = $priorMode

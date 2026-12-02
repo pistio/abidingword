@@ -7,19 +7,10 @@ Windows is the primary visual and manual acceptance platform. To avoid
 downloading and running an installer for every iteration, an installed
 **test build** can update itself to a newer, **signed** test build.
 
-**Every successful update to `main` automatically publishes a signed
-Development/Test Windows update.** Whenever the normal *CI* workflow passes
-for a commit on `main`, that exact commit is built, signed and published, so
-the installed Windows test build can normally update to the latest green
-`main`. Feature branches, pull requests and failed CI runs never publish, and
-this is **never** a stable release. The manual *Publish Windows test update*
-button remains for recovery.
-
-> **Completion rule (for people and for Claude sessions).** Do not finish a
-> merge or milestone task without checking that the updater channel contains
-> that green `main` commit: report the merged `main` SHA, the `main` CI
-> result, the *Publish Windows test update* run result, the published dev
-> version and whether `test-channel/latest.json` points to it.
+**Test-channel publication is manual and requires owner approval.** Passing CI,
+a merge to `main`, or creating a review branch does not publish an update.
+The normal unsigned acceptance candidate and the signed Development/Test
+updater are separate paths. Neither is a stable release.
 
 Linux/WebKitGTK (Chromebook) remains supported and is checked at selected
 checkpoints; it is not part of this channel and is not needed for every
@@ -78,47 +69,20 @@ artifact and `.sig` file.
 
 ### Workflow: `publish-windows-test-update.yml`
 
-Two ways to start it:
+Start this workflow only with an explicit owner approval to publish that
+exact source and target version. In GitHub Actions, select **Publish Windows
+test update** and run it from the approved ref. The workflow is
+`workflow_dispatch` only; pushes, pull requests and CI cannot start it.
 
-1. **Automatically**: `workflow_run` on the *CI* workflow, `types: [completed]`,
-   `branches: [main]`. Nothing else triggers it.
-2. **By hand** (`workflow_dispatch`): Actions → *Publish Windows test update* →
-   Run workflow, with a base version and optional notes. Use it to retry a
-   failed publish or to publish a chosen ref.
+| Job | Verification and purpose |
+|---|---|
+| `gate` | Selects the manually dispatched commit. |
+| `build` | Builds that exact source with the updater configuration, without signing secrets. |
+| `publish` | Signs and publishes only through the protected `windows-test-updates` environment; checks version order and verifies the uploaded files. |
 
-Three jobs:
-
-| Job | Secrets | Does |
-|---|---|---|
-| `gate` | none | automatic runs: confirms the CI run succeeded, was a **push** to **`main`** of this repository, and that its commit is still the newest on `main`; outputs the exact SHA |
-| `build` | none | checks out that SHA → version → NSIS installer built with the updater overlay → artifact |
-| `publish` (environment `windows-test-updates`) | signing key, updates-repo token | checks out the same SHA, signs the installer, writes `latest.json`, checks it is newer, re-confirms the SHA is still the newest `main` commit, publishes, then confirms the upload through GitHub's API |
-
-Signing secrets are only passed to the single signing step; the token only to
-the publishing step. No step sees both.
-
-**Why feature branches and pull requests cannot reach the secrets.** A
-`workflow_run` workflow always runs from the **default branch's** copy of the
-file, so a branch or pull request cannot change what runs. It is started only
-by a *CI* run that **succeeded**, whose event is **`push`**, on branch
-**`main`**, of **this** repository (`head_repository.full_name`); a fork's pull
-request is `event: pull_request` and is refused even from a branch named
-`main`. The workflow never checks out pull-request code: it checks out only the
-commit SHA that passed CI on `main`. Values taken from the triggering run reach
-scripts only through `env:`, never by interpolation into a shell command. The
-build job holds no secrets, and the `windows-test-updates` environment holds
-them for the publish job alone. The `windows-test-updates` environment must
-allow the **`main`** branch (Settings → Environments → *Deployment branches*);
-if it does not, the publish job fails with GitHub's environment message.
-
-**Exactness and ordering.** The commit published is
-`github.event.workflow_run.head_sha`: the one CI passed on. CI cancels an
-older run of the same branch when a newer push arrives, so only commits whose
-CI completed are published. If `main` has moved on by the time a run starts
-(gate) or by the time the build finishes (publish), that run publishes
-nothing, because the newer commit's own CI run publishes instead; an older
-commit therefore can never overwrite a newer one. Publishes are serialized
-(`concurrency: windows-test-update`).
+Signing credentials and the update-repository token are available only to the
+protected publication job. Refer to the current workflow and its evidence for
+exact restrictions rather than relying on historic automatic-publish behaviour.
 
 **Verifying the upload.** GitHub's download CDN can keep serving the previous
 `latest.json` for several minutes after the asset is replaced, so a publish is

@@ -30,7 +30,7 @@ For each source, the exact downloaded file, SHA-256 and longer original copyrigh
 
 ## Fonts and other code
 
-- **Inter and Noto Serif** in the current application are SIL Open Font License families. The redistributable OFL licence notices for the exact font packages must accompany the installer. The package's licence files and attribution should be verified in the final generated installer. **Do not place proprietary Pistio fonts in a release merely because the owner created them**; separate permission and licence review would be required.
+- **Inter and Noto Serif** are SIL Open Font License families. The installer mappings now include the complete [Inter](licenses/Inter-OFL-1.1.txt) and [Noto Serif](licenses/Noto-Serif-OFL-1.1.txt) notices. The resource check compares both against the exact locked Fontsource packages. Check their presence in the final installed package before distribution. Proprietary Pistio fonts are not included.
 - **JavaScript/npm and Rust/Cargo dependencies** have their own licences. Verify the actual pinned lockfile versions, record attribution/copyleft obligations, and check incompatible or missing licences before publishing. This document does not claim that the dependency audit is complete.
 - **Presentation templates, image assets, sample projects and Bible-study methods** require their own content/source review. User-imported third-party works are personal data, not redistributable release assets.
 - **App brand, logomark and software source:** the repository README currently states no software licence has been selected. Do not add an open-source licence, claim a proprietary EULA, or permit commercial redistribution on the owner's behalf without an explicit owner decision.

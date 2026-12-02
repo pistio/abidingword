@@ -69,7 +69,7 @@ of them talk about the passage you are reading, and why.
 
 ### 🔗 Follow every reference
 Click a Bible reference in any of your books to open it, and come straight
-back to your study. References are read correctly in six languages.
+back to your study. The reference tools support six interface languages. Ambiguous references stay unresolved.
 
 <img src="docs/guide/images/scripture-link.png" alt="A German book with 'Mal 4,3' opened through 'Open in Bible'" width="300">
 
@@ -120,9 +120,10 @@ shown to the audience, and it all works without the internet.
 
 1. **During private testing**, use the version provided for that specific
    acceptance round. The separate signed [development/test update channel](https://github.com/jc-universe87/abidingword-updates/releases)
-   is **not a public stable release**; unsigned owner-acceptance builds do not
-   include the updater. Extract the ZIP, verify its reported checksum and run
-   the contained Windows x64 installer only when you trust its source.
+   is **not a public stable release**. An unsigned candidate does not include
+   the updater. Verify the checksum supplied with the Windows x64 installer.
+   If you already use Abiding Word, make a full backup before installing a
+   normal-app candidate; it is not isolated from an existing installation.
 2. **Add a Bible:** click **Add a Bible…**. The application includes nine
    complete editions in English, German, Korean, French, Spanish and Portuguese,
    and four Greek New Testament editions; each has a source and rights notice.
@@ -147,8 +148,8 @@ step by step, with pictures.
 |---|---|
 | **Implemented and exercised in tests** | Bible reading and per-verse/word notes; source library with PDF, EPUB, Word and text; backed-up projects and structured studies; user-authored Teaching, Q&A, selected Study → Teaching snapshots, material generation, presentation and export; six interface languages; optional AI assistance, disabled by default. |
 | **Windows owner acceptance underway** | Complex-source navigation and multiple real PDFs, Study → Teaching → export in real Office/PDF software, leader/participant privacy, Korean DeepSeek live provider, different scaling/display settings, long-session save/reopen and full backup/restore. The existing user has confirmed **Settings → Sources → Edit details** and their supplied handbook fix, not blanket acceptance. |
-| **Built in the draft release-preparation branch** | Recent-source continuity after application restart and rolling verified daily database-only safety snapshots. Both require CI and Windows acceptance before inclusion in an installer. Full `.awbackup` archives still protect original source files. |
-| **Research / not shipped in this installer** | Claude's independent A1.5 Scripture-document recognition evaluation. Source-derived Bible text requires edition/provenance safety before it can be treated as verified Scripture. |
+| **Implemented; native checks still required** | Recent-source continuity, daily database-only recovery points and recovery from a full backup. Full `.awbackup` archives include original source files; daily points do not. |
+| **Document Bible import** | Imports EPUB, DOCX and PDFs with a text layer. Original files stay intact. Unverified verses are not presented or exported as Scripture. Scanned pages are not supported as Scripture text. |
 | **Later** | Scanned-page OCR, pen/stylus, device sync, collaborative publication, optional mobile editor and marketplace. |
 
 For the current release go/no-go gates, see the [publication-readiness plan](docs/implementation/publish-readiness-20261120.md). No installer should be announced as a public stable release until those gates and the owner's distribution decision are complete.

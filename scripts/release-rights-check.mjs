@@ -9,6 +9,34 @@ import { readdirSync, readFileSync, existsSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
+export function auditBundledFonts(root) {
+  const config = JSON.parse(readFileSync(join(root, "src-tauri", "tauri.conf.json"), "utf8"));
+  const lock = JSON.parse(readFileSync(join(root, "package-lock.json"), "utf8"));
+  const fonts = [
+    ["Inter", "inter", "Inter-OFL-1.1.txt"],
+    ["Noto Serif", "noto-serif", "Noto-Serif-OFL-1.1.txt"],
+  ];
+  return fonts.map(([name, slug, file]) => {
+    const pkg = `node_modules/@fontsource/${slug}`;
+    const expected = lock.packages[pkg];
+    const actual = JSON.parse(readFileSync(join(root, pkg, "package.json"), "utf8"));
+    if (actual.name !== `@fontsource/${slug}` || actual.version !== expected?.version || actual.license !== "OFL-1.1") {
+      throw new Error(`${name}: installed font does not match the locked, reviewed package`);
+    }
+    const notice = `docs/release/licenses/${file}`;
+    if (config.bundle?.resources?.[`../${notice}`] !== `licenses/${file}`) {
+      throw new Error(`${name}: licence not mapped into the installer`);
+    }
+    const canonical = (text) => text.replace(/\r\n/g, "\n");
+    const packaged = canonical(readFileSync(join(root, notice), "utf8"));
+    const upstream = canonical(readFileSync(join(root, pkg, "LICENSE"), "utf8"));
+    if (packaged !== upstream || !packaged.includes("SIL OPEN FONT LICENSE")) {
+      throw new Error(`${name}: included licence differs from the locked font package`);
+    }
+    return { name, version: actual.version };
+  });
+}
+
 export function auditBundledScripture(root) {
   const dir = join(root, "resources", "scripture");
   const noticesPath = join(root, "docs", "release", "THIRD-PARTY-NOTICES.md");
@@ -72,9 +100,11 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   try {
     const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
     const results = auditBundledScripture(root);
+    const fonts = auditBundledFonts(root);
     console.log(`Bundled Scripture resources: ${results.length} exact archives match SOURCE.md and the notices inventory.`);
+    console.log(`Bundled font licences: ${fonts.map(({ name, version }) => `${name} ${version}`).join(", ")} match the installed packages.`);
   } catch (error) {
-    console.error(`Bundled Bible resource audit FAILED: ${error.message}`);
+    console.error(`Bundled resource audit FAILED: ${error.message}`);
     process.exitCode = 1;
   }
 }
