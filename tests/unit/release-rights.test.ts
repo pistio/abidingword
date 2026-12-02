@@ -3,7 +3,6 @@ import { mkdtempSync, mkdirSync, readFileSync, writeFileSync, rmSync } from "nod
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, describe, expect, it } from "vitest";
-// @ts-expect-error -- Node script is intentionally plain JavaScript.
 import { auditBundledScripture } from "../../scripts/release-rights-check.mjs";
 
 const folders: string[] = [];
