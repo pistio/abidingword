@@ -1,0 +1,345 @@
+ecosystem	name	version	declared licence	licence files found at package root
+cargo	adler2	2.0.1	0BSD OR MIT OR Apache-2.0	LICENSE-0BSD,LICENSE-APACHE,LICENSE-MIT
+cargo	adobe-cmap-parser	0.4.1	MIT	not found
+cargo	aes	0.8.4	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	aho-corasick	1.1.5	Unlicense OR MIT	COPYING,LICENSE-MIT,UNLICENSE
+cargo	alloc-no-stdlib	3.0.0	BSD-3-Clause	LICENSE
+cargo	alloc-stdlib	0.3.0	BSD-3-Clause	not found
+cargo	anyhow	1.0.104	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	atomic-waker	1.1.2	Apache-2.0 OR MIT	LICENSE-APACHE,LICENSE-MIT,LICENSE-THIRD-PARTY
+cargo	base64	0.22.1	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	base64	0.23.1	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	bit-set	0.8.0	Apache-2.0 OR MIT	LICENSE-APACHE,LICENSE-MIT
+cargo	bit-vec	0.8.0	Apache-2.0 OR MIT	LICENSE-APACHE,LICENSE-MIT
+cargo	bitflags	1.3.2	MIT/Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	bitflags	2.13.2	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	block-buffer	0.10.4	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	block-padding	0.3.3	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	brotli	9.0.0	BSD-3-Clause AND MIT	LICENSE.BSD-3-Clause,LICENSE.MIT
+cargo	brotli-decompressor	6.0.1	BSD-3-Clause/MIT	LICENSE
+cargo	bs58	0.5.1	MIT/Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	bumpalo	3.20.3	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	byteorder	1.5.0	Unlicense OR MIT	COPYING,LICENSE-MIT,UNLICENSE
+cargo	bytes	1.12.1	MIT	LICENSE
+cargo	camino	1.2.6	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	cargo-platform	0.1.9	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	cargo_metadata	0.19.2	MIT	LICENSE-MIT
+cargo	cbc	0.1.2	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	cfb	0.14.0	MIT	LICENSE
+cargo	cff-parser	0.2.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	cfg-if	1.0.5	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	chacha20	0.10.2	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	chrono	0.4.45	MIT OR Apache-2.0	LICENSE.txt
+cargo	cipher	0.4.4	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	cookie	0.18.2	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	core_detect	1.0.0	MIT/Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	cpufeatures	0.2.17	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	cpufeatures	0.3.1	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	crc32fast	1.5.2	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	crossbeam-channel	0.5.17	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT,LICENSE-THIRD-PARTY
+cargo	crossbeam-deque	0.8.8	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	crossbeam-epoch	0.9.21	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	crossbeam-utils	0.8.23	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	crypto-common	0.1.7	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	cssparser	0.37.0	MPL-2.0	LICENSE
+cargo	cssparser-macros	0.7.1	MPL-2.0	LICENSE
+cargo	ctor	1.0.13	Apache-2.0 OR MIT	LICENSE-APACHE,LICENSE-MIT
+cargo	darling	0.24.1	MIT	LICENSE
+cargo	darling_core	0.24.1	MIT	LICENSE
+cargo	darling_macro	0.24.1	MIT	LICENSE
+cargo	defmt	1.1.1	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	defmt-macros	1.1.1	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	defmt-parser	1.0.0	MIT OR Apache-2.0	not found
+cargo	deranged	0.5.8	MIT OR Apache-2.0	LICENSE-Apache,LICENSE-MIT
+cargo	derive_more	2.1.1	MIT	LICENSE
+cargo	derive_more-impl	2.1.1	MIT	LICENSE
+cargo	digest	0.10.7	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	dirs	7.0.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	dirs-sys	0.5.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	displaydoc	0.2.7	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	dom_query	0.28.0	MIT	LICENSE
+cargo	dpi	0.1.2	Apache-2.0 AND MIT	LICENSE,LICENSE-LIBM-MIT
+cargo	dtoa	1.0.11	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	dtoa-short	0.3.5	MPL-2.0	LICENSE
+cargo	dunce	1.0.5	CC0-1.0 OR MIT-0 OR Apache-2.0	LICENSE
+cargo	dyn-clone	1.0.20	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	ecb	0.1.2	MIT	LICENSE
+cargo	either	1.18.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	encoding_rs	0.8.42	(Apache-2.0 OR MIT) AND BSD-3-Clause	COPYRIGHT,LICENSE-APACHE,LICENSE-MIT,LICENSE-WHATWG
+cargo	equivalent	1.0.2	Apache-2.0 OR MIT	LICENSE-APACHE,LICENSE-MIT
+cargo	erased-serde	0.4.10	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	euclid	0.20.14	MIT / Apache-2.0	COPYRIGHT,LICENSE-APACHE,LICENSE-MIT
+cargo	fallible-iterator	0.3.0	MIT/Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	fallible-streaming-iterator	0.1.9	MIT/Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	fastrand	2.5.0	Apache-2.0 OR MIT	LICENSE-APACHE,LICENSE-MIT
+cargo	fdeflate	0.3.7	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	fern	0.7.1	MIT	LICENSE
+cargo	flate2	1.1.10	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	fnv	1.0.7	Apache-2.0 / MIT	LICENSE-APACHE,LICENSE-MIT
+cargo	foldhash	0.1.5	Zlib	LICENSE
+cargo	foldhash	0.2.0	Zlib	LICENSE
+cargo	form_urlencoded	1.2.2	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	futures-channel	0.3.34	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	futures-core	0.3.34	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	futures-io	0.3.34	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	futures-macro	0.3.34	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	futures-sink	0.3.34	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	futures-task	0.3.34	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	futures-util	0.3.34	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	generic-array	0.14.7	MIT	LICENSE
+cargo	getrandom	0.2.17	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	getrandom	0.3.4	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	getrandom	0.4.3	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	glob	0.3.4	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	hashbrown	0.12.3	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	hashbrown	0.15.5	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	hashbrown	0.17.1	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	hashlink	0.10.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	heck	0.5.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	hex	0.4.3	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	html5ever	0.39.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	http	1.5.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	http-body	1.1.0	MIT	LICENSE
+cargo	http-body-util	0.1.5	MIT	LICENSE
+cargo	httparse	1.10.1	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	hyper	1.11.1	MIT	LICENSE
+cargo	hyper-rustls	0.27.10	Apache-2.0 OR ISC OR MIT	LICENSE-APACHE,LICENSE-ISC,LICENSE-MIT
+cargo	hyper-util	0.1.21	MIT	LICENSE
+cargo	ico	0.5.0	MIT	LICENSE
+cargo	icu_collections	2.3.0	Unicode-3.0	LICENSE
+cargo	icu_locale_core	2.3.0	Unicode-3.0	LICENSE
+cargo	icu_normalizer	2.3.0	Unicode-3.0	LICENSE
+cargo	icu_normalizer_data	2.3.0	Unicode-3.0	LICENSE
+cargo	icu_properties	2.3.0	Unicode-3.0	LICENSE
+cargo	icu_properties_data	2.3.0	Unicode-3.0	LICENSE
+cargo	icu_provider	2.3.1	Unicode-3.0	LICENSE
+cargo	ident_case	1.0.1	MIT/Apache-2.0	LICENSE
+cargo	idna	1.1.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	idna_adapter	1.2.2	Apache-2.0 OR MIT	LICENSE-APACHE,LICENSE-MIT
+cargo	indexmap	1.9.3	Apache-2.0 OR MIT	LICENSE-APACHE,LICENSE-MIT
+cargo	indexmap	2.14.2	Apache-2.0 OR MIT	LICENSE-APACHE,LICENSE-MIT
+cargo	infer	0.22.0	MIT	LICENSE
+cargo	inout	0.1.4	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	ipnet	2.12.2	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	itoa	1.0.18	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	jiff	0.2.37	Unlicense OR MIT	COPYING,LICENSE-MIT,UNLICENSE
+cargo	jiff-core	0.1.1	Unlicense OR MIT	COPYING,LICENSE-MIT,UNLICENSE
+cargo	jiff-static	0.2.37	Unlicense OR MIT	COPYING,LICENSE-MIT,UNLICENSE
+cargo	jiff-tzdb	0.1.8	Unlicense OR MIT	COPYING,LICENSE-MIT,UNLICENSE
+cargo	jiff-tzdb-platform	0.1.3	Unlicense OR MIT	COPYING,LICENSE-MIT,UNLICENSE
+cargo	json-patch	4.2.0	MIT/Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	jsonptr	0.7.1	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	keyboard-types	0.8.3	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	keyring	3.6.3	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	libc	0.2.189	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	libsqlite3-sys	0.35.0	MIT	LICENSE
+cargo	litemap	0.8.3	Unicode-3.0	LICENSE
+cargo	lock_api	0.4.14	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	log	0.4.34	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	lopdf	0.42.0	MIT	LICENSE
+cargo	markup5ever	0.39.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	md-5	0.10.6	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	memchr	2.8.3	Unlicense OR MIT	COPYING,LICENSE-MIT,UNLICENSE
+cargo	mime	0.3.17	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	minisign-verify	0.2.5	MIT	LICENSE
+cargo	miniz_oxide	0.8.9	MIT OR Zlib OR Apache-2.0	LICENSE,LICENSE-APACHE.md,LICENSE-MIT.md,LICENSE-ZLIB.md
+cargo	miniz_oxide	0.9.1	MIT OR Zlib OR Apache-2.0	LICENSE,LICENSE-APACHE.md,LICENSE-MIT.md,LICENSE-ZLIB.md
+cargo	mio	1.2.3	MIT	LICENSE
+cargo	muda	0.20.0	Apache-2.0 OR MIT	LICENSE-APACHE,LICENSE-MIT,LICENSE.spdx
+cargo	multiversion_no_op	1.0.0	Apache-2.0 OR MIT	COPYRIGHT,LICENSE-APACHE,LICENSE-MIT
+cargo	new_debug_unreachable	1.0.6	MIT	LICENSE-MIT
+cargo	nom	8.0.0	MIT	LICENSE
+cargo	num-conv	0.2.2	MIT OR Apache-2.0	LICENSE-Apache,LICENSE-MIT
+cargo	num-traits	0.2.19	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	once_cell	1.21.4	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	open	5.4.4	MIT	LICENSE.md
+cargo	option-ext	0.2.0	MPL-2.0	LICENSE.txt
+cargo	parking_lot	0.12.5	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	parking_lot_core	0.9.12	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	pdf-extract	0.12.1	MIT	not found
+cargo	percent-encoding	2.3.2	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	phf	0.13.1	MIT	LICENSE
+cargo	phf_generator	0.13.1	MIT	LICENSE
+cargo	phf_macros	0.13.1	MIT	LICENSE
+cargo	phf_shared	0.13.1	MIT	LICENSE
+cargo	pin-project-lite	0.2.17	Apache-2.0 OR MIT	LICENSE-APACHE,LICENSE-MIT
+cargo	plist	1.10.1	MIT	LICENCE
+cargo	png	0.17.16	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	png	0.18.1	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	pom	1.1.0	MIT	LICENSE
+cargo	postscript	0.14.1	Apache-2.0/MIT	LICENSE.md
+cargo	potential_utf	0.1.6	Unicode-3.0	LICENSE
+cargo	powerfmt	0.2.0	MIT OR Apache-2.0	LICENSE-Apache,LICENSE-MIT
+cargo	precomputed-hash	0.1.1	MIT	LICENSE
+cargo	proc-macro2	1.0.107	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	pulldown-cmark	0.13.4	MIT	LICENSE
+cargo	quick-xml	0.42.0	MIT	LICENSE-MIT.md
+cargo	quote	1.0.47	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	rand	0.10.3	MIT OR Apache-2.0	COPYRIGHT,LICENSE-APACHE,LICENSE-MIT
+cargo	rand_core	0.10.1	MIT OR Apache-2.0	COPYRIGHT,LICENSE-APACHE,LICENSE-MIT
+cargo	rangemap	1.8.0	MIT/Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	raw-window-handle	0.6.2	MIT OR Apache-2.0 OR Zlib	LICENSE-APACHE.md,LICENSE-MIT.md,LICENSE-ZLIB.md
+cargo	rayon	1.12.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	rayon-core	1.13.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	ref-cast	1.0.27	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	ref-cast-impl	1.0.27	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	regex	1.13.1	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	regex-automata	0.4.18	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	regex-syntax	0.8.11	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	reqwest	0.13.5	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	rfd	0.16.0	MIT	LICENSE
+cargo	ring	0.17.14	Apache-2.0 AND ISC	LICENSE,LICENSE-BoringSSL,LICENSE-other-bits
+cargo	rusqlite	0.37.0	MIT	LICENSE
+cargo	rustc-hash	2.1.3	Apache-2.0 OR MIT	LICENSE-APACHE,LICENSE-MIT
+cargo	rustls	0.23.45	Apache-2.0 OR ISC OR MIT	LICENSE-APACHE,LICENSE-ISC,LICENSE-MIT
+cargo	rustls-pki-types	1.15.1	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	rustls-platform-verifier	0.7.1	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	rustls-webpki	0.103.15	ISC	LICENSE
+cargo	same-file	1.0.6	Unlicense/MIT	COPYING,LICENSE-MIT,UNLICENSE
+cargo	schemars	0.8.22	MIT	LICENSE
+cargo	schemars	0.9.0	MIT	LICENSE
+cargo	schemars	1.2.2	MIT	LICENSE
+cargo	schemars_derive	0.8.22	MIT	LICENSE
+cargo	scopeguard	1.2.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	selectors	0.38.0	MPL-2.0	not found
+cargo	semver	1.0.28	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	serde	1.0.229	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	serde-untagged	0.1.9	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	serde_core	1.0.229	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	serde_derive	1.0.229	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	serde_derive_internals	0.29.1	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	serde_json	1.0.151	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	serde_repr	0.1.21	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	serde_spanned	1.1.1	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	serde_with	3.24.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	serde_with_macros	3.24.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	serialize-to-javascript	0.1.2	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	serialize-to-javascript-impl	0.1.2	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	servo_arc	0.4.3	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	sha2	0.10.9	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	simd-adler32	0.3.10	MIT	LICENSE.md
+cargo	simdutf8	0.1.5	MIT OR Apache-2.0	LICENSE-Apache,LICENSE-MIT
+cargo	siphasher	1.0.4	MIT OR Apache-2.0	COPYING,LICENSE-APACHE,LICENSE-MIT
+cargo	slab	0.4.12	MIT	LICENSE
+cargo	smallvec	1.16.2	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	socket2	0.6.5	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	softbuffer	0.4.8	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	stable_deref_trait	1.2.1	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	string_cache	0.9.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	stringprep	0.1.5	MIT/Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	strsim	0.11.1	MIT	LICENSE
+cargo	subtle	2.6.1	BSD-3-Clause	LICENSE
+cargo	syn	2.0.119	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	syn	3.0.6	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	sync_wrapper	1.0.2	Apache-2.0	LICENSE
+cargo	synstructure	0.14.0	MIT	LICENSE
+cargo	tao	0.37.1	Apache-2.0	LICENSE,LICENSE.spdx
+cargo	tauri	2.12.0	Apache-2.0 OR MIT	LICENSE-APACHE-2.0,LICENSE-MIT
+cargo	tauri-codegen	2.7.0	Apache-2.0 OR MIT	LICENSE-APACHE-2.0,LICENSE-MIT
+cargo	tauri-macros	2.7.0	Apache-2.0 OR MIT	LICENSE-APACHE-2.0,LICENSE-MIT
+cargo	tauri-plugin-dialog	2.8.0	Apache-2.0 OR MIT	LICENSE.spdx,LICENSE_APACHE-2.0,LICENSE_MIT
+cargo	tauri-plugin-fs	2.6.0	Apache-2.0 OR MIT	LICENSE.spdx,LICENSE_APACHE-2.0,LICENSE_MIT
+cargo	tauri-plugin-log	2.10.0	Apache-2.0 OR MIT	LICENSE.spdx,LICENSE_APACHE-2.0,LICENSE_MIT
+cargo	tauri-plugin-opener	2.7.0	Apache-2.0 OR MIT	LICENSE.spdx,LICENSE_APACHE-2.0,LICENSE_MIT
+cargo	tauri-plugin-updater	2.13.1	Apache-2.0 OR MIT	LICENSE.spdx,LICENSE_APACHE-2.0,LICENSE_MIT
+cargo	tauri-runtime	2.12.0	Apache-2.0 OR MIT	LICENSE-APACHE-2.0,LICENSE-MIT
+cargo	tauri-runtime-wry	2.12.0	Apache-2.0 OR MIT	LICENSE-APACHE-2.0,LICENSE-MIT
+cargo	tauri-utils	2.10.0	Apache-2.0 OR MIT	LICENSE-APACHE-2.0,LICENSE-MIT
+cargo	tempfile	3.27.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	tendril	0.5.1	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	thiserror	2.0.21	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	thiserror-impl	2.0.21	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	time	0.3.55	MIT OR Apache-2.0	LICENSE-Apache,LICENSE-MIT
+cargo	time-core	0.1.9	MIT OR Apache-2.0	LICENSE-Apache,LICENSE-MIT
+cargo	time-macros	0.2.32	MIT OR Apache-2.0	LICENSE-Apache,LICENSE-MIT
+cargo	tinystr	0.8.4	Unicode-3.0	LICENSE
+cargo	tinyvec	1.13.3	Zlib OR Apache-2.0 OR MIT	LICENSE-APACHE.md,LICENSE-MIT.md,LICENSE-ZLIB.md
+cargo	tokio	1.53.1	MIT	LICENSE
+cargo	tokio-rustls	0.26.6	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	tokio-util	0.7.19	MIT	LICENSE
+cargo	toml	1.1.6+spec-1.1.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	toml_datetime	1.1.1+spec-1.1.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	toml_parser	1.1.3+spec-1.1.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	toml_writer	1.1.2+spec-1.1.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	tower	0.5.3	MIT	LICENSE
+cargo	tower-http	0.6.11	MIT	LICENSE
+cargo	tower-layer	0.3.3	MIT	LICENSE
+cargo	tower-service	0.3.3	MIT	LICENSE
+cargo	tracing	0.1.44	MIT	LICENSE
+cargo	tracing-attributes	0.1.31	MIT	LICENSE
+cargo	tracing-core	0.1.36	MIT	LICENSE
+cargo	tray-icon	0.25.1	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT,LICENSE.spdx
+cargo	try-lock	0.2.5	MIT	LICENSE
+cargo	ttf-parser	0.25.1	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	type1-encoding-parser	0.1.1	MIT	not found
+cargo	typeid	1.0.3	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	typenum	1.20.1	MIT OR Apache-2.0	LICENSE,LICENSE-APACHE,LICENSE-MIT
+cargo	unicase	2.9.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	unicode-bidi	0.3.18	MIT OR Apache-2.0	COPYRIGHT,LICENSE-APACHE,LICENSE-MIT
+cargo	unicode-ident	1.0.26	(MIT OR Apache-2.0) AND Unicode-3.0	LICENSE-APACHE,LICENSE-MIT,LICENSE-UNICODE
+cargo	unicode-normalization	0.1.25	MIT OR Apache-2.0	COPYRIGHT,LICENSE-APACHE,LICENSE-MIT
+cargo	unicode-properties	0.1.4	MIT/Apache-2.0	COPYRIGHT,LICENSE-APACHE,LICENSE-MIT
+cargo	unicode-segmentation	1.13.3	MIT OR Apache-2.0	COPYRIGHT,LICENSE-APACHE,LICENSE-MIT
+cargo	untrusted	0.9.0	ISC	LICENSE.txt
+cargo	url	2.5.8	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	urlpattern	0.6.0	MIT	LICENSE
+cargo	utf8_iter	1.0.4	Apache-2.0 OR MIT	COPYRIGHT,LICENSE-APACHE,LICENSE-MIT
+cargo	uuid	1.26.1	Apache-2.0 OR MIT	LICENSE-APACHE,LICENSE-MIT
+cargo	walkdir	2.5.0	Unlicense/MIT	COPYING,LICENSE-MIT,UNLICENSE
+cargo	want	0.3.1	MIT	LICENSE
+cargo	web-time	1.1.0	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	web_atoms	0.2.6	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	webview2-com	0.39.1	MIT	not found
+cargo	webview2-com-macros	0.8.1	MIT	not found
+cargo	webview2-com-sys	0.39.1	MIT	not found
+cargo	weezl	0.1.12	MIT OR Apache-2.0	LICENSE-APACHE,LICENSE-MIT
+cargo	winapi-util	0.1.11	Unlicense OR MIT	COPYING,LICENSE-MIT,UNLICENSE
+cargo	window-vibrancy	0.8.1	Apache-2.0 OR MIT	LICENSE-APACHE,LICENSE-MIT,LICENSE.spdx
+cargo	windows	0.62.2	MIT OR Apache-2.0	license-apache-2.0,license-mit
+cargo	windows-collections	0.3.2	MIT OR Apache-2.0	license-apache-2.0,license-mit
+cargo	windows-core	0.62.2	MIT OR Apache-2.0	license-apache-2.0,license-mit
+cargo	windows-future	0.3.2	MIT OR Apache-2.0	license-apache-2.0,license-mit
+cargo	windows-implement	0.60.2	MIT OR Apache-2.0	license-apache-2.0,license-mit
+cargo	windows-interface	0.59.3	MIT OR Apache-2.0	license-apache-2.0,license-mit
+cargo	windows-link	0.2.1	MIT OR Apache-2.0	license-apache-2.0,license-mit
+cargo	windows-numerics	0.3.1	MIT OR Apache-2.0	license-apache-2.0,license-mit
+cargo	windows-registry	0.6.1	MIT OR Apache-2.0	license-apache-2.0,license-mit
+cargo	windows-result	0.4.1	MIT OR Apache-2.0	license-apache-2.0,license-mit
+cargo	windows-strings	0.5.1	MIT OR Apache-2.0	license-apache-2.0,license-mit
+cargo	windows-sys	0.60.2	MIT OR Apache-2.0	license-apache-2.0,license-mit
+cargo	windows-sys	0.61.2	MIT OR Apache-2.0	license-apache-2.0,license-mit
+cargo	windows-targets	0.53.5	MIT OR Apache-2.0	license-apache-2.0,license-mit
+cargo	windows-threading	0.2.1	MIT OR Apache-2.0	license-apache-2.0,license-mit
+cargo	windows-version	0.1.7	MIT OR Apache-2.0	license-apache-2.0,license-mit
+cargo	windows_x86_64_msvc	0.53.1	MIT OR Apache-2.0	license-apache-2.0,license-mit
+cargo	winnow	1.0.4	MIT	LICENSE-MIT
+cargo	writeable	0.6.4	Unicode-3.0	LICENSE
+cargo	wry	0.57.0	Apache-2.0 OR MIT	LICENSE-APACHE,LICENSE-MIT,LICENSE.spdx
+cargo	yoke	0.8.3	Unicode-3.0	LICENSE
+cargo	yoke-derive	0.8.3	Unicode-3.0	LICENSE
+cargo	zerofrom	0.1.8	Unicode-3.0	LICENSE
+cargo	zerofrom-derive	0.1.8	Unicode-3.0	LICENSE
+cargo	zeroize	1.9.0	Apache-2.0 OR MIT	LICENSE-APACHE,LICENSE-MIT
+cargo	zerotrie	0.2.5	Unicode-3.0	LICENSE
+cargo	zerovec	0.11.8	Unicode-3.0	LICENSE
+cargo	zerovec-derive	0.11.6	Unicode-3.0	LICENSE
+cargo	zip	2.4.2	MIT	LICENSE
+cargo	zip	4.6.1	MIT	LICENSE
+cargo	zlib-rs	0.6.8	Zlib	LICENSE
+cargo	zmij	1.0.23	MIT	LICENSE-MIT
+cargo	zopfli	0.8.3	Apache-2.0	COPYING
+npm	@fontsource/inter	5.3.0	OFL-1.1	LICENSE
+npm	@fontsource/noto-serif	5.3.0	OFL-1.1	LICENSE
+npm	@tauri-apps/api	2.12.0	Apache-2.0 OR MIT	LICENSE-APACHE-2.0,LICENSE-MIT,LICENSE.spdx
+npm	@tauri-apps/plugin-dialog	2.8.0	MIT OR Apache-2.0	LICENSE.spdx
+npm	@tauri-apps/plugin-opener	2.7.0	MIT OR Apache-2.0	LICENSE.spdx
+npm	@tauri-apps/plugin-updater	2.13.1	MIT OR Apache-2.0	LICENSE.spdx
+npm	html-parse-stringify	4.0.1	MIT	LICENSE
+npm	i18next	26.4.2	MIT	LICENSE
+npm	lucide-react	1.48.0	ISC	LICENSE
+npm	pdfjs-dist	6.3.289	Apache-2.0	LICENSE
+npm	react	19.3.0	MIT	LICENSE
+npm	react-dom	19.3.0	MIT	LICENSE
+npm	react-i18next	17.0.15	MIT	LICENSE
+npm	scheduler	0.28.0	MIT	LICENSE
+npm	use-sync-external-store	1.7.0	MIT	LICENSE
