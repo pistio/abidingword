@@ -11,7 +11,7 @@ stable download yet.
 
 1. Use the installer supplied for your specific testing round. If you
    already use Abiding Word, make a full backup from
-   [**Settings → Data and backup**](08-settings-updates-backups.md#backups)
+   [**Settings → Data and backup**](08-settings-updates-backups.md#backups-by-hand)
    before replacing an existing installation.
 2. Verify the download against its supplied checksum. If Windows blocks the
    file or you cannot verify its source, stop instead of overriding the warning.

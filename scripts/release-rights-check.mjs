@@ -8,6 +8,7 @@ import { createHash } from "node:crypto";
 import { readdirSync, readFileSync, existsSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { auditWebNotices } from "./release-web-notices.mjs";
 
 export function auditBundledFonts(root) {
   const config = JSON.parse(readFileSync(join(root, "src-tauri", "tauri.conf.json"), "utf8"));
@@ -101,6 +102,8 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
     const results = auditBundledScripture(root);
     const fonts = auditBundledFonts(root);
+    const web = auditWebNotices(root);
+    console.log(`Bundled web dependency notices: ${web} exact locked package entries.`);
     console.log(`Bundled Scripture resources: ${results.length} exact archives match SOURCE.md and the notices inventory.`);
     console.log(`Bundled font licences: ${fonts.map(({ name, version }) => `${name} ${version}`).join(", ")} match the installed packages.`);
   } catch (error) {

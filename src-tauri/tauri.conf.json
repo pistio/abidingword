@@ -54,7 +54,8 @@
       "../resources/scripture/grcbyz/grcbyz_usfm.zip": "scripture/grcbyz_usfm.zip",
       "../docs/release/THIRD-PARTY-NOTICES.md": "licenses/THIRD-PARTY-NOTICES.md",
       "../docs/release/licenses/Inter-OFL-1.1.txt": "licenses/Inter-OFL-1.1.txt",
-      "../docs/release/licenses/Noto-Serif-OFL-1.1.txt": "licenses/Noto-Serif-OFL-1.1.txt"
+      "../docs/release/licenses/Noto-Serif-OFL-1.1.txt": "licenses/Noto-Serif-OFL-1.1.txt",
+      "../docs/release/licenses/Web-Dependencies.txt": "licenses/Web-Dependencies.txt"
     }
   }
 }
