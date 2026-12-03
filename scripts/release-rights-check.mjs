@@ -10,6 +10,23 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { auditWebNotices } from "./release-web-notices.mjs";
 
+export function auditBundledNativeNotices(root) {
+  const normalisedHash = (path) => createHash("sha256")
+    .update(readFileSync(join(root, path), "utf8").replace(/\r\n/g, "\n")).digest("hex");
+  const name = "Native-Reviewed-Components.txt";
+  const path = `docs/release/licenses/${name}`;
+  const config = JSON.parse(readFileSync(join(root, "src-tauri", "tauri.conf.json"), "utf8"));
+  if (config.bundle?.resources?.[`../${path}`] !== `licenses/${name}`) {
+    throw new Error("Reviewed native notices are not mapped into the installer");
+  }
+  if (normalisedHash("src-tauri/Cargo.lock") !== "5e9d0a114088c79c177f09e0eedf68bc2da279ccba24dc1694d8e4994c2f3a83") {
+    throw new Error("Cargo lock changed: recheck the reviewed native components and source links");
+  }
+  if (normalisedHash(path) !== "57e4f824203d86249557aed97f0cb2b1c18b31c66464bd9af6d92fe812588a33") {
+    throw new Error("Reviewed native notices differ from the versioned package evidence");
+  }
+}
+
 export function auditBundledFonts(root) {
   const config = JSON.parse(readFileSync(join(root, "src-tauri", "tauri.conf.json"), "utf8"));
   const lock = JSON.parse(readFileSync(join(root, "package-lock.json"), "utf8"));
@@ -103,6 +120,8 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     const results = auditBundledScripture(root);
     const fonts = auditBundledFonts(root);
     const web = auditWebNotices(root);
+    auditBundledNativeNotices(root);
+    console.log("Reviewed native notices and exact Cargo.lock verified (not a full distribution audit).");
     console.log(`Bundled web dependency notices: ${web} exact locked package entries.`);
     console.log(`Bundled Scripture resources: ${results.length} exact archives match SOURCE.md and the notices inventory.`);
     console.log(`Bundled font licences: ${fonts.map(({ name, version }) => `${name} ${version}`).join(", ")} match the installed packages.`);

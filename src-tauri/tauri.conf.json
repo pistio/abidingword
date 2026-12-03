@@ -55,7 +55,8 @@
       "../docs/release/THIRD-PARTY-NOTICES.md": "licenses/THIRD-PARTY-NOTICES.md",
       "../docs/release/licenses/Inter-OFL-1.1.txt": "licenses/Inter-OFL-1.1.txt",
       "../docs/release/licenses/Noto-Serif-OFL-1.1.txt": "licenses/Noto-Serif-OFL-1.1.txt",
-      "../docs/release/licenses/Web-Dependencies.txt": "licenses/Web-Dependencies.txt"
+      "../docs/release/licenses/Web-Dependencies.txt": "licenses/Web-Dependencies.txt",
+      "../docs/release/licenses/Native-Reviewed-Components.txt": "licenses/Native-Reviewed-Components.txt"
     }
   }
 }

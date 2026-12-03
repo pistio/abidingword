@@ -40,11 +40,12 @@ release commit again after any runtime, content, dependency or packaging change.
    `x86_64-pc-windows-msvc` and normal dependency edges. It is not a list of
    every linked file or a substitute for binary inspection. It flags MPL-2.0
    components and nine crates without a conventional licence file at the
-   package root. Verify exact applicable texts and a source availability route
-   for included MPL code. Trace the separate Microsoft WebView2 loader terms,
-   the bundled SQLite code and the upstream portions of ring. Review the
-   published sample, templates and their compatibility text. A bibliography,
-   a package metadata field and a passing install test are not clearance.
+   package root. [Native notice evidence](native-notice-evidence.md) records
+   the exact Microsoft WebView2 loader, SQLite, ring, MPL source links and
+   recovered texts, plus three unresolved PDF crate notice gaps. Complete
+   the other native notice review and the published sample, templates and
+   compatibility text. A bibliography, a package metadata field and a
+   passing install test are not clearance.
 3. **Finish publisher details and installation trust.** Confirm the publisher,
    licensing model and final privacy/contact copy. Build one versioned
    Windows x64 download with independently verified code signing. Keep the

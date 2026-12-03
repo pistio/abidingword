@@ -39,7 +39,7 @@ try {
     $reviewed = @($config.bundle.resources.PSObject.Properties | Where-Object {
         $_.Value -like 'scripture/*' -or $_.Value -like 'licenses/*'
     })
-    if ($reviewed.Count -ne 17) { throw 'Unexpected reviewed resource inventory.' }
+    if ($reviewed.Count -ne 18) { throw 'Unexpected reviewed resource inventory.' }
     foreach ($file in $reviewed) {
         $source = Join-Path 'src-tauri' $file.Name
         $target = Join-Path $installed $file.Value
