@@ -117,7 +117,12 @@ PDF, EPUB and Word files have a **Reading | Original** switch:
 | View | What you see | Best for |
 |---|---|---|
 | **Reading** | The text, cleanly laid out, with clickable Bible references | Reading and studying |
-| **Original** | The real pages, exactly as the file looks: pictures, columns, footnotes | Checking the original layout |
+| **Original** | A formatted view of the source, including pictures, columns and footnotes where supported | Checking the source layout |
+
+Abiding Word keeps the original file unchanged. The in-app view can look
+different from another reader. For example, some PDF images (JPEG 2000) and
+some East Asian fonts that are not embedded in the PDF may display differently.
+If exact appearance matters, check the unchanged file in your usual reader.
 
 In the **Original** view of a **PDF**, Bible references on the page are
 underlined too. Click one and choose **Open in Bible**:
