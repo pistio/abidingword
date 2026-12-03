@@ -6,21 +6,21 @@
 
 ## Install Abiding Word
 
-Abiding Word is currently available as a **test version for Windows**.
+Abiding Word is currently in **Windows x64 testing**. There is no public
+stable download yet.
 
-1. Open the [download page](https://github.com/jc-universe87/abidingword-updates/releases)
-   and choose the newest test version at the top.
-2. Download the file whose name ends in **`_x64-setup.exe`**, for example
-   `Abiding-Word_0.5.0-dev.26_x64-setup.exe`.
-3. Open the downloaded file and follow the installer.
+1. Use the installer supplied for your specific testing round. If you
+   already use Abiding Word, make a full backup from
+   [**Settings → Data and backup**](08-settings-updates-backups.md#backups)
+   before replacing an existing installation.
+2. Verify the download against its supplied checksum. If Windows blocks the
+   file or you cannot verify its source, stop instead of overriding the warning.
+3. Install it, then open **Abiding Word** from the Start menu.
 
-> [!IMPORTANT]
-> Windows may show a blue box saying *"Windows protected your PC"*. This
-> appears because the test version is new and not yet widely known to
-> Windows. Click **More info**, then **Run anyway**.
-
-After that you never need to download it again. Abiding Word tells you when a
-newer test version is ready (see [Updates](08-settings-updates-backups.md#updates)).
+Scripture, Study and Teaching work offline once the app is installed. If
+Microsoft Edge WebView2 is missing, setup may need an internet connection to
+install it. The test updater is available only in builds configured for it
+(see [Updates](08-settings-updates-backups.md#updates)).
 
 <details>
 <summary><strong>Linux and macOS</strong></summary>
