@@ -1,4 +1,4 @@
-//! Real schema-27, disposable-database tests of daily recovery.
+//! Real, disposable-database tests of daily recovery.
 //! No owner data, imported book or private source is ever opened.
 use std::fs;
 use std::path::Path;
@@ -142,20 +142,20 @@ fn foreign_paths_and_schema_versions_are_rejected_before_safety_copy() {
     ] {
         assert!(snapshots::restore(&db, &dirs, &invalid).is_err());
     }
-    let future = id.replacen("abiding-word-v27-", "abiding-word-v999-", 1);
-    fs::copy(
-        dirs.daily_backups().join(&id),
-        dirs.daily_backups().join(&future),
-    )
-    .unwrap();
-    assert!(
-        !snapshots::list(&db, &dirs)
-            .unwrap()
-            .iter()
-            .find(|s| s.id == future)
-            .unwrap()
-            .usable
-    );
+    let current = db.with_conn(migrations::current_version).unwrap();
+    let prefix = format!("abiding-word-v{current}-");
+    let suffix = id.strip_prefix(&prefix).unwrap();
+    let next = current + 1;
+    let future = format!("abiding-word-v{next}-{suffix}");
+    assert_ne!(id, future);
+    let original = dirs.daily_backups().join(&id);
+    let foreign = dirs.daily_backups().join(&future);
+    fs::copy(&original, &foreign).unwrap();
+    let points = snapshots::list(&db, &dirs).unwrap();
+    assert!(points.iter().find(|s| s.id == id).unwrap().usable);
+    let point = points.iter().find(|s| s.id == future).unwrap();
+    assert_eq!(point.schema_version, next);
+    assert!(!point.usable);
     assert!(snapshots::restore(&db, &dirs, &future).is_err());
     assert_eq!(
         db.with_conn(|conn| Ok(note(conn))).unwrap(),
@@ -172,7 +172,8 @@ fn symlink_snapshot_is_not_listed_or_opened() {
     let (_tmp, dirs, db) = new_install();
     write_note(&db, "\"Keep me\"");
     let id = snapshot(&db, &dirs);
-    let link_id = "abiding-word-v27-2001-01-01T00-00-00.000Z.db".to_string();
+    let current = db.with_conn(migrations::current_version).unwrap();
+    let link_id = format!("abiding-word-v{current}-2001-01-01T00-00-00.000Z.db");
     symlink(
         dirs.daily_backups().join(&id),
         dirs.daily_backups().join(&link_id),
