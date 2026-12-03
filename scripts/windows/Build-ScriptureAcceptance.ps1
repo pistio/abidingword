@@ -89,7 +89,14 @@ try {
         Pop-Location
     }
     if (!$ReleaseCandidate) { $env:ABIDING_WORD_ACCEPTANCE_BUILD = 'scripture' }
-    npx --no-install tauri build --target x86_64-pc-windows-msvc --bundles nsis --config $overlay --no-sign --ci -- --locked
+    $identityFlags = @()
+    if ($ReleaseCandidate) {
+        # A single un-updated NSIS bundle needs no per-installer marker.
+        # Tauri otherwise packages the patched executable, then restores the
+        # unpatched build output, making the strict installed hash comparison fail.
+        $identityFlags = @('--no-binary-patching')
+    }
+    npx --no-install tauri build --target x86_64-pc-windows-msvc --bundles nsis --config $overlay --no-sign --ci @identityFlags -- --locked
     $built = Join-Path $env:CARGO_TARGET_DIR 'x86_64-pc-windows-msvc/release'
     $installers = @(Get-ChildItem (Join-Path $built 'bundle/nsis/*-setup.exe') -File)
     if ($installers.Count -ne 1 -or $installers[0].Length -eq 0) { throw 'Expected exactly one nonempty NSIS package.' }
