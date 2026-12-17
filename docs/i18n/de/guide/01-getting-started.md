@@ -87,7 +87,7 @@ Du kannst Name, Kürzel, Sprache und Lizenz vor dem Hinzufügen ändern. **Abbre
 
 ## Rundgang über den Schreibtisch
 
-<p align="center"><img src="../../../guide/images/workspace.png" alt="Bibel links, Studie in der Mitte, Quellen rechts" width="900"></p>
+<p align="center"><img src="../images/workspace.png" alt="Bibel links, Studie in der Mitte, Quellen rechts" width="900"></p>
 
 | Bereich | Wo | Wofür |
 |---|---|---|

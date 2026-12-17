@@ -6,7 +6,7 @@
 
 Öffne über das **Zahnrad** in der linken Leiste die **Einstellungen**. **Zurück zum Schreibtisch** bleibt oben und führt zur Studie, die du offen gelassen hast.
 
-<p align="center"><img src="../../../guide/images/settings.png" alt="Einstellungen mit Sprungmarken und einer Zeile je Bereich" width="900"></p>
+<p align="center"><img src="../images/settings.png" alt="Einstellungen mit Sprungmarken und einer Zeile je Bereich" width="900"></p>
 
 Jeder Bereich hat eine Zeile mit Namen und Status. Klicke darauf oder drücke **Enter** bzw. die **Leertaste**, um ihn ein- oder auszuklappen. Über die Sprungmarken oben gelangst du direkt zu Updates, Darstellung, Bibelübersetzungen, Quellen, Vorlagen, Sprache, KI-Assistent, Daten und Sicherung, Informationen zur Installation und geplanten Funktionen. Andere Bereiche behalten ihren Zustand; die App merkt sich, was beim Verlassen offen war.
 

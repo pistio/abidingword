@@ -6,7 +6,7 @@
 
 Abra **Configurações** pela engrenagem da barra esquerda. **Voltar à mesa de estudo** fica acima da página e retoma o estudo que você deixou aberto.
 
-<p align="center"><img src="../../../guide/images/settings.png" alt="Configurações com atalhos no topo e uma lista de seções, cada uma com um resumo do estado" width="900"></p>
+<p align="center"><img src="../images/settings.png" alt="Configurações com atalhos no topo e uma lista de seções, cada uma com um resumo do estado" width="900"></p>
 
 Cada linha mostra o nome e o estado da seção, como *Atualizações* ou *Assistente de IA desativado*. Clique na linha ou use **Enter** ou **Espaço** para abrir ou fechar apenas aquela seção. Os atalhos no alto abrem a seção correspondente. O programa lembra quais seções ficaram abertas.
 

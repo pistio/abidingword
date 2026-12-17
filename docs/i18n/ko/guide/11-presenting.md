@@ -34,7 +34,7 @@
 
 | 컴퓨터 | 태블릿 크기의 창 | 휴대폰 크기의 창 |
 |---|---|---|
-| <img src="../../../guide/images/presenter-desktop.png" alt="컴퓨터에서는 왼쪽에 모든 슬라이드, 가운데에 현재와 다음 슬라이드, 오른쪽에 발표자 원고가 보임" width="300"> | <img src="../../../guide/images/presenter-tablet.png" alt="태블릿 크기에서는 현재와 다음 슬라이드 옆에 발표자 원고, 아래에 이전과 다음 버튼이 보임" width="200"> | <img src="../../../guide/images/presenter-phone.png" alt="휴대폰 크기에서는 소제목, 큰 글자의 발표자 원고, 큰 이전과 다음 버튼이 보임" width="140"> |
+| <img src="../images/presenter-desktop.png" alt="컴퓨터에서는 왼쪽에 모든 슬라이드, 가운데에 현재와 다음 슬라이드, 오른쪽에 발표자 원고가 보임" width="300"> | <img src="../../../guide/images/presenter-tablet.png" alt="태블릿 크기에서는 현재와 다음 슬라이드 옆에 발표자 원고, 아래에 이전과 다음 버튼이 보임" width="200"> | <img src="../../../guide/images/presenter-phone.png" alt="휴대폰 크기에서는 소제목, 큰 글자의 발표자 원고, 큰 이전과 다음 버튼이 보임" width="140"> |
 
 - **다음** 또는 **이전**을 누르거나 다음으로는 **→ / Page Down / Space**, 이전으로는 **← / Page Up**을 사용하세요. 프레젠테이션 리모컨은 별도 설정 없이 작동합니다.
 - **전체 보기**(또는 **O** 키)를 열면 모든 슬라이드가 한꺼번에 보입니다. 원하는 슬라이드를 누르거나 슬라이드 번호를 입력하고 **Enter**를 누르면 바로 이동합니다.

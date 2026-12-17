@@ -7,7 +7,7 @@
 Cliquez sur la **roue dentée** dans la barre latérale gauche pour ouvrir les **Paramètres**. **Retour au bureau** reste au-dessus de la page et vous ramène à l’étude que vous avez laissée ouverte.
 
 <p align="center">
-  <img src="../../../guide/images/settings.png" alt="Les paramètres : une ligne par rubrique avec son état, et des raccourcis en haut de la page" width="900">
+  <img src="../images/settings.png" alt="Les paramètres : une ligne par rubrique avec son état, et des raccourcis en haut de la page" width="900">
 </p>
 
 Les paramètres tiennent en une liste courte. Chaque rubrique présente **sur une ligne** son nom et son état, par exemple *Mises à jour · À jour* ou *Assistant IA · Désactivé*. Cliquez sur la ligne, ou sélectionnez-la et appuyez sur **Entrée** ou **Espace**, pour ouvrir ou fermer la rubrique. Les autres restent comme elles étaient. La rangée de liens en haut mène directement à la rubrique choisie et l’ouvre. Abiding Word mémorise les rubriques restées ouvertes.

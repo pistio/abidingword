@@ -30,7 +30,7 @@ Clique em **Iniciar modo apresentador**. A interface se adapta à largura da jan
 
 | Computador | Janela do tamanho de um tablet | Janela do tamanho de um celular |
 |---|---|---|
-| <img src="../../../guide/images/presenter-desktop.png" alt="Slides à esquerda, atual e próximo no centro, notas à direita" width="300"> | <img src="../../../guide/images/presenter-tablet.png" alt="Slides ao lado das notas, com botões para avançar e voltar" width="200"> | <img src="../../../guide/images/presenter-phone.png" alt="Roteiro em letra grande, com título e botões grandes" width="140"> |
+| <img src="../images/presenter-desktop.png" alt="Slides à esquerda, atual e próximo no centro, notas à direita" width="300"> | <img src="../../../guide/images/presenter-tablet.png" alt="Slides ao lado das notas, com botões para avançar e voltar" width="200"> | <img src="../../../guide/images/presenter-phone.png" alt="Roteiro em letra grande, com título e botões grandes" width="140"> |
 
 - Avance com **→**, **Page Down** ou **Espaço**; volte com **←** ou **Page Up**. Um controle remoto de apresentação funciona sem configuração adicional.
 - A visão geral (**O**) mostra todos os slides. Clique em um ou digite seu número e pressione **Enter**.

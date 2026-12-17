@@ -34,7 +34,7 @@ Cliquez sur **Lancer le mode présentateur**. Il s’adapte à la taille de la f
 
 | Sur ordinateur | Fenêtre de la taille d’une tablette | Fenêtre de la taille d’un téléphone |
 |---|---|---|
-| <img src="../../../guide/images/presenter-desktop.png" alt="Les diapositives à gauche, la diapositive actuelle et la suivante au centre, le texte de l’orateur à droite" width="300"> | <img src="../../../guide/images/presenter-tablet.png" alt="Diapositives actuelle et suivante à côté du texte de l’orateur, boutons Précédent et Suivant en bas" width="200"> | <img src="../../../guide/images/presenter-phone.png" alt="Titre de la diapositive, texte de l’orateur en gros caractères, grands boutons Précédent et Suivant" width="140"> |
+| <img src="../images/presenter-desktop.png" alt="Les diapositives à gauche, la diapositive actuelle et la suivante au centre, le texte de l’orateur à droite" width="300"> | <img src="../../../guide/images/presenter-tablet.png" alt="Diapositives actuelle et suivante à côté du texte de l’orateur, boutons Précédent et Suivant en bas" width="200"> | <img src="../../../guide/images/presenter-phone.png" alt="Titre de la diapositive, texte de l’orateur en gros caractères, grands boutons Précédent et Suivant" width="140"> |
 
 - Avancez ou reculez avec **Suivante** et **Précédente**, ou avec **→ / Page suivante / Espace** et **← / Page précédente**. Une télécommande de présentation fonctionne sans configuration.
 - **Vue d’ensemble** (ou **O**) affiche toutes les diapositives. Cliquez sur l’une d’elles pour y accéder, ou saisissez son numéro puis appuyez sur **Entrée**.

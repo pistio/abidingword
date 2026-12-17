@@ -108,7 +108,7 @@ Antes de añadir la Biblia, puedes cambiar el nombre, la abreviatura, el idioma 
 Con una Biblia añadida, tienes tres zonas en paralelo, llamadas **paneles**:
 
 <p align="center">
-  <img src="../../../guide/images/workspace.png" alt="Los tres paneles: Biblia a la izquierda, Estudio en el centro y Fuentes a la derecha" width="900">
+  <img src="../images/workspace.png" alt="Los tres paneles: Biblia a la izquierda, Estudio en el centro y Fuentes a la derecha" width="900">
 </p>
 
 | Panel | Dónde está | Para qué sirve |

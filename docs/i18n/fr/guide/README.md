@@ -7,7 +7,7 @@
 <p align="center"><em>Étudier avec rigueur. Enseigner avec amour.</em></p>
 
 <p align="center">
-  <img src="../../../guide/images/workspace.png" alt="Abiding Word avec Jean 15 à gauche, une étude au centre et les ouvrages associés à droite" width="900">
+  <img src="../images/workspace.png" alt="Abiding Word avec Jean 15 à gauche, une étude au centre et les ouvrages associés à droite" width="900">
 </p>
 
 Bienvenue ! Ce guide explique le fonctionnement d’Abiding Word pas à pas, dans un langage courant, avec des captures de l’application. Les écrans d’installation et les fenêtres du système peuvent être différents sous Windows et sous Linux. Aucune connaissance technique n’est nécessaire.

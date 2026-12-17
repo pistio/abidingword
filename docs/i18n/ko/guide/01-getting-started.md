@@ -112,7 +112,7 @@ Abiding Word에 기본 제공되는 성경입니다. 누구나 무료로 사용�
 성경을 추가하면 세 칸을 나란히 쓰는 화면이 나타납니다.
 
 <p align="center">
-  <img src="../../../guide/images/workspace.png" alt="왼쪽 성경, 가운데 성경공부, 오른쪽 자료의 세 칸" width="900">
+  <img src="../images/workspace.png" alt="왼쪽 성경, 가운데 성경공부, 오른쪽 자료의 세 칸" width="900">
 </p>
 
 | 칸 | 위치 | 쓰임 |

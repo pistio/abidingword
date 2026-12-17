@@ -7,7 +7,7 @@
 Pulsa el **engranaje** de la barra lateral izquierda para abrir **Configuración**. **Volver a la mesa de estudio** permanece encima de la página y te devuelve al estudio que dejaste abierto.
 
 <p align="center">
-  <img src="../../../guide/images/settings.png" alt="Configuración con una lista de secciones resumidas en una línea y accesos directos en la parte superior" width="900">
+  <img src="../images/settings.png" alt="Configuración con una lista de secciones resumidas en una línea y accesos directos en la parte superior" width="900">
 </p>
 
 Cada sección ocupa **una línea** con el nombre y su estado, por ejemplo *Actualizaciones · Al día* o *Asistente de IA · Desactivado*. Para abrirla o cerrarla, pulsa la línea, **Intro** o **Espacio**. Las demás secciones no cambian. La fila de enlaces de arriba abre directamente la sección correspondiente. Abiding Word recuerda cuáles dejaste abiertas.

@@ -14,7 +14,9 @@ Lies die Bibel, halte deine Notizen fest und ziehe deine Quellen heran, ohne zwi
 
 [Bibel lesen](#bibel-lesen) · [Mit Quellen arbeiten](#mit-quellen-arbeiten) · [Lehren und präsentieren](#lehren-und-präsentieren) · [Installieren und loslegen](#installieren-und-loslegen)
 
-![Der Schreibtisch mit Bibeltext, Studie und passenden Quellen nebeneinander](../../../images/workspace.png)
+![Der Schreibtisch mit Bibeltext, Studie und passenden Quellen nebeneinander](images/workspace.png)
+
+*Die Oberfläche ist auf Deutsch eingestellt. Die Beispielstudie verwendet eine englische Bibelausgabe.*
 
 ## Bibel lesen
 
@@ -28,11 +30,11 @@ Lies einen Kommentar oder deine eigenen Unterlagen, ohne die Stelle in der Bibel
 
 Entwickle aus einer Studie eine Lehreinheit, bereite Fragen für das gemeinsame Gespräch vor und exportiere ein Word-Handout für die Teilnehmenden. Private Studien- und Leitungsnotizen bleiben aus dem Handout ausgeschlossen. Beim Präsentieren behältst du die nächste Folie und deine Vortragsnotizen im Blick; das Publikum sieht nur die Präsentation.
 
-![Referentenansicht mit aktueller Folie, nächster Folie und Vortragsnotizen](../../../images/presenter-desktop.png)
+![Referentenansicht mit aktueller Folie, nächster Folie und Vortragsnotizen](images/presenter-desktop.png)
 
 ## Gott lieben. Den Nächsten lieben.
 
-Für Jesus hängen das ganze Gesetz und die Propheten an diesen beiden Geboten ([Matthäus 22,36–40](https://www.biblegateway.com/passage/?search=Matthew+22%3A36-40&version=NKJV)). Gott zu lieben heißt, seinem Wort unsere ganze Aufmerksamkeit zu schenken: beim Text zu bleiben, ihn im Zusammenhang zu lesen und nicht voreilig Schlüsse zu ziehen. Den Nächsten zu lieben heißt, sich in die Vorbereitung hineinzuhängen: Quellen prüfen, an die Menschen denken, die zuhören werden, und mit Herz daran arbeiten, dass die Botschaft sie verständlich erreicht.
+Für Jesus hängen das ganze Gesetz und die Propheten an diesen beiden Geboten ([Matthäus 22,36–40](https://www.bibleserver.com/LUT/Matth%C3%A4us22%2C36-40)). Gott zu lieben heißt, seinem Wort unsere ganze Aufmerksamkeit zu schenken: beim Text zu bleiben, ihn im Zusammenhang zu lesen und nicht voreilig Schlüsse zu ziehen. Den Nächsten zu lieben heißt, sich in die Vorbereitung hineinzuhängen: Quellen prüfen, an die Menschen denken, die zuhören werden, und mit Herz daran arbeiten, dass die Botschaft sie verständlich erreicht.
 
 ## Installieren und loslegen
 

@@ -27,7 +27,7 @@ Klicke auf **Referentenansicht starten**. Sie passt sich der Fensterbreite an. H
 
 | Computergroß | Tabletgroß | Handygroß |
 |---|---|---|
-| <img src="../../../guide/images/presenter-desktop.png" alt="Folienliste, aktuelle und nächste Folie und Notizen" width="300"> | <img src="../../../guide/images/presenter-tablet.png" alt="Aktuelle und nächste Folie neben dem Vortragstext" width="200"> | <img src="../../../guide/images/presenter-phone.png" alt="Große Vortragsnotizen und gut erreichbare Schaltflächen zum Blättern" width="140"> |
+| <img src="../images/presenter-desktop.png" alt="Folienliste, aktuelle und nächste Folie und Notizen" width="300"> | <img src="../../../guide/images/presenter-tablet.png" alt="Aktuelle und nächste Folie neben dem Vortragstext" width="200"> | <img src="../../../guide/images/presenter-phone.png" alt="Große Vortragsnotizen und gut erreichbare Schaltflächen zum Blättern" width="140"> |
 
 - **Weiter / Zurück:** **→ / Bild ab / Leertaste** bzw. **← / Bild auf**. Ein Präsentationsklicker braucht keine eigene Einrichtung.
 - **Übersicht** oder **O** zeigt alle Folien. Klicke auf eine oder tippe ihre Nummer und drücke **Enter**.

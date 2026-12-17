@@ -106,7 +106,7 @@ Você pode alterar nome, abreviação, idioma e licença antes de adicionar. **C
 Depois de incluir uma Bíblia, a **Mesa de estudo** tem três painéis lado a lado:
 
 <p align="center">
-  <img src="../../../guide/images/workspace.png" alt="Bíblia à esquerda, estudo no centro e fontes à direita" width="900">
+  <img src="../images/workspace.png" alt="Bíblia à esquerda, estudo no centro e fontes à direita" width="900">
 </p>
 
 | Painel | Onde fica | Para que serve |

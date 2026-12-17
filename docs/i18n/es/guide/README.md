@@ -7,7 +7,7 @@
 <p align="center"><em>Estudia con diligencia. Enseña con amor.</em></p>
 
 <p align="center">
-  <img src="../../../guide/images/workspace.png" alt="Abiding Word con Juan 15 a la izquierda, un estudio en el centro y los libros relacionados a la derecha" width="900">
+  <img src="../images/workspace.png" alt="Abiding Word con Juan 15 a la izquierda, un estudio en el centro y los libros relacionados a la derecha" width="900">
 </p>
 
 Esta guía te explica paso a paso cómo usar Abiding Word, con capturas de la aplicación. Los instaladores y los cuadros de diálogo del sistema pueden verse de otra forma en Windows y Linux. No necesitas conocimientos técnicos.

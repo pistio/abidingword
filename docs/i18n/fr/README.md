@@ -14,7 +14,9 @@ Lisez la Bible en gardant vos notes et vos sources sous les yeux. Gardez une tra
 
 [Lire les Écritures](#read-scripture) · [Étudier en s’appuyant sur ses sources](#study-with-your-sources) · [Enseigner et présenter](#teach-and-present) · [Installer et prendre en main](#install-and-get-started)
 
-![Le Bureau d’étude avec les Écritures, une étude et les sources associées côte à côte](../../../images/workspace.png)
+![Le Bureau d’étude avec les Écritures, une étude et les sources associées côte à côte](images/workspace.png)
+
+*L’interface est en français. L’étude présentée utilise une édition biblique anglaise.*
 
 <a id="read-scripture"></a>
 ## Lire les Écritures
@@ -31,11 +33,11 @@ Lisez un commentaire ou vos propres documents sans perdre le fil dans la Bible. 
 
 Passez de l’étude à l’enseignement, préparez des questions de discussion et exportez un document Word à remettre aux participants. Les notes privées de l’étude et de l’animateur en restent exclues. Pendant la présentation, gardez la diapositive suivante et vos notes à l’écran : le public ne voit que la présentation.
 
-![Le mode Présentateur affiche la diapositive en cours, la suivante et les notes de l’orateur](../../../images/presenter-desktop.png)
+![Le mode Présentateur affiche la diapositive en cours, la suivante et les notes de l’orateur](images/presenter-desktop.png)
 
 ## Aimer Dieu. Aimer son prochain.
 
-Jésus place ces commandements au cœur de la Loi et des Prophètes ([Matthieu 22,36–40](https://www.biblegateway.com/passage/?search=Matthew+22%3A36-40&version=NKJV)). Aimer Dieu, c’est consacrer toute notre attention à sa Parole : prendre le temps de lire le passage dans son contexte avant d’en tirer des conclusions. Aimer notre prochain, c’est s’investir dans la transmission : vérifier ses sources, penser à ceux qui écouteront et mettre du cœur à rendre le message clair.
+Jésus place ces commandements au cœur de la Loi et des Prophètes ([Matthieu 22,36–40](https://www.bible.com/fr/bible/93/MAT.22.36-40.LSG)). Aimer Dieu, c’est consacrer toute notre attention à sa Parole : prendre le temps de lire le passage dans son contexte avant d’en tirer des conclusions. Aimer notre prochain, c’est s’investir dans la transmission : vérifier ses sources, penser à ceux qui écouteront et mettre du cœur à rendre le message clair.
 
 <a id="install-and-get-started"></a>
 ## Installer et prendre en main

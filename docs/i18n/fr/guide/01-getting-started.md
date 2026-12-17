@@ -108,7 +108,7 @@ Vous pouvez modifier le nom, le nom abrégé, la langue et la licence avant l’
 Après l’ajout d’une Bible, trois **volets** sont disposés côte à côte :
 
 <p align="center">
-  <img src="../../../guide/images/workspace.png" alt="Trois volets : Écritures à gauche, Étude au centre, Sources à droite" width="900">
+  <img src="../images/workspace.png" alt="Trois volets : Écritures à gauche, Étude au centre, Sources à droite" width="900">
 </p>
 
 | Volet | Emplacement | À quoi il sert |

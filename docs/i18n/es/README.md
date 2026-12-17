@@ -14,7 +14,9 @@ Lee con la Biblia, tus apuntes y tus fuentes a la vista. Anota lo que descubres 
 
 [Lee las Escrituras](#lee-las-escrituras) · [Estudia con tus fuentes](#estudia-con-tus-fuentes) · [Enseña y presenta](#enseña-y-presenta) · [Instalación y primeros pasos](#instalación-y-primeros-pasos)
 
-![La mesa de estudio con las Escrituras, un estudio y varias fuentes relacionadas abiertos en paralelo](../../../images/workspace.png)
+![La mesa de estudio con las Escrituras, un estudio y varias fuentes relacionadas abiertos en paralelo](images/workspace.png)
+
+*La interfaz está en español. En el estudio de ejemplo se usa una edición bíblica en inglés.*
 
 ## Lee las Escrituras
 
@@ -28,11 +30,11 @@ Lee un comentario o tus propios materiales sin perder el hilo en la Biblia. Abre
 
 Convierte un estudio en una enseñanza, prepara preguntas para el grupo y exporta un material en Word para los participantes. Las notas privadas del estudio y del responsable no aparecen en ese documento. Al presentar, puedes ver la siguiente diapositiva y tus notas mientras el público ve solo la presentación.
 
-![Vista del presentador con la diapositiva actual, la siguiente y las notas](../../../images/presenter-desktop.png)
+![Vista del presentador con la diapositiva actual, la siguiente y las notas](images/presenter-desktop.png)
 
 ## Ama a Dios. Ama a tu prójimo.
 
-Jesús sitúa estos mandamientos en el centro de la Ley y los Profetas ([Mateo 22:36–40](https://www.biblegateway.com/passage/?search=Matthew+22%3A36-40&version=NKJV)). Amar a Dios es dedicar toda nuestra atención a su Palabra: detenernos en el pasaje, leerlo en su contexto y no sacar conclusiones precipitadas. Amar al prójimo es poner tiempo y corazón en enseñarla: contrastar las fuentes, pensar en quienes la van a escuchar y buscar la manera de transmitirla con claridad.
+Jesús sitúa estos mandamientos en el centro de la Ley y los Profetas ([Mateo 22:36–40](https://www.bible.com/es/bible/149/MAT.22.36-40.RVR1960)). Amar a Dios es dedicar toda nuestra atención a su Palabra: detenernos en el pasaje, leerlo en su contexto y no sacar conclusiones precipitadas. Amar al prójimo es poner tiempo y corazón en enseñarla: contrastar las fuentes, pensar en quienes la van a escuchar y buscar la manera de transmitirla con claridad.
 
 ## Instalación y primeros pasos
 

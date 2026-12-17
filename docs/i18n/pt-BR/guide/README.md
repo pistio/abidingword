@@ -4,7 +4,7 @@
 
 <p align="center"><em>Estude com dedicação. Ensine com amor.</em></p>
 
-<p align="center"><img src="../../../guide/images/workspace.png" alt="João 15 à esquerda, um estudo no centro e livros relacionados à direita" width="900"></p>
+<p align="center"><img src="../images/workspace.png" alt="João 15 à esquerda, um estudo no centro e livros relacionados à direita" width="900"></p>
 
 Boas-vindas! Este guia explica como usar o Abiding Word, passo a passo, com imagens do próprio programa. Você não precisa de conhecimento técnico.
 

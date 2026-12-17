@@ -34,7 +34,7 @@ Inicia la **vista del presentador**. Se adapta al tamaño de la pantalla:
 
 | En un ordenador | En una ventana de tamaño tableta | En una ventana de tamaño móvil |
 |---|---|---|
-| <img src="../../../guide/images/presenter-desktop.png" alt="Vista en ordenador: lista de diapositivas a la izquierda, diapositiva actual y siguiente en el centro y texto del orador a la derecha" width="300"> | <img src="../../../guide/images/presenter-tablet.png" alt="Vista en tableta: diapositiva actual y siguiente junto a las notas, y botones para avanzar y retroceder debajo" width="200"> | <img src="../../../guide/images/presenter-phone.png" alt="Vista en móvil: encabezado, texto del orador en letra grande y botones grandes para avanzar y retroceder" width="140"> |
+| <img src="../images/presenter-desktop.png" alt="Vista en ordenador: lista de diapositivas a la izquierda, diapositiva actual y siguiente en el centro y texto del orador a la derecha" width="300"> | <img src="../../../guide/images/presenter-tablet.png" alt="Vista en tableta: diapositiva actual y siguiente junto a las notas, y botones para avanzar y retroceder debajo" width="200"> | <img src="../../../guide/images/presenter-phone.png" alt="Vista en móvil: encabezado, texto del orador en letra grande y botones grandes para avanzar y retroceder" width="140"> |
 
 - Avanza o retrocede con los botones o las teclas **→ / Av Pág / Espacio** y **← / Re Pág**. Puedes usar un mando para presentaciones sin configurarlo.
 - La **vista general** (tecla **O**) muestra todas las diapositivas. Pulsa una para abrirla. También puedes escribir su número y pulsar **Intro**.

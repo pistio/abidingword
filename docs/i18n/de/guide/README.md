@@ -1,7 +1,7 @@
 <p align="center"><img src="../../../../resources/icons/abiding-word-logomark-color.svg" alt="" width="72"></p>
 <h1 align="center">Abiding Word – Handbuch</h1>
 <p align="center"><em>Gründlich studieren. In Liebe lehren.</em></p>
-<p align="center"><img src="../../../guide/images/workspace.png" alt="Abiding Word mit Johannes 15 links, einer Studie in der Mitte und passenden Büchern rechts" width="900"></p>
+<p align="center"><img src="../images/workspace.png" alt="Abiding Word mit Johannes 15 links, einer Studie in der Mitte und passenden Büchern rechts" width="900"></p>
 
 Willkommen! Dieses Handbuch führt dich Schritt für Schritt durch Abiding Word. Die Bilder stammen aus der App. Technische Vorkenntnisse brauchst du nicht.
 

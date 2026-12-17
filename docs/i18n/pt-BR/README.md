@@ -14,7 +14,9 @@ Leia com a Bíblia, suas anotações e suas fontes lado a lado. Registre o que d
 
 [Leia as Escrituras](#leia-as-escrituras) · [Estude com suas fontes](#estude-com-suas-fontes) · [Ensine e apresente](#ensine-e-apresente) · [Instale e comece a usar](#instale-e-comece-a-usar)
 
-![Mesa de estudo com a Bíblia, um estudo e fontes relacionadas abertos lado a lado](../../../images/workspace.png)
+![Mesa de estudo com a Bíblia, um estudo e fontes relacionadas abertos lado a lado](images/workspace.png)
+
+*A interface está em português do Brasil. O estudo de exemplo usa uma edição bíblica em inglês.*
 
 ## Leia as Escrituras
 
@@ -28,11 +30,11 @@ Leia um comentário bíblico ou seu próprio material sem perder o lugar na Bíb
 
 Transforme um estudo em material de ensino, prepare perguntas para discussão e exporte um material em Word para os participantes. As notas particulares do estudo e do líder não entram nesse material. Durante a apresentação, veja o próximo slide e suas notas enquanto o público vê apenas os slides.
 
-![Modo do apresentador com o slide atual, o próximo slide e as notas de apresentação](../../../images/presenter-desktop.png)
+![Modo do apresentador com o slide atual, o próximo slide e as notas de apresentação](images/presenter-desktop.png)
 
 ## Ame a Deus. Ame o próximo.
 
-Jesus coloca esses mandamentos no centro da Lei e dos Profetas ([Mateus 22:36–40, NKJV](https://www.biblegateway.com/passage/?search=Matthew+22%3A36-40&version=NKJV)). Amar a Deus é dedicar toda a atenção à sua Palavra: examinar a passagem em seu contexto antes de tirar conclusões. Amar o próximo é se empenhar para ensiná-la bem: conferir as fontes, pensar em quem vai ouvir e colocar o coração no trabalho de tornar a mensagem clara.
+Jesus coloca esses mandamentos no centro da Lei e dos Profetas ([Mateus 22:36–40, NVI](https://www.bibliaonline.com.br/nvi/mt/22/36-40)). Amar a Deus é dedicar toda a atenção à sua Palavra: examinar a passagem em seu contexto antes de tirar conclusões. Amar o próximo é se empenhar para ensiná-la bem: conferir as fontes, pensar em quem vai ouvir e colocar o coração no trabalho de tornar a mensagem clara.
 
 ## Instale e comece a usar
 

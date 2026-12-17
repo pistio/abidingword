@@ -7,7 +7,7 @@
 <p align="center"><em>부지런히 공부하고, 사랑으로 가르칩니다.</em></p>
 
 <p align="center">
-  <img src="../../../guide/images/workspace.png" alt="왼쪽에 요한복음 15장, 가운데에 성경공부, 오른쪽에 관련 자료가 열린 모습" width="900">
+  <img src="../images/workspace.png" alt="왼쪽에 요한복음 15장, 가운데에 성경공부, 오른쪽에 관련 자료가 열린 모습" width="900">
 </p>
 
 환영합니다! 실제 앱 화면을 보면서 Abiding Word를 사용하는 방법을 쉬운 말로 차근차근 소개합니다. Windows와 Linux에서 설치 화면이나 시스템 창은 다르게 보일 수 있습니다. 전문 지식이 없어도 따라 하실 수 있습니다.
