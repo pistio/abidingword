@@ -9,4 +9,4 @@ about: Tell me what helped, what got in your way, or what went wrong.
 What helped, or what got in your way?
 
 **If something went wrong:**  
-Which Abiding Word version and Windows version are you using? What steps reproduce the problem, what did you expect, and what happened instead?
+Which Abiding Word version and operating system version are you using? What steps reproduce the problem, what did you expect, and what happened instead?

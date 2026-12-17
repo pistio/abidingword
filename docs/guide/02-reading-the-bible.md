@@ -7,7 +7,7 @@
 The **Scripture** pane on the left is where you read.
 
 <p align="center">
-  <img src="images/scripture-pane.png" alt="The Scripture pane showing John 15 in the World English Bible" width="420">
+  <img src="images/scripture-pane.png" alt="John 15 open in the Scripture pane in the Berean Standard Bible." width="420">
 </p>
 
 ## Going to a passage

@@ -14,7 +14,7 @@ slide changes too. You only choose what your audience sees, in which order,
 and what only you see.
 
 <p align="center">
-  <img src="images/presentation.png" alt="A presentation made from a sermon: Start Presenter View, Export, and the list of slides; one slide is open, showing its heading from the teaching and a button to write your own" width="760">
+  <img src="images/presentation.png" alt="The slide editor for the sample sermon, with Start Presenter View and Export." width="760">
 </p>
 
 ## Making the slides
@@ -61,7 +61,7 @@ Click **Start Presenter View**. It adapts to your screen:
 
 | On a computer | On a tablet-sized window | On a phone-sized window |
 |---|---|---|
-| <img src="images/presenter-desktop.png" alt="Presenter View on a computer: all slides on the left, the current and next slide in the middle, the speaker's text on the right" width="300"> | <img src="images/presenter-tablet.png" alt="Presenter View on a tablet: the current and next slide beside the speaker's text, Back and Next below" width="200"> | <img src="images/presenter-phone.png" alt="Presenter View on a phone: the slide's heading, the speaker's text in large letters and big Back and Next buttons" width="140"> |
+| <img src="images/presenter-desktop.png" alt="Presenter View at desktop width with the current slide, next slide, and speaker-note area." width="300"> | <img src="images/presenter-tablet.png" alt="Presenter View at tablet width in the Linux app." width="200"> | <img src="images/presenter-phone.png" alt="Presenter View at phone width in the Linux app; this is a narrow-layout demonstration, not a mobile download." width="140"> |
 
 - **Next** and **Back**, or the keys **→ / Page Down / Space** and **← /
   Page Up**. A presentation clicker works without any setup.
@@ -89,11 +89,11 @@ Click **Start Presenter View**. It adapts to your screen:
 - Nothing can be edited here, so nothing changes by accident.
 
 <p align="center">
-  <img src="images/presenter-overview.png" alt="Overview: all nine slides as small pictures over the Presenter View, the current slide outlined" width="760">
+  <img src="images/presenter-overview.png" alt="Overview showing all six sample slides." width="760">
 </p>
 
 <p align="center">
-  <img src="images/presenter-view-panel.png" alt="The View panel open on the right of the Presenter View: Layout with three small pictures, text size, background and the other options" width="760">
+  <img src="images/presenter-view-panel.png" alt="The Presenter View controls for layout, text size, background and timer." width="760">
 </p>
 
 ### Your background in the Presenter View
@@ -136,15 +136,15 @@ While the audience screen is on:
   disconnected**. Click **Show again**.
 
 <p align="center">
-  <img src="images/presenter-pointer.png" alt="The Presenter View with the audience screen on: a yellow highlight under the heading and the red pointer on the current slide, the pointer, highlighter and clear buttons in its corner, and Blank audience screen between Back and Next" width="760">
+  <img src="images/presenter-pointer.png" alt="Presenter View with the audience window active and pointer, highlighter, Clear marks and Blank audience screen controls." width="760">
 </p>
 
 <p align="center">
-  <img src="images/presenter-audience-panel.png" alt="The Audience screen panel open over the Presenter View, offering Show in this window, with a quiet note that the audience sees only the slides" width="760">
+  <img src="images/presenter-audience-panel.png" alt="The presenter’s Audience screen panel, with single-screen choices and the note that viewers see slides only." width="760">
 </p>
 
 <p align="center">
-  <img src="images/presentation-audience.png" alt="The audience screen showing Psalm 80:8–16 in large type" width="640">
+  <img src="images/presentation-audience.png" alt="The sample slide in the audience view, without private notes or controls." width="640">
 </p>
 
 ### A Bible passage without losing your place
@@ -158,7 +158,7 @@ their screen for a moment, and **Return to slide** (or move on) to go back to
 your slide. You never lose your place, and your presentation is not changed.
 
 <p align="center">
-  <img src="images/presenter-scripture.png" alt="The Bible passage panel open in the Presenter View, with Psalm 80:8–16 and a button Show to audience" width="760">
+  <img src="images/presenter-scripture.png" alt="The Bible passage panel in Presenter View, previewing a Scripture reading." width="760">
 </p>
 
 ## Your church's slide design (templates)
@@ -192,9 +192,6 @@ There you can:
 
 Before anything is kept, Abiding Word shows you what it found:
 
-<p align="center">
-  <img src="images/template-import.png" alt="Check the imported design: what was taken over, what needs a look and what cannot be reproduced; the fonts with a choice of replacement; and for each kind of slide the layout it will use, with a small preview" width="640">
-</p>
 
 - **What was imported**, in three groups, each with a symbol and words:
   **Taken over**, **Needs a look** (for example a shadow that is not drawn,
@@ -228,7 +225,7 @@ many boxes to check. Shorten the text, or turn on **Make long text smaller
 to fit** for that box in the template.
 
 <p align="center">
-  <img src="images/presentation-template.png" alt="A presentation in the church template: the slide pictures show the template's background photo on the Scripture slides and its logo and footer on the others" width="640">
+  <img src="images/presentation-template.png" alt="Presentation slides using the fictional Study group template." width="640">
 </p>
 
 ### Making a simple template
@@ -246,7 +243,7 @@ slide you can tick **Own layout for this kind** and place its boxes —
   text may **shrink to fit** (down to a readable size).
 
 <p align="center">
-  <img src="images/template-designer.png" alt="The template designer: name, slide size, colours, fonts, background picture, logo, footer, and the Scripture layout with its boxes on a preview" width="640">
+  <img src="images/template-designer.png" alt="The editor for the fictional Study group template, including its Scripture layout." width="640">
 </p>
 
 It is deliberately simple: no animations, no slide masters, no drawing
@@ -261,7 +258,7 @@ simply show their built-in background again.
 Click **Export…**, choose a format and **Choose where to save…**:
 
 <p align="center">
-  <img src="images/presentation-export.png" alt="Export the presentation: PowerPoint, PDF slides, speaker sheet, Markdown, delivery package" width="360">
+  <img src="images/presentation-export.png" alt="Export options for the sample presentation." width="360">
 </p>
 
 | Format | What you get |

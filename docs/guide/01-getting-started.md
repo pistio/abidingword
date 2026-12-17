@@ -17,20 +17,19 @@ Scripture, Study and Teaching work offline once the app is installed. Setup
 may need an internet connection if Microsoft Edge WebView2 is missing. This
 release is installed manually; automatic Stable updates are not available yet.
 
-<details>
-<summary><strong>Linux and macOS</strong></summary>
+### Linux (x86-64)
 
-Test builds for Linux exist for testers. macOS has not been tested yet.
-Windows is the main system for now.
+Choose a [Linux download from the 0.5.0 release](https://github.com/pistio/abidingword/releases/tag/v0.5.0#linux-downloads-x86-64). The modern `.deb` was tested on Parrot OS 7.5 and in Debian 13 and Ubuntu 24.04 LTS containers. The portable archive was tested in a Fedora 44 container, with the host system’s GTK 3 and WebKitGTK 4.1 installed. Linux updates are manual.
 
-</details>
+> [!WARNING]
+> **Debian 12 and Chromebook Linux on Debian 12:** Debian has ended security support for WebKitGTK on this version. The separate compatibility download is not recommended for regular use. If you choose it, work offline with trusted local files and leave optional online features off. [Read the security advisory](https://lists.debian.org/debian-security-announce/2026/msg00142.html) before downloading. There is no macOS release yet.
 
 ## The first time you open it
 
 When you start Abiding Word for the first time, it looks like this:
 
 <p align="center">
-  <img src="images/first-start.png" alt="The empty workspace on first start, with an 'Add a Bible…' button on the left" width="900">
+  <img src="images/first-start.png" alt="The Study desk before any Bible, study or source has been added." width="900">
 </p>
 
 The left side says **"No Bible has been added yet."** That is the first
@@ -45,18 +44,18 @@ thing to fix.
 3. Click **Add…**.
 
 <p align="center">
-  <img src="images/add-bible.png" alt="The 'Add a Bible' screen with the 'Choose a Bible' list showing the Berean Standard Bible, an Add button, and an option to choose your own Bible files" width="760">
+  <img src="images/add-bible.png" alt="The Add a Bible picker, with the included Berean Standard Bible and the option to select your own files." width="760">
 </p>
 
 4. A small window asks you to confirm, showing the Bible's language and
    licence. Click **Continue** (or **Cancel** if you picked the wrong one).
 
 <p align="center">
-  <img src="images/add-bible-confirm.png" alt="The confirmation window: 'Add Berean Standard Bible?' with its language, licence, Cancel and Continue" width="760">
+  <img src="images/add-bible-confirm.png" alt="Confirmation before checking the bundled Berean Standard Bible." width="760">
 </p>
 
 5. Abiding Word checks every book, chapter and verse and shows what it found.
-   Click **Add this Bible** to finish.
+   Click **Add this Bible**. When you see **Bible added**, choose **Read it now** to open the Bible or **Edit details** to change how it is listed.
 
 These Bibles come with Abiding Word. All of them are free for everyone to use:
 
@@ -168,7 +167,7 @@ Once a Bible is added, the screen has three side-by-side areas, called
 **panes**:
 
 <p align="center">
-  <img src="images/workspace.png" alt="The three panes: Scripture on the left, Study in the middle, Sources on the right" width="900">
+  <img src="images/workspace.png" alt="The Study desk with John 15, the built-in True Vine study, and related notes in Sources." width="900">
 </p>
 
 | Pane | Where | What it is for |
@@ -177,28 +176,16 @@ Once a Bible is added, the screen has three side-by-side areas, called
 | **Study** | middle | Your studies: what you write, observe and conclude |
 | **Sources** | right | Your own books and notes that talk about the passage you are reading |
 
-Along the top is the **app bar**:
-
-| In the app bar | What it does |
-|---|---|
-| **Search** box (with *Scripture / Studies / Library* menu) | Searches the Bible, your studies or your library |
-| The two **pane buttons** | Show or hide the Scripture pane and the Sources pane |
-| The **gear** ⚙️ | Opens Settings |
+Use the left rail to switch between the **Study desk** (lamp), **Library** (books) and **Settings** (gear). In the top bar, use **Search…** to search Scripture, studies or sources, the **pane layout** button to show or hide the reference panes, and the **globe** to change the interface language.
 
 > [!TIP]
-> **Make room the way you like.**
-> - Drag the edge between two panes to make one wider.
-> - Use the small **‹ ›** arrows in a pane's header to move that pane left or right.
-> - Changed your mind? *Settings → Workspace layout → Reset layout* puts
->   everything back. Your studies are not affected.
+> Drag the dividers to resize the panes. To return to the starting arrangement, choose **Settings → Appearance → Desk layout → Reset layout**. This does not change your saved work.
 
 ## Your first study in one minute
 
-1. In the middle pane, type a passage under **What would you like to study?**,
-   for example `John 15:1-11`.
-2. Keep **Passage study** selected and click **Create study**.
-3. The Bible on the left opens at your passage, and your new study is ready to
-   write in.
+1. On the **Study desk**, choose **New study**.
+2. Choose a passage study and enter a reference such as `John 15:1–11`.
+3. Create the study. With a Bible added, you can read the passage beside your notes.
 
 Read more in [Studies](04-studies.md).
 
@@ -211,7 +198,7 @@ one folder:
 C:\Users\<your name>\AppData\Roaming\Abiding Word
 ```
 
-You can see the exact folder in **Settings**. To keep a copy safe, see
+On Linux, the location is part of your user data. On either platform, see the exact path under **Settings → About this installation → Data folder**. To keep a copy safe, see
 [Backups](08-settings-updates-backups.md#backups-by-hand).
 
 ---

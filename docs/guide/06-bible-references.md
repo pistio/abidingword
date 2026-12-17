@@ -15,7 +15,7 @@ back to your study afterwards.
 3. Click **Open in Bible**.
 
 <p align="center">
-  <img src="images/scripture-link.png" alt="A German devotional in the Sources pane, with 'Mal 4,3' clicked and the 'Open in Bible' menu showing" width="440">
+  <img src="images/scripture-link.png" alt="A Romans 8:1–4 reference in Notes on Abiding with Open in Bible." width="440">
 </p>
 
 The Scripture pane on the left now shows that passage.
@@ -26,7 +26,7 @@ Opening a reference never changes what your study is about. Abiding Word
 remembers where you came from:
 
 <p align="center">
-  <img src="images/back-to-study.png" alt="Romans 8 open on the left after following a reference, with a 'Back to John 15:1–11' button above it" width="900">
+  <img src="images/back-to-study.png" alt="The Scripture pane showing Romans 8 with a return link to the prior John 15 passage." width="900">
 </p>
 
 - **Back to John 15:1–11** (the main passage of your open study) takes you
@@ -133,7 +133,7 @@ taken for verses. German books use *15,4* and *V. 4*, Korean *15장 4절* and
 |---|---|
 | **Reading** view (every kind of file) | ✅ Yes |
 | **Original** view of EPUB and Word files | ✅ Yes |
-| **Original** view of a PDF | ✅ Yes (new; not in page headers and footers, sideways or right-to-left text, or scanned pages) |
+| **Original** view of a PDF | ✅ Yes (not in page headers and footers, sideways or right-to-left text, or scanned pages) |
 
 ---
 

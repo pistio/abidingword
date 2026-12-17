@@ -14,7 +14,7 @@ sermon, a group study, a lesson) is **Bible Teaching**: see
 ## Starting a study
 
 <p align="center">
-  <img src="images/new-study.png" alt="The new study form: 'What would you like to study?' with Passage study, Word study, Topic and Teaching preparation" width="700">
+  <img src="images/new-study.png" alt="The new study form with the available study types." width="700">
 </p>
 
 1. Click **New study** (or use the form you see on the start page).
@@ -64,7 +64,7 @@ A **project** groups studies that belong together, for example a sermon series,
 a Bible study course or a book of the Bible.
 
 <p align="center">
-  <img src="images/projects.png" alt="The Projects page with 'Gospel of John' and 'Romans sermon series' and a list of all studies" width="700">
+  <img src="images/projects.png" alt="The Studies list with the fictional Gospel of John project and built-in sample study." width="700">
 </p>
 
 Type a name under **New project** and click **Create project**. You don't have
@@ -73,7 +73,7 @@ to use projects. Until you do, all studies simply sit together.
 ## Inside a study
 
 <p align="center">
-  <img src="images/study.png" alt="The study 'Abiding in the Vine': back button, title, Bible Study / Bible Teaching, passages, and the parts Text and Observations, each with its own Add" width="700">
+  <img src="images/study.png" alt="The built-in True Vine study with its Scripture reference, study/teaching switcher, and Text section." width="700">
 </p>
 
 From top to bottom:
@@ -113,7 +113,7 @@ people use when they study the Bible: an observation, a question, an
 interpretation, an application and so on.
 
 <p align="center">
-  <img src="images/add-menu.png" alt="Add open at the end of the Context part, offering Writing, Observation, Question, Interpretation, Application and More types" width="700">
+  <img src="images/add-menu.png" alt="The Add menu in a study with text fields, questions and the available note types." width="700">
 </p>
 
 1. At the end of a part, click **+ Add**, then choose **Observation** (or
@@ -123,7 +123,7 @@ interpretation, an application and so on.
 3. Press **Ctrl + Enter** (or click **Save**). The note appears in that part.
 
 <p align="center">
-  <img src="images/findings.png" alt="Two notes in the Observations part: an observation linked to John 15:4–5 and a question linked to John 15:7" width="640">
+  <img src="images/findings.png" alt="An observation in the True Vine study with the text, saved quotation and source citation." width="640">
 </p>
 
 Each note shows its kind and its passage. Open **Details** to change its kind,

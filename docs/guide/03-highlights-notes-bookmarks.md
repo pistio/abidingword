@@ -20,7 +20,7 @@ lost.
 3. Choose **Add note**, **Highlight** (then pick a colour) or **Bookmark**.
 
 <p align="center">
-  <img src="images/verse-tools.png" alt="The 'Tools for verse 7' panel with Add note, Highlight and Bookmark, showing an existing note" width="420">
+  <img src="images/verse-tools.png" alt="The tools for Romans 8:7, with a saved note and mark controls." width="420">
 </p>
 
 The panel also shows the marks that are already there. In the picture, verse 7
@@ -40,7 +40,7 @@ Press **Esc** or click **✕** to close the panel.
 in whatever way helps you.
 
 <p align="center">
-  <img src="images/highlights.png" alt="Verses 5 and 9 highlighted in amber and green, verse 7 with a note marker" width="420">
+  <img src="images/highlights.png" alt="Amber and green highlights and a note/bookmark marker in Romans 8." width="420">
 </p>
 
 A small symbol after a verse shows that it has a note, a bookmark or a
@@ -53,7 +53,7 @@ marked: in the Bible (in Bible order) and in your books (book by book, in
 reading order).
 
 <p align="center">
-  <img src="images/marks.png" alt="The Marks list with highlights, a note and a bookmark in John 15" width="420">
+  <img src="images/marks.png" alt="Marks in the Bible and sources, filtered by kind, including the Romans 8 note and highlights." width="420">
 </p>
 
 - Choose **Bible and sources**, **Bible only** or **Sources only**.

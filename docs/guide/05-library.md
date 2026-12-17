@@ -28,9 +28,6 @@ the right ones beside the passage you are studying.
 2. Click **Choose a file…** and pick the file.
 3. Abiding Word reads it and shows a short summary first:
 
-<p align="center">
-  <img src="images/add-source.png" alt="The 'Add to library' summary: PDF, 3 pages, text extracted successfully, 1 Bible reference detected, with title, author, language, kind and sharing fields" width="900">
-</p>
 
 4. Check the **title**, **author** and **language**. The language matters:
    it decides how Bible references are read (a German book writes
@@ -46,7 +43,7 @@ The **Sources** pane on the right always lists the books in your library that
 deal with the passage open on the left, and says **why**:
 
 <p align="center">
-  <img src="images/sources.png" alt="The Sources pane: 'Sources for John 15:1–11' with four books and why each one is listed" width="440">
+  <img src="images/sources.png" alt="Related sources and recent sources in the Study desk’s Sources pane." width="440">
 </p>
 
 | It says | It means |
@@ -66,7 +63,7 @@ same book.
 ## Reading a book
 
 <p align="center">
-  <img src="images/source-reading.png" alt="'Notes on Abiding' open in the Sources pane, with the section 'John 15:1–11 — The True Vine' highlighted and Bible references underlined" width="440">
+  <img src="images/source-reading.png" alt="Notes on Abiding open in the Sources pane in Reading mode, with Scripture links." width="440">
 </p>
 
 - **Back to Sources** returns to the list.
@@ -85,7 +82,7 @@ same book.
 Click **Find** (or press **Ctrl+F**) and type a word.
 
 <p align="center">
-  <img src="images/find-in-source.png" alt="Find in 'Notes on Abiding': the word 'remain' typed, '1 of 2', and both places marked in the text" width="440">
+  <img src="images/find-in-source.png" alt="Find in Notes on Abiding, searching for remain." width="440">
 </p>
 
 - Every place the word appears is marked, and the counter says where you are,
@@ -128,7 +125,7 @@ In the **Original** view of a **PDF**, Bible references on the page are
 underlined too. Click one and choose **Open in Bible**:
 
 <p align="center">
-  <img src="images/pdf-original.png" alt="A PDF page in the Original view: the reference 'John 15:4' underlined, with 'Open in Bible' below it" width="900">
+  <img src="images/pdf-original.png" alt="A fictional PDF study note in Original view, with linked Bible references underlined." width="900">
 </p>
 
 - **Find** works here too: it opens the right page and marks the word when it
@@ -158,7 +155,7 @@ Abiding Word, never written into your file.
 When you select words, a small bar appears at the bottom of the reader:
 
 <p align="center">
-  <img src="images/source-selection.png" alt="Words selected in 'Notes on Abiding', with a small bar at the bottom: Selected text, Add note, Highlight" width="440">
+  <img src="images/source-selection.png" alt="A phrase selected in Notes on Abiding, with Add note, Highlight and Add to Study." width="440">
 </p>
 
 Highlighted words are coloured; words with a note are underlined with dots. A
@@ -167,7 +164,7 @@ see them, change a highlight's colour, edit or delete a note, or remove a
 bookmark:
 
 <p align="center">
-  <img src="images/source-marks.png" alt="A highlighted phrase and a note in 'Notes on Abiding', with the paragraph's marks open: the note and Edit note, Delete note" width="440">
+  <img src="images/source-marks.png" alt="A note marker and a marked phrase in Notes on Abiding." width="440">
 </p>
 
 - The five colours are the same as in the Bible. No colour has a fixed meaning.
@@ -181,7 +178,7 @@ Your marks are shown in the **Original** view too, on the real page, at any
 zoom:
 
 <p align="center">
-  <img src="images/pdf-marks.png" alt="A PDF page in the Original view with a phrase highlighted across two lines" width="900">
+  <img src="images/pdf-marks.png" alt="An amber highlight on the original PDF page." width="900">
 </p>
 
 - In a **PDF** you can also select words on the page and mark them: the same
@@ -189,7 +186,7 @@ zoom:
   are looking at, even a scanned page.
 
 <p align="center">
-  <img src="images/pdf-selection.png" alt="Words selected on a PDF page in the Original view, with the bar below the page: Selected text 'first readers before asking', Add note, Highlight" width="900">
+  <img src="images/pdf-selection.png" alt="Text selected in a PDF Original page, with the selection toolbar." width="900">
 </p>
 
 - In **EPUB** and **Word** documents your marks are shown on the page; to make
@@ -228,7 +225,7 @@ without losing where it came from.
    adds nothing.
 
 <p align="center">
-  <img src="images/add-to-study.png" alt="The Add to Study panel in the reader: the selected words with their author, title and section, a field for your own note, the kind, and the part of the study" width="440">
+  <img src="images/add-to-study.png" alt="A selected source quotation and citation in the Add to Study form." width="440">
 </p>
 
 - It works on words you select in **Reading** and on the pages of a **PDF**
@@ -246,7 +243,7 @@ under them, and where they come from. Click the source to open the book beside
 your study at those very words.
 
 <p align="center">
-  <img src="images/source-in-study.png" alt="A study note: the person's own words, the quoted words from the book in italics, and the citation 'Study group notes, Notes on Abiding, The True Vine' as a link" width="640">
+  <img src="images/source-in-study.png" alt="A study observation with saved source quotation and citation." width="640">
 </p>
 
 > [!NOTE]
@@ -275,7 +272,7 @@ instead.
 2. Type a word and press **Enter**.
 
 <p align="center">
-  <img src="images/search.png" alt="Library search for 'remain' with three results, each showing the book and exactly where the passage is" width="900">
+  <img src="images/search.png" alt="Library search for remain, showing a matching passage and its source." width="900">
 </p>
 
 Every result says exactly where it comes from: the book, the section or page.
@@ -308,24 +305,25 @@ of the file is deleted — **your original file is never touched**.
 **Settings → Sources** lists every book and document you have added:
 
 - **Find** by title, author or file name; **Filters** narrow the list by
-  category, language, file type, collection, tag, scanned files, or files
-  added more than once; **Sort by** title, author, category, date added,
+  source type, language, file type, category, tag, scanned files, or files
+  added more than once; **Sort by** title, author, source type, date added,
   language or status.
 - Click a source to see its file, how its text was read and any duplicates,
-  and to correct its **details** (title, author, category, year, publisher,
+  and to correct its **details** (title, author, source type, year, publisher,
   licence …). Its text and your marks are not changed.
-- **Collections** are your own folders, and can sit inside each other. A
-  source can be in several; its file is never copied. **Tags** work the same
-  way, and many can go on one source.
+- **Categories** group your sources without moving or copying their files. A
+  source can belong to several categories, and a category can have
+  subcategories. **Source type** describes what a source is, for example a
+  sermon or a commentary. **Tags** are additional labels.
 - **Add many…** adds several files or a whole folder (with its subfolders if
   you like). Abiding Word reads and checks each file, then shows one list:
   files already in your library or listed twice are not ticked, files that
-  cannot be added say why, and you can correct titles, authors and
-  categories, and put them all in a collection or give them tags, before
+  cannot be added say why, and you can correct titles, authors and source
+  types or assign a category and tags before
   **Add**. **Stop** works at any point; what was added stays. If the app is
   closed in the middle, Settings → Sources offers to **Continue**.
 - Tick several sources (or **Select all on this page**) to **Archive**,
-  **Move to Trash…**, add them to a collection or tag them all at once.
+  **Move to Trash…**, add them to a category or tag them all at once.
 - **Archived** sources are kept but stay out of your everyday lists; show them
   with **Show → Archived** and **Restore** them any time.
 - In **Trash**, **Restore** or **Delete permanently**. Deleting several at

@@ -31,7 +31,7 @@ Each part of a study has a small **💡 Help** button next to its title.
 5. Click **Ask**. You can **Stop waiting** at any time.
 
 <p align="center">
-  <img src="images/study-help-help-preview.png" alt="Help with the Observations part: what it looks at, the kind of help, and the list of what will be sent" width="900">
+  <img src="images/study-help-help-preview.png" alt="The Study Help preview listing the exact Scripture, writing and citations it would see before Ask. The screenshot uses a local placeholder configuration; no request was sent." width="900">
 </p>
 
 ### Reading the answer
@@ -53,9 +53,6 @@ that is not there is left out, and a point that relied on it is shown as
 the assistant's reasoning. Passages the assistant suggests can be opened
 with one click.
 
-<p align="center">
-  <img src="images/study-help-help-answer.png" alt="An answer: a summary, then points labelled In the Bible text and About your writing, each with the quoted words" width="900">
-</p>
 
 ### Using what helps
 
@@ -67,9 +64,6 @@ with one click.
   in this part. The note's words are prefilled: change anything first. The
   note says *Written with help from …* so you always know.
 
-<p align="center">
-  <img src="images/study-help-kept-note.png" alt="A note added from the help, marked Written with help from OpenAI" width="700">
-</p>
 
 ## While reading a book
 
@@ -82,9 +76,6 @@ The answer shows the author's own words; **Open in the source** takes you to
 exactly those words. **Add to Bible Study…** keeps a note that cites them,
 like *Add to Study* does.
 
-<p align="center">
-  <img src="images/study-help-source-answer.png" alt="Help with a passage of a library book: the selected words, and points labelled The author says with the author's words" width="900">
-</p>
 
 A scanned PDF without text cannot be used: the assistant works only from a
 book's text.
@@ -105,7 +96,7 @@ study, citing each passage. Only the passages you chose are used; nothing is
 searched.
 
 <p align="center">
-  <img src="images/study-help-compare.png" alt="The comparison tray with two passages, and a comparison: The authors partly agree, then each author's position" width="900">
+  <img src="images/study-help-compare.png" alt="Two fictional excerpts in the comparison tray before choosing Compare. No comparison was sent." width="900">
 </p>
 
 ---

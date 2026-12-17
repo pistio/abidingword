@@ -9,29 +9,24 @@
 <details>
 <summary><strong>Do I need the internet?</strong></summary>
 
-No. Abiding Word works completely offline. The internet is only used, now and
-then, to look for a newer version. If there is no connection, nothing changes.
+No internet connection is required for core reading, study and teaching after installation. Downloading editions and using optional online services does require a connection.
 
 </details>
 
 <details>
 <summary><strong>Is my data sent anywhere?</strong></summary>
 
-No. There is no account and no cloud. Your studies, notes and library stay in
-one folder on your computer (see [Backups](08-settings-updates-backups.md#backups-by-hand)).
+There is no Abiding Word account. Your studies, notes and library are kept on your computer. If you choose an optional remote assistant or online search, the feature sends the selected request to the configured service. See [Help with study and research](12-study-help.md) for what is shared, and [Backups](08-settings-updates-backups.md#backups-by-hand) for how to keep a local copy.
 
 </details>
 
 <details>
 <summary><strong>Does Abiding Word use artificial intelligence?</strong></summary>
 
-**Only if you want it, and only when you prepare to teach.** Everything else
-in Abiding Word can be traced to something real: a verse in a Bible, a page or
-heading in a book, something you wrote. When it says a book "mentions John
-15:5", the book really contains that reference.
+**Only if you turn on the optional AI Assistant and ask it for help.** Core study and reference matching do not require it.
 
 The **assistant** is optional and **off** until you turn it on in Settings. It
-helps with *your* writing in a teaching (see [Preparing to teach](10-teaching.md)):
+helps with [study and research](12-study-help.md) as well as [preparing to teach](10-teaching.md):
 
 - it acts only when you ask, and says first what it will see and where it goes;
 - it suggests, comments and checks; it never writes your sermon or lesson, and
@@ -46,7 +41,7 @@ helps with *your* writing in a teaching (see [Preparing to teach](10-teaching.md
 <details>
 <summary><strong>Which Bibles can I use?</strong></summary>
 
-Nine free Bibles come with Abiding Word: the **Berean Standard Bible** and
+Nine complete Bibles and four Greek New Testament editions come with Abiding Word. The nine complete Bibles are the **Berean Standard Bible** and
 the **World English Bible** (English); the **Lutherbibel 1912**, the
 **Schlachter-Bibel 1951** and the unrevised **Elberfelder 1905** (Deutsch);
 **성경전서 개역한글판** (한국어); **Louis Segond 1910** (Français);
@@ -70,18 +65,14 @@ translation uses different words. It is not lost.
 <details>
 <summary><strong>Why can't I click Bible references in a PDF's Original view?</strong></summary>
 
-For a PDF, the Original view shows the real printed pages. Making those pages
-clickable needs exact positions for every word, and that is planned for a
-coming version. Until then, use the **Reading** view, where every reference is
-clickable.
+The **Original** view shows the printed pages. A reliably recognised reference can be clickable there on a text PDF; headers, footers, sideways or right-to-left text and scanned pages can be excluded. If a reference is not underlined, try **Reading** view, or type it into Scripture. See [Bible references](06-bible-references.md).
 
 </details>
 
 <details>
 <summary><strong>My PDF can't be added. It says it is scanned.</strong></summary>
 
-Some PDFs are just photos of pages, with no real text inside. Abiding Word
-can't read those yet. Reading scanned pages is planned for the future.
+An image-only scan has no searchable text layer; Abiding Word does not run OCR. For an ordinary source, use a text-based copy or apply OCR separately if you have permission. Verify the resulting text against the original.
 
 </details>
 
@@ -96,7 +87,7 @@ Malachi when it has a capital M **and** a verse, like *Mal 4,3*.
 <details>
 <summary><strong>I moved the panes around and want the usual layout back.</strong></summary>
 
-**Settings → Workspace layout → Reset layout.** Your work is not affected.
+**Settings → Appearance → Desk layout → Reset layout.** Your work is not affected.
 
 </details>
 

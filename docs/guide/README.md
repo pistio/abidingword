@@ -7,11 +7,11 @@
 <p align="center"><em>Study with diligence. Teach with love.</em></p>
 
 <p align="center">
-  <img src="images/workspace.png" alt="Abiding Word with John 15 open on the left, a study in the middle and related books on the right" width="900">
+  <img src="images/workspace.png" alt="The Study desk with John 15, the built-in True Vine study, and related notes in Sources." width="900">
 </p>
 
 Welcome! This guide explains Abiding Word in everyday language, step by step,
-with pictures of the real program. You do not need any technical knowledge.
+with pictures of the real program. Installers and system dialogs may look different on Windows and Linux. You do not need any technical knowledge.
 
 > [!TIP]
 > New here? Read **Getting started** first. It takes about five minutes and
@@ -43,8 +43,7 @@ path: **read the Word → understand it → teach it**.
   Optional online tools send requests when you use them. See [Help with study and research](12-study-help.md) for what is shared when you use the assistant.
 - **Three panes side by side:** the Bible on the left, your study in the
   middle, and your own books on the right.
-- **Nothing is guessed.** When Abiding Word shows that a book mentions
-  John 15:5, it is because the book really says "John 15:5".
+- **Sources stay in view.** Open a recognised Bible reference from a book and check it against the passage.
 - **You are the author.** An optional assistant (off until you turn it on)
   can comment on and polish what you write when you prepare to teach. It
   never writes for you and never changes your text by itself (see
@@ -52,4 +51,4 @@ path: **read the Word → understand it → teach it**.
 - **Six languages:** English, Deutsch, 한국어, Français, Español and Português.
 
 > [!NOTE]
-> This guide covers [Abiding Word 0.5.0 for Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.0). Features marked *planned* are not available yet.
+> This guide covers [Abiding Word 0.5.0 for Windows and Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.0). Features marked *planned* are not available yet.

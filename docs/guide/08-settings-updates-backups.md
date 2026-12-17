@@ -4,11 +4,10 @@
 
 ---
 
-Click the **gear** ⚙️ at the top right to open **Settings**. **Back to
-workspace** stays at the top while you scroll (or press **Escape**).
+Click the **gear** in the left rail to open **Settings**. **Back to the desk** stays above the page; it takes you back to the study you left open.
 
 <p align="center">
-  <img src="images/settings.png" alt="Settings: a short list of sections, each one line with where it stands, and a jump list at the top" width="900">
+  <img src="images/settings.png" alt="Settings with the permanent left rail and a section list on the right." width="900">
 </p>
 
 Settings is a short list. Each section is **one line**: its name and where
@@ -17,9 +16,7 @@ a line, or press **Enter** or **Space** on it, to open or close that section;
 the others stay as they are. The row of names at the top jumps straight to a
 section and opens it. Abiding Word remembers which sections you left open.
 
-The sections, in order: **Updates**, **Appearance**, **Bible texts**,
-**Templates**, **Language**, **AI Assistant**, **Data and backup**, **About this installation**
-and **Coming in later versions**.
+Use the section links to move between **Updates**, **Appearance**, **Bible texts**, **Sources**, **Templates**, **Language**, **AI Assistant**, **Data and backup**, **About this installation** and **Coming in later versions**.
 
 > [!TIP]
 > Explanations wait behind a small **?** beside a setting, so Settings stays
@@ -34,7 +31,7 @@ stays behind, exactly as you left it. Close them with **Cancel**/**Back** or
 
 ## Updates
 
-**Stable 0.5.0** is a [manual Windows download](https://github.com/pistio/abidingword/releases/tag/v0.5.0). Settings identifies the Stable channel, but automatic Stable updates are not available yet. Back up your work before installing a later version.
+**0.5.0** is a [manual download for Windows and Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.0). The Windows installer identifies itself as Stable, but no automatic Stable feed is available yet. The Linux downloads do not include automatic updates. Back up your work before installing a later version.
 
 **Development/Test** is separate. In builds configured for that channel, **Settings → Updates → Check for updates** checks for a newer test version. Nothing changes in that channel as a result of the Stable release.
 
@@ -43,12 +40,11 @@ Core reading, Study and Teaching do not require an internet connection.
 ## Appearance
 
 <p align="center">
-  <img src="images/appearance.png" alt="Appearance: Theme Light, Dark or Match my computer; six background swatches (Parchment, Cream, Sage, Stone, Mist, Neutral); Reset layout" width="560">
+  <img src="images/appearance.png" alt="Appearance settings with theme, background, text and layout controls." width="560">
 </p>
 
-- **Theme:** *Light*, *Dark*, or *Match my computer* (follows your Windows
-  setting, and changes with it while Abiding Word is open — for example when
-  Windows switches to dark in the evening).
+- **Theme:** *Light*, *Dark*, or *Match my computer* (follows your system
+  setting where supported).
 - **Background:** six calm, low-glare backgrounds for long reading and
   writing (*Parchment*, *Cream*, *Sage*, *Stone*, *Mist*, *Neutral*). Each
   has a light and a dark version: you choose one of the six, and it follows
@@ -58,16 +54,16 @@ Core reading, Study and Teaching do not require an internet connection.
   computer.
 
 <p align="center">
-  <img src="images/workspace-dark.png" alt="The workspace in the dark theme" width="900">
+  <img src="images/workspace-dark.png" alt="The Study desk in dark mode, with the World English Bible on the left." width="900">
 </p>
 
-**Workspace layout → Reset layout** puts the three panes back in their usual
+**Desk layout → Reset layout** puts the three panes back in their usual
 order and size. Your studies and library are not touched.
 
 ## Bible texts
 
 <p align="center">
-  <img src="images/bible-texts.png" alt="Bible texts opened: the World English Bible with Details and Remove buttons, and 'Add a Bible…'" width="660">
+  <img src="images/bible-texts.png" alt="Bible texts settings with the installed World English Bible." width="660">
 </p>
 
 - **Add a Bible…** adds one of the free Bibles included with Abiding Word
@@ -92,7 +88,7 @@ order and size. Your studies and library are not touched.
 ## Sources
 
 Your books and documents: find, sort, correct their details, organise them in
-collections and tags, archive them, and restore or delete them from Trash.
+categories and tags, archive them, and restore or delete them from Trash.
 See [Looking after your library](05-library.md#looking-after-your-library-settings--sources).
 
 ## Templates
@@ -129,18 +125,18 @@ Français, Español or Português**. The change is immediate. Your studies,
 notes and Bibles stay exactly as they are.
 
 <p align="center">
-  <img src="images/german-ui.png" alt="Abiding Word with German menus and buttons" width="900">
+  <img src="images/german-ui.png" alt="The Study desk with its German interface and unchanged English Bible text." width="900">
 </p>
 
 ## AI Assistant
 
-The AI Assistant (artificial intelligence) helps when you
+The AI Assistant (artificial intelligence) can help with [study](12-study-help.md) and when you
 [prepare to teach](10-teaching.md). It is **off** until you tick **Use the AI
 Assistant**; until then this section only says *Turn on the AI Assistant to
 choose a service and check the connection.*
 
 <p align="center">
-  <img src="images/settings-assistant.png" alt="AI Assistant opened: Use the AI Assistant, Service, Key with 'How do I get a key?' opened as numbered steps, Model with a link to the current models, Check the connection, Advanced, and the optional extras" width="560">
+  <img src="images/settings-assistant.png" alt="AI Assistant settings with the assistant off and the option to turn it on." width="560">
 </p>
 
 Once it is on, set it up from top to bottom:

@@ -12,7 +12,7 @@ Read with your Bible, notes and sources side by side. Keep track of what you fou
 
 [Read Scripture](#read-scripture) · [Study with your sources](#study-with-your-sources) · [Teach and present](#teach-and-present) · [Install and get started](#install-and-get-started)
 
-![The Study Desk with Scripture, a study and related sources open side by side](images/workspace.png)
+![The Study desk with John 15, the built-in True Vine study, and related notes in Sources.](images/workspace.png)
 
 ## Read Scripture
 
@@ -26,7 +26,7 @@ Read a commentary or your own material without losing your place in Scripture. F
 
 Turn a study into a teaching, prepare discussion questions and export a Word handout for participants. Private Study and leader notes stay out of the participant handout. When presenting, keep the next slide and your speaker notes in view while the audience sees only the presentation.
 
-![Presenter View with the current slide, next slide and speaker notes](images/presenter-desktop.png)
+![Presenter View at desktop width with the current slide, next slide, and speaker-note area.](images/presenter-desktop.png)
 
 ## Love God. Love your neighbour.
 

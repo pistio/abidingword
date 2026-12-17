@@ -11,124 +11,95 @@ close at hand, and, only if you want, an **assistant** can give you a second
 pair of eyes.
 
 <p align="center">
-  <img src="images/teaching.png" alt="Bible Teaching for a study: the title, the line with Info, the teaching switcher and + New Bible Teaching, the central message, the introduction and the main points" width="900">
+  <img src="images/teaching.png" alt="The sample sermon in Bible Teaching, with Materials and the teaching sections." width="900">
 </p>
 
 A **Bible study** asks *what does this text mean?* A **Bible teaching** asks
-*how will I communicate it?* A teaching is always prepared from a study, so
-your notes, passages and sources are at hand without being copied.
+*how will I communicate it?* Open a teaching from a study to keep the study
+close. Within a project you can also prepare a teaching independently and
+link a study later.
 
 ## Starting
 
-1. Open your study. (Or, on the new-study form, choose **Teaching
-   preparation**: Abiding Word makes a passage study and opens its Bible
-   Teaching side.)
-2. Under the study's title, click **Bible Teaching** (click **Bible Study**
-   to go back).
-3. Choose one of three formats:
-   - **Message** (a sermon or a talk: choose which);
-   - **Group Bible study** (in German *Hauskreis*, in Korean 소그룹 성경공부),
-     led by questions;
-   - **Interactive lesson** (*Bibelunterricht*), in steps, for a class, a
-     youth group or children.
+1. Open a study and choose **Bible Teaching** below its title. Choose
+   **Bible Study** to return. You can also start a teaching from a project.
+2. Under **What would you like to prepare?**, choose a template:
+   - **Group Bible Study — Observation, Understanding, Application**
+   - **Sermon / Talk**
+   - **Bible Lesson — Children / Youth**
+   - **Blank template** to start with no sections
+3. If you have saved templates, they appear under **Start from**. Give the
+   teaching a title, or keep the suggestion, then choose **Start**.
 
-   If you have templates of your own for that format, **Start from** lets you
-   pick one of them or the built-in one (see below). A line under the choices
-   says what it gives you to work in, and what it starts with.
-4. Change the title if you like, and click **Start**.
-
-Teachings made before v0.19 keep their kind (*Youth*, *Children*, *Other*…):
-each belongs to one of the three formats and opens exactly as before.
-
-Nothing is written for you. A lesson starts with a few empty steps (for
-children: *Welcome, Bible story, Question, Activity, Prayer*); the other kinds
-start empty.
-
-These starting shapes are only a beginning, not a method you must follow. A
-sermon or talk has an introduction and a conclusion with as many main points
-between them as you add; a group study starts with no questions rather than
-an empty one to delete; the children's *Bible story* is a Bible-reading step.
+Templates arrange the parts; they do not write the teaching. New templates
+use an editor made of sections and writing blocks. An existing teaching or
+an older saved template may still open in the earlier editor.
 
 ### Your own templates
 
-If you often prepare the same shape of teaching (a youth evening that always
-starts with a game, say), make it a **template**: in the teaching's **Info**,
-click **Save as my template**, give it a name and save. The template keeps
-the kind of teaching and its points, questions or steps in order. A lesson's
-steps keep their titles and kinds. A sermon's points and a group study's
-questions start without titles, because they are the teaching itself. Nothing
-you wrote comes with it.
+Next to **Materials**, open **Teaching options** (the three dots), then
+**Info → Save as my template**. Name the template and save it. It keeps the
+structure, not the writing you put into it. You can also manage templates in
+**Settings → Templates → Bible Teaching**. Changing a template does not
+change an existing teaching.
 
-You can also make one in **Settings → Templates → Bible Teaching**: **New
-Bible Teaching template…**, or **Save as my template** beside a built-in
-one. A new teaching takes a copy of its template, so changing or deleting a
-template never changes a teaching.
-
-One study can lead to **several teachings**, for example a Sunday sermon, a
-group Bible study and a children's lesson. On the quiet line under the
-teaching's title, click **+ New Bible Teaching**, choose its format
-and click **Start**. Each teaching is its own: nothing in the study or in your
-other teachings changes. Once there is more than one, switch between them with
-**Teaching:** on the same line.
+To start another teaching from the same study, open **Teaching options →
+New Teaching**. Once you have more than one, use the teaching list in
+**Teaching options** to switch. Teachings in a project are also accessible
+from its **Teaching** area.
 
 ## A canvas for each kind of teaching
 
-Your writing comes first. Under the title, one quiet line holds **Info**,
-**Teaching:** (to switch between teachings), **+ New Bible Teaching** and the
-Bible text it is about. **Info** opens *Bible Teaching information* over the
-teaching: the *kind*, **who it is for** and the **purpose** (a draft, written
-only with **Save**), what the whole teaching uses from your study, **Save as
-my template** and **Delete this teaching**.
-
-The main canvas follows the kind of teaching:
-
-| Kind | Around the main part | The main part | Each item has |
-|---|---|---|---|
-| **Sermon**, Youth, Talk, Other | Central message · Introduction · Conclusion | **Main points** | a title, an explanation, an application, an illustration or example |
-| **Group Bible study** | What the group should discover · Opening · Closing | **Questions and answers** | the question, where it may lead, follow-up questions, notes for leading |
-| **Children**, Lesson | The one thing to remember | **Lesson plan**: steps in order | a kind of step and what that kind needs (see below) |
+In the current editor the template provides an outline: for example,
+**Sermon / Talk** starts with **Introduction**, **Main part** and
+**Conclusion**. Use the **Teaching outline** to move between sections.
+**Bible Lesson — Children / Youth** starts with **Preparation**, **Story**,
+**Explanation**, **Questions**, **Activity** and **Reflection**.
 
 <p align="center">
-  <img src="images/teaching-lesson.png" alt="A children's lesson just started: 'The one thing to remember', and the lesson plan with Step 1 'Welcome' (Teaching) and Step 2 'Bible story' (Bible reading)" width="700">
+  <img src="images/teaching-lesson.png" alt="A children’s Bible Lesson for Psalm 23 with Preparation, Story and Questions sections." width="760">
 </p>
 
-In a lesson, each **step** says what kind of step it is, and shows the fields
-that kind needs:
+Add and arrange the blocks you need. Open **Teaching options** for the
+linked study, teaching information, switching and canvas view controls.
+**Materials** remains next to the title.
 
-| Kind of step | You write |
-|---|---|
-| **Teaching** | what you will say |
-| **Bible reading** | how you will read or tell it (add the passage with *Scripture*) |
-| **Question** | the question, and the answers to listen for |
-| **Activity** | how it works, and what you need |
-| **Picture** | what it shows and when you show it (find or make the picture with the assistant) |
+Keep private planning in leader-only blocks. Use **Show this to
+participants** only for blocks you intend to include in participant
+materials. Review the appropriate version in **Materials** before exporting.
 
-**Notes for yourself** (reminders while you teach) are folded away at the end
-of every kind; the line says when it holds something. They are never part of
-the Materials. Changing the kind of a teaching, or of a step, never loses anything:
-a field with writing in it is always shown.
+### Earlier teachings
 
-In a lesson, **Add a step** asks which kind of step to add: *Teaching*,
-*Bible reading*, *Question*, *Activity* or *Picture*.
+If an earlier teaching opens in the original editor, the main area is
+organised by its format:
 
-Everything is **saved as you type**. Move an item with the ▲ ▼ buttons
-beside it; delete it with 🗑 (if you wrote in it, you are asked first).
+| Kind | Around the main part | The main part |
+|---|---|---|
+| Sermon, youth, talk or other | Central message, introduction and conclusion | Main points |
+| Group Bible study | What the group should discover, opening and closing | Questions and answers |
+| Lesson or children | The one thing to remember | Lesson plan with steps such as Teaching, Bible reading or Activity |
+
+Your earlier writing stays with the teaching. Start a fresh teaching with a
+current built-in template to use the newer editor.
 
 ## Using your study
 
-- **Use something from your study** puts one of your study's notes (an
-  observation, a question, an insight…) under the whole teaching or under an
-  item. It stays in your study: if you change it there, it changes here too,
-  and **Stop using this here** (✕) never deletes it. A note you made from a
-  book still shows its quotation and opens the book at those words.
-- **Add a passage** names a Bible passage for the whole teaching or for one
-  item. Click it to open it in the Bible. It is not added to your study's
-  own passages.
+- In the current editor, open **Teaching options → Add from Bible Study**.
+  Choose what to bring across. These are editable copies that keep their
+  source and start as leader-only. Editing the original study later does not
+  change the copies.
+- In the earlier editor, **Use something from your study** links to the
+  original note. Changes to that note appear in the linked teaching;
+  **Stop using this here** removes the link, not the study note.
+- An added Bible passage opens in Scripture when you select its reference.
 
 ## Materials: what your teaching becomes
 
 Click **Materials** next to the teaching's title to see what you can prepare
-from it. What is offered depends on the kind of teaching:
+from it. In the current editor, look for the participant material if you
+want a handout. Its preview shows what will be shared; leader-only blocks
+and notes you have not shared stay out. In the earlier editor, the names
+depend on the kind of teaching:
 
 | Kind of teaching | Materials |
 |---|---|
@@ -136,7 +107,7 @@ from it. What is offered depends on the kind of teaching:
 | Group Bible study | **Presentation**, **Leader’s guide** (the questions with where each may lead), **Question sheet** (the questions for the group) |
 | Lesson, children | **Presentation**, **Teacher’s guide** (the lesson step by step), **Worksheet** (its questions and activities with room to write or draw) |
 
-Each one opens straight away as the page it will be. It is put together from
+Open a material to preview it before exporting. It is put together from
 what you wrote in the teaching, in its order, word for word: nothing is written
 for you, and a part you left empty is simply left out. To change it, change the
 teaching; it changes here too. Opening a material never changes your teaching.
@@ -149,7 +120,7 @@ teaching; it changes here too. Opening a material never changes your teaching.
 - **Save as a text file…** saves it as Markdown, a plain text file any editor opens.
 - **Copy the text** puts it on the clipboard for a document or an email.
 
-A few plain choices sit beside it. **My notes for myself** adds your notes to the
+Some choices depend on the format and editor. **My notes for myself** adds your notes to the
 manuscript; they are never put on a sheet for others. A question sheet is for
 the group: only the title, the passage and the questions. Your notes on where a
 question may lead, follow-up questions and notes for leading are on it only when
@@ -170,12 +141,9 @@ package as in the presentation itself.
 
 The AI Assistant is **off** until you turn it on in **Settings → AI
 Assistant** (see [Settings](08-settings-updates-backups.md#ai-assistant)).
-When it is on, each part of your teaching has a small **💡 AI Help** button
-(*Help from the AI Assistant*).
+When enabled, choose **AI Help** beside the writing you want help with. The
+**What would help?** menu appears. Nothing is sent until you ask.
 
-<p align="center">
-  <img src="images/teaching-help.png" alt="The AI Assistant's panel floating over the workspace: a suggested wording for the introduction shown as a comparison, with Use this wording; the teaching underneath has not moved" width="900">
-</p>
 
 > [!IMPORTANT]
 > **You are the author.** The assistant never writes your teaching for you
@@ -188,7 +156,7 @@ When it is on, each part of your teaching has a small **💡 AI Help** button
 goes back, **Escape** again closes the menu):
 
 <p align="center">
-  <img src="images/teaching-menu.png" alt="The Help menu: Improve my wording, Review what I wrote, Help with structure, Ideas and illustrations, Look something up, and Ask for something else…" width="560">
+  <img src="images/teaching-menu.png" alt="AI Help in a teaching section, showing the choices for wording, review, structure and other help." width="560">
 </p>
 
 | Category | Ask for… |
