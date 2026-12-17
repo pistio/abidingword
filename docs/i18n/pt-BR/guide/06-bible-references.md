@@ -12,13 +12,13 @@ Um livro da biblioteca pode citar *Romanos 8:1* ou *Joh 15,5*. Você pode abrir 
 
 As referências reconhecidas aparecem sublinhadas. Clique no trecho e escolha **Abrir na Bíblia**. A passagem aparece no painel esquerdo.
 
-<p align="center"><img src="../../../guide/images/scripture-link.png" alt="Referência Mal 4,3 em um devocional alemão, com a opção de abrir na Bíblia" width="440"></p>
+<p align="center"><img src="../images/scripture-link.png" alt="Referência em português com a opção Abrir na Bíblia" width="440"></p>
 
 ## Volte à passagem anterior
 
 Abrir uma referência não muda o assunto do estudo. O botão **Voltar a João 15:1–11**, por exemplo, retoma a passagem principal do estudo. As setas **← →** percorrem as passagens já visitadas.
 
-<p align="center"><img src="../../../guide/images/back-to-study.png" alt="Romanos 8 aberto com botão para voltar à passagem principal do estudo, João 15:1–11" width="900"></p>
+<p align="center"><img src="../images/back-to-study.png" alt="Romanos 8 aberto e comando para retornar à passagem do estudo" width="900"></p>
 
 ## Cada idioma tem suas convenções
 

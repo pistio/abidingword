@@ -11,7 +11,7 @@ Quand l’enseignement est rédigé, Abiding Word vous aide à **le présenter**
 Rien de nouveau à rédiger : la présentation est **tirée de l’enseignement** et suit ses modifications. Changez un point dans l’enseignement et sa diapositive se met à jour. Vous choisissez simplement ce que le public voit, dans quel ordre, et ce qui reste visible pour vous seul.
 
 <p align="center">
-  <img src="../../../guide/images/presentation.png" alt="Présentation d’une prédication, avec l’accès au mode Présentateur, l’export et les diapositives, dont une ouverte avec son titre et le bouton de personnalisation" width="760">
+  <img src="../images/presentation.png" alt="Présentation issue de l’enseignement fictif sur Jean 15." width="760">
 </p>
 
 ## Créer les diapositives
@@ -34,9 +34,9 @@ Sous **Nom, présentation visuelle, Bible et durée visée**, choisissez l’**a
 
 Cliquez sur **Lancer le mode présentateur**. Il s’adapte à la taille de la fenêtre :
 
-| Sur ordinateur | Fenêtre de la taille d’une tablette | Fenêtre de la taille d’un téléphone |
+| Sur ordinateur | Fenêtre de la taille d’une tablette | Fenêtre très étroite |
 |---|---|---|
-| <img src="../images/presenter-desktop.png" alt="Les diapositives à gauche, la diapositive actuelle et la suivante au centre, le texte de l’orateur à droite" width="300"> | <img src="../../../guide/images/presenter-tablet.png" alt="Diapositives actuelle et suivante à côté du texte de l’orateur, boutons Précédent et Suivant en bas" width="200"> | <img src="../../../guide/images/presenter-phone.png" alt="Titre de la diapositive, texte de l’orateur en gros caractères, grands boutons Précédent et Suivant" width="140"> |
+| <img src="../images/presenter-desktop.png" alt="Mode présentateur : diapositives, commandes et notes pour l’enseignement fictif sur Jean 15." width="300"> | <img src="../images/presenter-tablet.png" alt="Mode présentateur du même enseignement dans une fenêtre de taille intermédiaire." width="200"> | Disposition non illustrée dans cette version de bureau. |
 
 - Avancez ou reculez avec **Suivante** et **Précédente**, ou avec **→ / Page suivante / Espace** et **← / Page précédente**. Une télécommande de présentation fonctionne sans configuration.
 - **Vue d’ensemble** (ou **O**) affiche toutes les diapositives. Cliquez sur l’une d’elles pour y accéder, ou saisissez son numéro puis appuyez sur **Entrée**.
@@ -47,11 +47,11 @@ Cliquez sur **Lancer le mode présentateur**. Il s’adapte à la taille de la f
 - Rien n’est modifiable dans cette vue, donc rien ne change par mégarde.
 
 <p align="center">
-  <img src="../../../guide/images/presenter-overview.png" alt="Vue d’ensemble : neuf miniatures par-dessus le mode Présentateur, la diapositive en cours est encadrée" width="760">
+  <img src="../images/presenter-overview.png" alt="Vue d’ensemble des diapositives de l’enseignement fictif." width="760">
 </p>
 
 <p align="center">
-  <img src="../../../guide/images/presenter-view-panel.png" alt="Panneau Affichage à droite : trois dispositions illustrées, taille du texte, fond et autres options" width="760">
+  <img src="../images/presenter-view-panel.png" alt="Panneau Affichage du mode présentateur, avec disposition et taille du texte." width="760">
 </p>
 
 ### Votre arrière-plan en mode Présentateur
@@ -76,15 +76,15 @@ Lorsque l’écran du public est allumé :
 - Si la fenêtre du public est fermée par erreur ou si le projecteur est débranché, le mode Présentateur conserve votre position et signale que l’écran du public est déconnecté. Cliquez sur **Montrer à nouveau**.
 
 <p align="center">
-  <img src="../../../guide/images/presenter-pointer.png" alt="Mode Présentateur avec écran du public actif, surlignage jaune, pointeur rouge, outils de marquage et commande de masquage de l’écran" width="760">
+  <img src="../images/presenter-pointer.png" alt="Commandes de pointeur et surligneur pour l’écran de l’auditoire." width="760">
 </p>
 
 <p align="center">
-  <img src="../../../guide/images/presenter-audience-panel.png" alt="Panneau Écran du public par-dessus la présentation : afficher dans cette fenêtre et rappel que le public ne voit que les diapositives" width="760">
+  <img src="../images/presenter-audience-panel.png" alt="Commandes de l’écran de l’auditoire en mode présentateur." width="760">
 </p>
 
 <p align="center">
-  <img src="../../../guide/images/presentation-audience.png" alt="L’écran du public ne montre que la diapositive, sans commandes ni notes privées." width="640">
+  <img src="../images/presentation-audience.png" alt="Diapositive française sur l’écran de l’auditoire, sans notes d’orateur." width="640">
 </p>
 
 ### Consulter un passage sans perdre sa place
@@ -92,7 +92,7 @@ Lorsque l’écran du public est allumé :
 Cliquez sur **Passage biblique** pour consulter un passage quelconque, dont ceux de la présentation. Saisissez-le naturellement dans la langue de votre choix : *John 15:5*, *Joh 15,5*, *Johannes 15,5*, *Jean 15,5*, *요한복음 15장 5절*, *Иоанна 15:5* et *约翰福音 15:5* mènent au même passage, quelle que soit la langue de l’interface (voir [Références bibliques](06-bible-references.md#typing-a-passage-in-any-language)). Vous le lisez en privé. Cliquez sur **Montrer à l’auditoire** pour le mettre un instant à l’écran, puis sur **Revenir à la diapositive**, ou avancez pour reprendre. Votre position et votre présentation sont préservées.
 
 <p align="center">
-  <img src="../../../guide/images/presenter-scripture.png" alt="Aperçu d’une lecture biblique dans le mode Présentateur." width="760">
+  <img src="../images/presenter-scripture.png" alt="Panneau Passage biblique dans le mode présentateur." width="760">
 </p>
 
 ## Diapositives aux couleurs de votre église (modèles)
@@ -133,7 +133,7 @@ Choisissez le modèle sous les réglages d’apparence de la présentation. Les 
 Si un texte est **trop long pour son cadre**, sa taille n’est pas réduite en silence. Un message apparaît sur la diapositive, le nombre de diapositives concernées figure au-dessus de la liste et, après export, le nombre de cadres à vérifier est indiqué. Raccourcissez le texte ou activez la **réduction du texte long pour l’ajuster au cadre** dans le modèle.
 
 <p align="center">
-  <img src="../../../guide/images/presentation-template.png" alt="Présentation avec modèle d’église : photos de fond sur les diapositives bibliques, logo et pied de page sur les autres" width="640">
+  <img src="../images/presentation-template.png" alt="Réglage de présentation visuelle avec le modèle fictif Modèle de la salle : Lueur sélectionné." width="640">
 </p>
 
 ### Créer un modèle simple
@@ -145,7 +145,7 @@ Si un texte est **trop long pour son cadre**, sa taille n’est pas réduite en 
 - Choisissez la taille, l’alignement, la couleur, le gras ou l’italique, et indiquez si le texte long peut être **réduit pour tenir dans le cadre**, jusqu’à une taille lisible.
 
 <p align="center">
-  <img src="../../../guide/images/template-designer.png" alt="Éditeur de modèle : nom, format, couleurs, polices, fond, logo, pied de page et aperçu des cadres d’une diapositive biblique" width="640">
+  <img src="../images/template-designer.png" alt="Éditeur de modèle de diapositives dans Abiding Word en français." width="640">
 </p>
 
 Cet éditeur reste simple par choix : ni animations, ni masques de diapositives, ni outils de dessin. Pour aller plus loin, créez le modèle dans PowerPoint et importez-le.
@@ -157,7 +157,7 @@ Dans **Gérer les modèles**, utilisez la commande d’enregistrement dans un fi
 Cliquez sur **Exporter…**, sélectionnez un format et choisissez l’emplacement d’enregistrement.
 
 <p align="center">
-  <img src="../../../guide/images/presentation-export.png" alt="Formats d’export : PowerPoint, diapositives PDF, fiche d’orateur, Markdown et dossier de présentation" width="360">
+  <img src="../images/presentation-export.png" alt="La boîte de dialogue française pour exporter une présentation." width="360">
 </p>
 
 | Format | Contenu |

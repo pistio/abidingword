@@ -15,7 +15,7 @@ Quand un livre de votre bibliothèque cite un passage comme *Romains 8,1* ou *Jo
 3. Cliquez sur **Ouvrir dans la Bible**.
 
 <p align="center">
-  <img src="../../../guide/images/scripture-link.png" alt="Après un clic sur Mal 4,3 dans un ouvrage allemand, le menu Ouvrir dans la Bible apparaît dans Sources" width="440">
+  <img src="../images/scripture-link.png" alt="Le menu Ouvrir dans la Bible pour le lien Jean 15,5 du document fictif." width="440">
 </p>
 
 Le volet des Écritures, à gauche, affiche le passage.
@@ -25,7 +25,7 @@ Le volet des Écritures, à gauche, affiche le passage.
 Ouvrir une référence ne change pas le sujet de votre étude. Abiding Word conserve votre position de départ :
 
 <p align="center">
-  <img src="../../../guide/images/back-to-study.png" alt="Romains 8 est ouvert à gauche après avoir suivi une référence. Au-dessus, un bouton permet de revenir à Jean 15,1–11" width="900">
+  <img src="../images/back-to-study.png" alt="Le volet Bible montre le retour à Jean 15,1–11 après l’ouverture de Jean 15,5." width="900">
 </p>
 
 - **Revenir à Jean 15,1–11** (le passage principal de l’étude ouverte) vous y ramène directement.

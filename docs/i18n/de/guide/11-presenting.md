@@ -8,7 +8,7 @@
 
 Aus einer fertigen Lehreinheit entstehen Folien für das Publikum, eine Referentenansicht für dich und Dateien zum Mitnehmen: PowerPoint, PDF oder ein Vortragsblatt fürs Handy. Du musst nichts neu schreiben. Die Folien folgen ihren Inhalten in der Lehreinheit; du entscheidest über Reihenfolge, Publikumsansicht und persönliche Notizen.
 
-<p align="center"><img src="../../../guide/images/presentation.png" alt="Folien aus einer Predigt mit Referentenansicht, Export und geöffneter Folie zur Bearbeitung" width="760"></p>
+<p align="center"><img src="../images/presentation.png" alt="Die Folienübersicht der Beispielpredigt mit Schaltflächen für Referentenansicht und Export." width="760"></p>
 
 ## Folien erstellen
 
@@ -27,9 +27,9 @@ Unter **Name, Design, Bibel und Zielzeit** wählst du ein eingebautes Design (*H
 
 Klicke auf **Referentenansicht starten**. Sie passt sich der Fensterbreite an. Handy- und Tabletgröße bezeichnen die Anordnung der Ansicht, nicht die Verfügbarkeit einer eigenen Mobil-App.
 
-| Computergroß | Tabletgroß | Handygroß |
+| Computergroß | Tabletgroß | Sehr schmales Fenster |
 |---|---|---|
-| <img src="../images/presenter-desktop.png" alt="Folienliste, aktuelle und nächste Folie und Notizen" width="300"> | <img src="../../../guide/images/presenter-tablet.png" alt="Aktuelle und nächste Folie neben dem Vortragstext" width="200"> | <img src="../../../guide/images/presenter-phone.png" alt="Große Vortragsnotizen und gut erreichbare Schaltflächen zum Blättern" width="140"> |
+| <img src="../images/presenter-desktop.png" alt="Die Referentenansicht mit aktueller und nächster Folie sowie deutschen Vortragsnotizen." width="300"> | <img src="../images/presenter-tablet.png" alt="Die Referentenansicht bei einem Fenster mittlerer Breite unter Linux." width="200"> | <img src="../images/presenter-phone.png" alt="Die Referentenansicht bei sehr schmalem Fenster unter Linux." width="140"> |
 
 - **Weiter / Zurück:** **→ / Bild ab / Leertaste** bzw. **← / Bild auf**. Ein Präsentationsklicker braucht keine eigene Einrichtung.
 - **Übersicht** oder **O** zeigt alle Folien. Klicke auf eine oder tippe ihre Nummer und drücke **Enter**.
@@ -38,8 +38,8 @@ Klicke auf **Referentenansicht starten**. Sie passt sich der Fensterbreite an. H
 - Übersicht, Bibelstelle, Publikumsbildschirm und Ansicht öffnen über deinen Notizen, im schmalen Format über **☰**. **Esc** schließt jeweils die oberste Ansicht. Sind keine Menüs offen, beendet **Esc** die Referentenansicht; bei aktivem Publikumsbildschirm sind dafür zwei Betätigungen nötig.
 - Sieht das Publikum gerade eine Bibelstelle oder einen leeren Bildschirm, erscheint ein kleiner Hinweis mit **Zurück zur Folie**. In der Referentenansicht lässt sich nichts bearbeiten.
 
-<p align="center"><img src="../../../guide/images/presenter-overview.png" alt="Übersicht mit Folienminiaturen und markierter aktueller Folie" width="760"></p>
-<p align="center"><img src="../../../guide/images/presenter-view-panel.png" alt="Anzeigeoptionen für Layout, Schriftgröße und Hintergrund" width="760"></p>
+<p align="center"><img src="../images/presenter-overview.png" alt="Übersicht aller sechs Folien der Beispielpredigt." width="760"></p>
+<p align="center"><img src="../images/presenter-view-panel.png" alt="Die Ansichtseinstellungen für Anordnung, Schriftgröße, Hintergrund und Uhrzeit." width="760"></p>
 
 ### Dein Hintergrund in der Referentenansicht
 
@@ -53,15 +53,15 @@ Standardmäßig folgt die Ansicht der App und damit bei einem systemabhängigen 
 - Ein roter **Zeiger** und der **Textmarker** helfen beim Zeigen. Die Schaltfläche zum Löschen entfernt die Markierungen. Beim nächsten Folienwechsel verschwinden sie ohnehin; sie werden nicht gespeichert. **Esc** legt das Werkzeug weg.
 - Wenn der Beamer ausgesteckt oder das Fenster versehentlich geschlossen wird, bleibt deine Referentenansicht an derselben Stelle. Öffne die Publikumsansicht über den angebotenen Hinweis erneut.
 
-<p align="center"><img src="../../../guide/images/presenter-pointer.png" alt="Referentenansicht mit Zeiger, Textmarker und Schaltfläche zum Ausblenden des Publikumsbildschirms" width="760"></p>
-<p align="center"><img src="../../../guide/images/presenter-audience-panel.png" alt="Optionen des Publikumsbildschirms mit der Anzeige im selben Fenster" width="760"></p>
-<p align="center"><img src="../../../guide/images/presentation-audience.png" alt="Auf dem Publikumsbildschirm ist nur die Folie zu sehen, ohne Bedienelemente oder private Notizen." width="640"></p>
+<p align="center"><img src="../images/presenter-pointer.png" alt="Referentenansicht mit eingeschaltetem Zuhörerbildschirm und sichtbarem Zeiger." width="760"></p>
+<p align="center"><img src="../images/presenter-audience-panel.png" alt="Das Menü zum Öffnen des Bildschirms für Zuhörer." width="760"></p>
+<p align="center"><img src="../images/presentation-audience.png" alt="Die Folie auf dem Bildschirm der Zuhörer ohne vertrauliche Notizen." width="640"></p>
 
 ### Eine Bibelstelle zeigen, ohne die Folienposition zu verlieren
 
 Über **Bibelstelle** schlägst du eine Stelle nach. *Johannes 15,5*, *John 15:5*, *Jean 15,5*, *요한복음 15장 5절*, *Иоанна 15:5* oder *约翰福音 15:5* führen zur selben [Stelle](06-bible-references.md#typing-a-passage-in-any-language). Zunächst liest du sie privat, dann zeigst du sie auf Wunsch dem Publikum. Mit **Zurück zur Folie** oder dem normalen Weiterblättern kehrst du zurück; die Präsentation wird nicht geändert.
 
-<p align="center"><img src="../../../guide/images/presenter-scripture.png" alt="Vorschau einer Bibellesung in der Präsentationsansicht." width="760"></p>
+<p align="center"><img src="../images/presenter-scripture.png" alt="Der Bibelstellenbereich in der Referentenansicht." width="760"></p>
 
 ## Das Foliendesign deiner Gemeinde
 
@@ -85,13 +85,13 @@ Wähle sie unter **Design**. Folienliste, Referentenansicht, Publikumsbildschirm
 
 Ist ein Text zu lang für ein Vorlagenfeld, wird er nicht unbemerkt verkleinert. Die Folie zeigt einen Hinweis, die Liste zählt betroffene Folien und der Export nennt die zu prüfenden Felder. Kürze den Text oder erlaube in der Vorlage für das betreffende Feld die Größenanpassung.
 
-<p align="center"><img src="../../../guide/images/presentation-template.png" alt="Folienminiaturen mit Gemeindevorlage, Hintergrundbild, Logo und Fußzeile" width="640"></p>
+<p align="center"><img src="../images/presentation-template.png" alt="Die Beispielpräsentation, auf die eine Vorlage für den Bibelkreis angewendet ist." width="640"></p>
 
 ### Eine einfache Vorlage gestalten
 
 Eine neue oder bearbeitete Vorlage bietet Name, Format (16:9 oder 4:3), vier Farben, Überschriften- und Textschrift, Hintergrundbild, Logo und Fußzeile. Für jede Folienart kannst du ein eigenes Layout mit Feldern für Überschrift, Bibelstelle oder Urheber und Text anlegen. Verschiebe die Felder per Maus oder Pfeiltasten (mit **Umschalt** in größeren Schritten). Größe und Position lassen sich auch in Punkten eingeben. Stelle Schriftgröße, Ausrichtung, Farbe, fett oder kursiv und die erlaubte Verkleinerung bis zu einer lesbaren Größe ein.
 
-<p align="center"><img src="../../../guide/images/template-designer.png" alt="Vorlageneditor mit Format, Farben, Schriften, Bild, Logo, Fußzeile und Rahmen in der Vorschau" width="640"></p>
+<p align="center"><img src="../images/template-designer.png" alt="Der Editor für eine eigene Folienvorlage." width="640"></p>
 
 Der Editor ist bewusst einfach: keine Animationen, kein Folienmaster, keine Zeichenwerkzeuge. Für aufwendigere Entwürfe nutze PowerPoint und importiere anschließend. Über die Vorlagenverwaltung speicherst du eine Datei zum Übertragen auf einen anderen Rechner oder löschst eine Vorlage. Betroffene Präsentationen fallen dann auf ihr eingebautes Design zurück.
 
@@ -99,7 +99,7 @@ Der Editor ist bewusst einfach: keine Animationen, kein Folienmaster, keine Zeic
 
 Wähle **Exportieren…**, Format und Speicherort.
 
-<p align="center"><img src="../../../guide/images/presentation-export.png" alt="Exportauswahl mit PowerPoint, PDF-Folien, Vortragsblatt, Markdown und Präsentationspaket" width="360"></p>
+<p align="center"><img src="../images/presentation-export.png" alt="Die verfügbaren Exportformate für eine Präsentation." width="360"></p>
 
 | Format | Ergebnis |
 |---|---|

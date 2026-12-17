@@ -14,7 +14,7 @@ Eine **Konkordanz** zeigt, wie oft und an welchen Stellen ein Wort in einer Bibe
 2. Gib ein Wort ein, z. B. `remain`.
 3. Lass **Wort** ausgewählt oder wähle für mehrere aufeinanderfolgende Wörter **Wortfolge**. Starte die Suche.
 
-<p align="center"><img src="../../../guide/images/concordance.png" alt="Konkordanz für remain: 92 Vorkommen in 85 Versen, nach Büchern gruppiert" width="420"></p>
+<p align="center"><img src="../images/concordance.png" alt="Die Konkordanz mit Treffern zu „bleiben“ in der Lutherbibel 1912." width="420"></p>
 
 Du siehst die Häufigkeit und Versanzahl, danach die Treffer nach Büchern in biblischer Reihenfolge. Jeder Vers steht vollständig da; das gesuchte Wort ist fett hervorgehoben. Klicke auf einen Vers, um ihn zu öffnen.
 

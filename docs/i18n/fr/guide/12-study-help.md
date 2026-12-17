@@ -12,16 +12,14 @@ Quand l’assistant est désactivé, ces commandes n’apparaissent pas et rien 
 
 ## Dans une étude biblique
 
-Chaque section d’une étude a un petit bouton **💡 Aide** à côté de son titre.
-
-1. Cliquez sur **Aide**. Un panneau apparaît sous le titre.
+1. À côté du titre de la section, ouvrez **⋯**, puis choisissez **Aide**. Le panneau s’ouvre sous le titre.
 2. Choisissez **ce qu’il doit examiner** : tout ce que vous avez écrit dans cette section, un seul élément, les mots sélectionnés (sélectionnez-les avant le clic), ou l’une des notes de la section.
 3. Choisissez **le type d’aide**. Par exemple : *Que dit le texte ?*, *Ma conclusion découle-t-elle du texte ?*, *Qu’est-ce que je tiens pour acquis ?*, *Comment d’autres chrétiens lisent-ils ce texte ?*, *M’aider à réfléchir à ma question ouverte*, *Formuler plus clairement* ou *Poser ma propre question*.
 4. Avant tout envoi, le panneau énumère **exactement ce qui sera transmis** ; ouvrez un élément pour le lire mot pour mot. Il indique aussi **où** vont ces informations : un service externe ou un modèle sur votre ordinateur. Aucune recherche web n’est effectuée.
 5. Cliquez sur **Demander**. Vous pouvez choisir **Ne plus attendre** à tout moment.
 
 <p align="center">
-  <img src="../../../guide/images/study-help-help-preview.png" alt="Aide sur la section Observations : éléments examinés, type d’aide et liste de ce qui sera envoyé" width="900">
+  <img src="../images/study-help-help-preview.png" alt="Aperçu de l’aide dans une étude : contenu et destination indiqués avant tout envoi." width="900">
 </p>
 
 ### Lire la réponse
@@ -65,7 +63,7 @@ Un PDF numérisé sans texte ne peut pas servir : l’assistant travaille unique
 La comparaison montre le point de vue de chaque auteur, avec ses mots et les passages bibliques invoqués, leurs accords et désaccords, leurs présupposés et ce que les extraits ne permettent pas d’affirmer. Elle ne leur prête pas plus d’accord que ne le permet leur texte : *Les extraits sélectionnés ne suffisent pas à établir une comparaison* est une réponse possible. **Conserver cette comparaison comme note…** l’ajoute à l’étude ouverte, avec une citation de chaque extrait. Seuls les passages choisis sont utilisés. Aucune recherche n’est effectuée.
 
 <p align="center">
-  <img src="../../../guide/images/study-help-compare.png" alt="Deux passages proposés à la comparaison et une réponse qui montre un accord partiel, puis la position de chaque auteur" width="900">
+  <img src="../images/study-help-compare.png" alt="Deux extraits fictifs sélectionnés pour la comparaison, avant toute requête." width="900">
 </p>
 
 ---

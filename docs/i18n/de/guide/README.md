@@ -2,8 +2,11 @@
 
 <p align="center"><img src="../../../../resources/icons/abiding-word-logomark-color.svg" alt="" width="72"></p>
 <h1 align="center">Abiding Word – Handbuch</h1>
+
+Die Abbildungen zeigen Abiding Word 0.5.0 mit der Lutherbibel 1912 und eigens erstellten Beispielen.
+
 <p align="center"><em>Gründlich studieren. In Liebe lehren.</em></p>
-<p align="center"><img src="../images/workspace.png" alt="Abiding Word mit Johannes 15 links, einer Studie in der Mitte und passenden Büchern rechts" width="900"></p>
+<p align="center"><img src="../images/workspace.png" alt="Der Schreibtisch mit Lutherbibel 1912, Beispielstudium und deutschsprachigen Quellen." width="900"></p>
 
 Willkommen! Dieses Handbuch führt dich Schritt für Schritt durch Abiding Word. Die Bilder stammen aus der App. Technische Vorkenntnisse brauchst du nicht.
 
@@ -11,8 +14,6 @@ Willkommen! Dieses Handbuch führt dich Schritt für Schritt durch Abiding Word.
 > Neu hier? Lies zuerst **Erste Schritte**. In etwa fünf Minuten erfährst du alles, was du für deine erste Studie brauchst.
 
 ## Inhalt
-
-Die Bildschirmfotos zeigen Version 0.5.0. Die meisten wurden mit englischer Oberfläche aufgenommen; die Anleitung verwendet die deutschen Bezeichnungen.
 
 
 | | Kapitel | Was du hier lernst |

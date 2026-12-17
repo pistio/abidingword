@@ -8,7 +8,7 @@
 
 Links im Bereich **Bibel** liest du den Text.
 
-<p align="center"><img src="../../../guide/images/scripture-pane.png" alt="Der Bibelbereich zeigt Johannes 15 in der World English Bible" width="420"></p>
+<p align="center"><img src="../images/workspace.png" alt="Johannes 15 in der Lutherbibel 1912." width="420"></p>
 
 ## Eine Bibelstelle aufschlagen
 

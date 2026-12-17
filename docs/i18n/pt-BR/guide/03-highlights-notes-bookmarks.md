@@ -19,7 +19,7 @@
 3. Escolha **Adicionar nota**, **Destacar** (e escolha a cor) ou **Marcador**.
 
 <p align="center">
-  <img src="../../../guide/images/verse-tools.png" alt="Ferramentas do versículo 7, com uma nota existente e opções para adicionar nota, destacar e marcar" width="420">
+  <img src="../images/verse-tools.png" alt="Ferramentas para anotar, realçar ou marcar o versículo" width="420">
 </p>
 
 O painel também mostra as marcas que já existem. Você pode editar ou excluir uma nota ali. Pressione **Esc** ou clique em **✕** para fechar.
@@ -33,7 +33,7 @@ Selecione as palavras com o mouse como em qualquer documento. Na barra que apare
 **Âmbar, verde, azul, rosa e cinza.** Nenhuma cor tem um significado fixo. Escolha o que fizer sentido para você.
 
 <p align="center">
-  <img src="../../../guide/images/highlights.png" alt="Versículos 5 e 9 destacados em âmbar e verde e indicação de nota no versículo 7" width="420">
+  <img src="../images/highlights.png" alt="Destaques e marcas em Romanos 8 na Bíblia Livre" width="420">
 </p>
 
 Um pequeno símbolo depois do versículo indica que ele tem nota, marcador ou destaque. Clique para abrir.
@@ -43,7 +43,7 @@ Um pequeno símbolo depois do versículo indica que ele tem nota, marcador ou de
 Clique em **Marcas** no alto do painel da Bíblia. As marcas da Bíblia aparecem em ordem bíblica; as dos seus livros, na ordem em que aparecem em cada livro.
 
 <p align="center">
-  <img src="../../../guide/images/marks.png" alt="Lista de marcas com destaques, uma nota e um marcador em João 15" width="420">
+  <img src="../images/marks.png" alt="Lista de marcas da Bíblia, filtrável por tipo" width="420">
 </p>
 
 - Escolha **Bíblia e fontes**, **Somente Bíblia** ou **Somente fontes**.

@@ -9,7 +9,7 @@
 La lecture se fait dans le volet **Bible**, à gauche.
 
 <p align="center">
-  <img src="../../../guide/images/scripture-pane.png" alt="Le volet des Écritures affiche Jean 15 dans la World English Bible" width="420">
+  <img src="../images/scripture-pane.png" alt="Jean 15 dans Louis Segond 1910, dans le volet Bible." width="420">
 </p>
 
 ## Accéder à un passage

@@ -21,7 +21,7 @@ Puedes marcar la Biblia como harías en papel y volver a todas tus marcas desde 
 3. Elige **Añadir nota**, **Resaltar** (y selecciona un color) o **Marcador**.
 
 <p align="center">
-  <img src="../../../guide/images/verse-tools.png" alt="Herramientas del versículo 7: Añadir nota, Resaltar y Marcador, con una nota ya guardada" width="420">
+  <img src="../images/verse-tools.png" alt="Herramientas de Romanos 8:7, con las opciones Añadir nota, Resaltar y Marcador y una nota de ejemplo." width="420">
 </p>
 
 El panel también muestra las marcas existentes. En la imagen, el versículo 7 ya tiene una nota que puedes **editar** o **eliminar**.
@@ -38,7 +38,7 @@ Pulsa **Esc** o **✕** para cerrar el panel.
 **Ámbar, verde, azul, rosa y gris.** El color no tiene un significado fijo. Úsalo como más te ayude.
 
 <p align="center">
-  <img src="../../../guide/images/highlights.png" alt="Versículos 5 y 9 resaltados en ámbar y verde, y versículo 7 con un indicador de nota" width="420">
+  <img src="../images/highlights.png" alt="Romanos 8:5 en ámbar, Romanos 8:9 en verde y el símbolo de nota junto a Romanos 8:7." width="420">
 </p>
 
 Un símbolo pequeño al final del versículo indica que tiene una nota, un marcador o un resaltado. Púlsalo para verlos.
@@ -48,7 +48,7 @@ Un símbolo pequeño al final del versículo indica que tiene una nota, un marca
 Pulsa **Marcas** en la parte superior de **Biblia** para ver lo que has marcado en la Biblia (en orden bíblico) y en tus libros (por obra y en orden de lectura).
 
 <p align="center">
-  <img src="../../../guide/images/marks.png" alt="Lista de marcas con resaltados, una nota y un marcador en Juan 15" width="420">
+  <img src="../images/marks.png" alt="Lista de marcas en la Biblia y las fuentes, con un resaltado y una nota de Romanos 8." width="420">
 </p>
 
 - Elige **Biblia y fuentes**, **Solo Biblia** o **Solo fuentes**.

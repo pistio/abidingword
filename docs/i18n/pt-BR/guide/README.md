@@ -4,9 +4,12 @@
 
 <h1 align="center">Abiding Word — Guia do usuário</h1>
 
+As capturas do Abiding Word 0.5.0 usam a [Bíblia Livre](https://ebible.org/find/details.php?id=porbr2018), © 2018 Diego Santos, Mario Sérgio e Marco Teles, segundo o aviso [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) do arquivo incluído nesta versão, e exemplos fictícios.
+
+
 <p align="center"><em>Estude com dedicação. Ensine com amor.</em></p>
 
-<p align="center"><img src="../images/workspace.png" alt="João 15 à esquerda, um estudo no centro e livros relacionados à direita" width="900"></p>
+<p align="center"><img src="../images/workspace.png" alt="Mesa de estudo com a Bíblia Livre, um estudo de exemplo e fontes fictícias sobre João 15" width="900"></p>
 
 Boas-vindas! Este guia explica como usar o Abiding Word, passo a passo, com imagens do próprio programa. Você não precisa de conhecimento técnico.
 
@@ -14,8 +17,6 @@ Boas-vindas! Este guia explica como usar o Abiding Word, passo a passo, com imag
 > Começando agora? Leia **Primeiros passos**. Em cerca de cinco minutos você terá o necessário para fazer seu primeiro estudo.
 
 ## Sumário
-
-As capturas mostram a versão 0.5.0, na maioria das vezes em inglês. O guia usa os nomes da interface em português do Brasil.
 
 
 | | Capítulo | O que você vai aprender |

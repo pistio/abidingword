@@ -9,7 +9,7 @@
 Cuando tu estudio esté listo para compartir, Abiding Word te ayuda a **preparar la enseñanza**: un sermón, un estudio bíblico en grupo, una lección para jóvenes o niños, o una charla. **Tú la escribes.** La aplicación mantiene el estudio a mano y, si quieres, un asistente puede ayudarte a revisar lo escrito.
 
 <p align="center">
-  <img src="../../../guide/images/teaching.png" alt="Pantalla de preparación de una enseñanza bíblica" width="900">
+  <img src="../images/teaching.png" alt="Pantalla de preparación de una enseñanza bíblica" width="900">
 </p>
 
 Un **estudio bíblico** pregunta: *¿qué significa este texto?* Una **enseñanza bíblica** pregunta: *¿cómo lo voy a comunicar?* Al preparar una enseñanza desde un estudio, tienes a tu alcance sus apuntes, pasajes y fuentes, sin copiarlos.
@@ -48,7 +48,7 @@ Las enseñanzas creadas con el editor anterior mantienen su estructura: puntos p
 | **Niños**, Lección | La idea que deben recordar | **Plan de la lección**, con los pasos en orden | El tipo de paso y sus campos (véase abajo). |
 
 <p align="center">
-  <img src="../../../guide/images/teaching-lesson.png" alt="Pantalla de preparación de una lección bíblica" width="700">
+  <img src="../images/teaching-lesson.png" alt="La lección El Señor es mi pastor con los pasos Preparación e Historia, junto al Salmo 23." width="700">
 </p>
 
 Cada **paso** de una lección muestra su tipo y los campos que necesita:
@@ -107,9 +107,6 @@ El **Asistente de IA** está **desactivado** hasta que lo actives en [Configurac
 
 En el editor por bloques, **💡 Ayuda de IA**, junto a la sección, abre la lista **¿Qué te ayudaría?**. En el editor anterior, el menú se organiza en categorías. Elige una categoría y luego una opción. Usa las flechas para desplazarte, **Intro** o **→** para abrir una categoría y **←** o **Esc** para volver. Pulsa **Esc** de nuevo para cerrar.
 
-<p align="center">
-  <img src="../../../guide/images/teaching-menu.png" alt="Menú de ayuda con opciones para mejorar la redacción, revisar un texto, estructurarlo, buscar ideas y consultar fuentes" width="560">
-</p>
 
 | Categoría | Qué puedes pedir |
 |---|---|

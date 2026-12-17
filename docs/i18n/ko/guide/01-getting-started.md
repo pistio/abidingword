@@ -28,7 +28,7 @@
 Abiding Word를 처음 실행하면 아래 화면이 나타납니다.
 
 <p align="center">
-  <img src="../../../guide/images/first-start.png" alt="왼쪽에 성경 추가 버튼이 있는 첫 실행 화면" width="900">
+  <img src="../images/first-start.png" alt="성경과 성경공부, 자료가 아직 없는 첫 실행 화면." width="900">
 </p>
 
 왼쪽에 **아직 추가된 성경이 없습니다.**라고 나옵니다. 먼저 성경을 추가해 보세요.
@@ -42,13 +42,13 @@ Abiding Word를 처음 실행하면 아래 화면이 나타납니다.
 3. **추가…**를 누르세요.
 
 <p align="center">
-  <img src="../../../guide/images/add-bible.png" alt="Berean Standard Bible을 고를 수 있는 성경 선택 목록과 추가 버튼, 개인 성경 파일 선택 기능" width="760">
+  <img src="../images/add-bible.png" alt="성경전서 개역한글판을 선택한 화면과 추가 버튼." width="760">
 </p>
 
 4. 작은 확인 창에 성경의 언어와 라이선스가 표시됩니다. 맞으면 **계속**, 잘못 골랐다면 **취소**를 누르세요.
 
 <p align="center">
-  <img src="../../../guide/images/add-bible-confirm.png" alt="언어, 라이선스, 취소와 계속 버튼이 있는 Berean Standard Bible 추가 확인 창" width="760">
+  <img src="../images/add-bible-confirm.png" alt="선택한 성경을 확인하기 전에 표시되는 안내와 계속 버튼." width="760">
 </p>
 
 5. Abiding Word가 모든 책과 장과 절을 확인한 뒤 결과를 보여 줍니다. **이 성경 추가**를 누르면 끝납니다. **성경을 추가했습니다** 화면에서 **지금 읽기**를 선택하면 성경이 열립니다. 표시 정보를 바꾸려면 **성경 정보 수정**을 선택하세요.
@@ -114,7 +114,7 @@ Abiding Word에 기본 제공되는 성경입니다. 누구나 무료로 사용�
 성경을 추가하면 세 칸을 나란히 쓰는 화면이 나타납니다.
 
 <p align="center">
-  <img src="../images/workspace.png" alt="왼쪽 성경, 가운데 성경공부, 오른쪽 자료의 세 칸" width="900">
+  <img src="../images/workspace.png" alt="성경전서 개역한글판 요한복음 15장과 성경공부, 관련 자료를 나란히 펼친 말씀 서재." width="900">
 </p>
 
 | 칸 | 위치 | 쓰임 |

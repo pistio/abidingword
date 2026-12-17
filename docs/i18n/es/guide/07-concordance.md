@@ -15,7 +15,7 @@ Una **concordancia** muestra **todos los lugares donde aparece una palabra** en 
 3. Deja seleccionada la opción **Palabra** o elige **Frase** para buscar varias palabras seguidas. Pulsa **Buscar**.
 
 <p align="center">
-  <img src="../../../guide/images/concordance.png" alt="Concordancia de remain: 92 apariciones en 85 versículos, agrupadas por libro con la palabra en negrita" width="420">
+  <img src="../images/concordance.png" alt="La concordancia de «vid» en la Reina Valera 1909: 42 apariciones en 40 versículos." width="420">
 </p>
 
 Verás:

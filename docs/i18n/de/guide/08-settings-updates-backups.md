@@ -8,7 +8,7 @@
 
 Öffne über das **Zahnrad** in der linken Leiste die **Einstellungen**. **Zurück zum Schreibtisch** bleibt oben und führt zur Studie, die du offen gelassen hast.
 
-<p align="center"><img src="../images/settings.png" alt="Einstellungen mit Sprungmarken und einer Zeile je Bereich" width="900"></p>
+<p align="center"><img src="../images/settings.png" alt="Die deutschsprachige Übersichtsseite der Einstellungen." width="900"></p>
 
 Jeder Bereich hat eine Zeile mit Namen und Status. Klicke darauf oder drücke **Enter** bzw. die **Leertaste**, um ihn ein- oder auszuklappen. Über die Sprungmarken oben gelangst du direkt zu Updates, Darstellung, Bibelübersetzungen, Quellen, Vorlagen, Sprache, KI-Assistent, Daten und Sicherung, Informationen zur Installation und geplanten Funktionen. Andere Bereiche behalten ihren Zustand; die App merkt sich, was beim Verlassen offen war.
 
@@ -22,17 +22,17 @@ Jeder Bereich hat eine Zeile mit Namen und Status. Klicke darauf oder drücke **
 
 ## Darstellung
 
-<p align="center"><img src="../../../guide/images/appearance.png" alt="Darstellung mit hellem, dunklem oder systemabhängigem Design, sechs Hintergründen und Layout-Rücksetzung" width="560"></p>
+<p align="center"><img src="../images/appearance.png" alt="Die Einstellungen für Farbschema und Hintergrund." width="560"></p>
 
 Wähle ein **helles**, **dunkles** oder, wo unterstützt, an das **System angepasstes** Design. Sechs zurückhaltende Hintergründe stehen für längeres Lesen bereit: Pergament, Creme, Salbei, Stein, Nebel und Neutral. Jeder folgt dem hellen oder dunklen Design. Dunkles Pergament erscheint in einem tiefen Grün; keiner der Hintergründe ist reines Schwarz. Die Wahl bleibt auf diesem Gerät gespeichert.
 
-<p align="center"><img src="../../../guide/images/workspace-dark.png" alt="Der Schreibtisch mit dunklem Design" width="900"></p>
+<p align="center"><img src="../images/workspace-dark.png" alt="Der Schreibtisch mit aktiviertem dunklem Farbschema." width="900"></p>
 
 **Schreibtisch einrichten → Anordnung zurücksetzen** stellt Anordnung und Größe der Bereiche wieder her. Studien und Bibliothek bleiben unberührt.
 
 ## Bibelübersetzungen
 
-<p align="center"><img src="../../../guide/images/bible-texts.png" alt="Einstellungen für Bibeltexte mit Details, Entfernen und Bibel hinzufügen" width="660"></p>
+<p align="center"><img src="../images/bible-texts.png" alt="Die installierte Lutherbibel 1912 unter Bibelübersetzungen." width="660"></p>
 
 - Unter **Bibel hinzufügen…** wählst du eine mitgelieferte [Ausgabe](01-getting-started.md#add-a-bible) oder deine eigene Datei.
 - **Details** zeigt Sprache, Herausgeber, Lizenz und Inhalt. Über **Sprache ändern** und **Sprache speichern** korrigierst du die Sprache. Bibeltext, Notizen und Verknüpfungen bleiben gleich; die manuelle Eingabe verwendet die Sprache sofort.
@@ -56,7 +56,7 @@ Eigene Vorlagen lassen sich bearbeiten, duplizieren und löschen. Bereits angele
 
 Die Oberfläche gibt es auf Englisch, Deutsch, Koreanisch, Französisch, Spanisch und Portugiesisch. Der Wechsel wirkt sofort. Studien, Bibeltexte und Notizen bleiben unverändert.
 
-<p align="center"><img src="../../../guide/images/german-ui.png" alt="Abiding Word mit deutscher Oberfläche" width="900"></p>
+<p align="center"><img src="../images/workspace.png" alt="Der Schreibtisch mit deutscher Oberfläche, Lutherbibel 1912 und Beispielnotizen." width="900"></p>
 
 <a id="ai-assistant"></a>
 
@@ -64,7 +64,7 @@ Die Oberfläche gibt es auf Englisch, Deutsch, Koreanisch, Französisch, Spanisc
 
 Der Assistent ist aus, bis du ihn ausdrücklich aktivierst. Er hilft bei [Studium und Recherche](12-study-help.md) und [Lehrvorbereitung](10-teaching.md).
 
-<p align="center"><img src="../../../guide/images/settings-assistant.png" alt="Einstellungen des ausgeschalteten KI-Assistenten mit der Option zum Aktivieren." width="560"></p>
+<p align="center"><img src="../images/settings-assistant.png" alt="Der Abschnitt zum Aktivieren des optionalen KI-Assistenten." width="560"></p>
 
 1. **Dienst:** Für einen Online-Dienst wie Anthropic, Cohere, DeepSeek, Google Gemini, MiniMax, Mistral, Moonshot AI, OpenAI, Perplexity, Qwen, xAI oder Z.ai brauchst du dessen Schlüssel. Bei einer Anfrage geht der ausgewählte Inhalt an den Dienst. **Ollama** und **LM Studio** können auf demselben Rechner ohne Konto und Schlüssel laufen; der Modellaufruf bleibt dann lokal. Für einen anderen kompatiblen Dienst gibst du seine Adresse ein.
 2. **Schlüssel:** Die Hilfe neben dem Eingabefeld führt zur offiziellen Anbieterseite. Erstelle dort bei Bedarf ein Konto und einen API-Schlüssel, füge ihn in der App ein und speichere ihn. Anbieter können Nutzungsgebühren, Zahlungsdaten oder Guthaben verlangen. Prüfe ihre verlinkte Preisliste. Der Schlüssel liegt im Kennwortspeicher des Betriebssystems (unter Windows in der Anmeldeinformationsverwaltung), nicht in Studien oder Sicherungen, und wird später nicht angezeigt.

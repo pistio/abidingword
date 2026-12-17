@@ -27,7 +27,7 @@ Wähle einen [Linux-Download für 0.5.0](https://github.com/pistio/abidingword/r
 
 Beim ersten Start siehst du links den Hinweis, dass noch keine Bibel hinzugefügt wurde. Damit beginnen wir.
 
-<p align="center"><img src="../../../guide/images/first-start.png" alt="Der leere Schreibtisch beim ersten Start, links mit der Schaltfläche zum Hinzufügen einer Bibel" width="900"></p>
+<p align="center"><img src="../images/first-start.png" alt="Der Schreibtisch beim ersten Start, noch ohne Bibel, Studie oder Quellen." width="900"></p>
 
 <a id="add-a-bible"></a>
 
@@ -37,11 +37,11 @@ Beim ersten Start siehst du links den Hinweis, dass noch keine Bibel hinzugefüg
 2. Wähle bei den mitgelieferten Bibeln unter **Bibel auswählen** eine Ausgabe. Die Liste ist nach Sprachen gruppiert; oben stehen die Bibeln in der Sprache deiner App.
 3. Klicke auf **Hinzufügen…**.
 
-<p align="center"><img src="../../../guide/images/add-bible.png" alt="Bibelauswahl mit der Berean Standard Bible und der Möglichkeit, eigene Bibeldateien auszuwählen" width="760"></p>
+<p align="center"><img src="../images/add-bible.png" alt="Auswahl der Lutherbibel 1912 und Schaltfläche zum Hinzufügen." width="760"></p>
 
 4. Prüfe im Bestätigungsfenster Sprache und Lizenz. Klicke auf **Weiter** oder bei der falschen Ausgabe auf **Abbrechen**.
 
-<p align="center"><img src="../../../guide/images/add-bible-confirm.png" alt="Bestätigung zur Berean Standard Bible mit Sprache, Lizenz und den Schaltflächen Abbrechen und Weiter" width="760"></p>
+<p align="center"><img src="../images/add-bible-confirm.png" alt="Bestätigung vor der Prüfung der gewählten Bibel." width="760"></p>
 
 5. Die App prüft jedes Buch, jedes Kapitel und jeden Vers und zeigt das Ergebnis. Schließe mit **Diese Bibel hinzufügen** ab. Wenn **Bibel hinzugefügt** erscheint, öffne die Ausgabe mit **Jetzt lesen**. Mit **Angaben bearbeiten** passt du an, wie sie angezeigt wird.
 
@@ -89,7 +89,7 @@ Du kannst Name, Kürzel, Sprache und Lizenz vor dem Hinzufügen ändern. **Abbre
 
 ## Rundgang über den Schreibtisch
 
-<p align="center"><img src="../images/workspace.png" alt="Bibel links, Studie in der Mitte, Quellen rechts" width="900"></p>
+<p align="center"><img src="../images/workspace.png" alt="Der Schreibtisch mit Lutherbibel 1912, Beispielstudium und deutschsprachigen Quellen." width="900"></p>
 
 | Bereich | Wo | Wofür |
 |---|---|---|

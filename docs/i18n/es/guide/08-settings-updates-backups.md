@@ -32,14 +32,14 @@ La lectura, el estudio y la enseñanza no requieren conexión.
 ## Apariencia
 
 <p align="center">
-  <img src="../../../guide/images/appearance.png" alt="Apariencia: opciones de tema claro, oscuro o del sistema; seis fondos y un botón para restablecer la distribución" width="560">
+  <img src="../images/appearance.png" alt="Apariencia: opciones de tema claro, oscuro o del sistema; seis fondos y un botón para restablecer la distribución" width="560">
 </p>
 
 - **Tema:** elige *Claro*, *Oscuro* o la opción para seguir el tema del sistema si es compatible.
 - **Fondo:** hay seis fondos suaves, con poco reflejo, para leer y escribir durante más tiempo: *Pergamino*, *Crema*, *Salvia*, *Piedra*, *Niebla* y *Neutro*. Cada uno tiene una variante clara y una oscura que sigue al tema elegido. En el tema oscuro, *Salvia* queda en un verde apagado y oscuro; *Pergamino* usa el verde intenso de Abiding Word. El texto es legible en las doce variantes y ninguna usa negro puro. La elección se guarda en este equipo.
 
 <p align="center">
-  <img src="../../../guide/images/workspace-dark.png" alt="Mesa de estudio con el tema oscuro" width="900">
+  <img src="../images/workspace-dark.png" alt="Mesa de estudio con el tema oscuro" width="900">
 </p>
 
 La opción para **restablecer la distribución** devuelve los tres paneles a su tamaño y orden iniciales. Tus estudios y tu biblioteca quedan intactos.
@@ -47,7 +47,7 @@ La opción para **restablecer la distribución** devuelve los tres paneles a su 
 ## Traducciones de la Biblia
 
 <p align="center">
-  <img src="../../../guide/images/bible-texts.png" alt="Traducciones de la Biblia, con World English Bible, los botones para consultar detalles o quitarla y la opción Añadir una Biblia…" width="660">
+  <img src="../images/bible-texts.png" alt="Configuración de traducciones con Santa Biblia — Reina Valera 1909 y la opción Añadir una Biblia." width="660">
 </p>
 
 - Con **Añadir una Biblia…** puedes incorporar una de las ediciones gratuitas que incluye la aplicación (inglés, alemán, coreano, francés, español y portugués), o un archivo propio. Consulta [Primeros pasos](01-getting-started.md#añadir-una-biblia).
@@ -75,7 +75,7 @@ No son lo mismo que las **plantillas de iglesia** de una presentación, que defi
 Elige el idioma de los menús y botones: **English, Deutsch, 한국어, Français, Español o Português**. El cambio es inmediato y no altera los estudios, las notas ni las Biblias.
 
 <p align="center">
-  <img src="../../../guide/images/german-ui.png" alt="Abiding Word con los menús y botones en alemán" width="900">
+  <img src="../images/german-ui.png" alt="Configuración del idioma de la interfaz en español." width="900">
 </p>
 
 ## Asistente de IA
@@ -83,7 +83,7 @@ Elige el idioma de los menús y botones: **English, Deutsch, 한국어, Françai
 El asistente de inteligencia artificial puede ayudarte a [preparar una enseñanza](10-teaching.md). Sigue **desactivado** hasta que marques la opción para usarlo. Hasta entonces, la sección solo te indica que lo actives si quieres elegir un servicio y verificar la conexión.
 
 <p align="center">
-  <img src="../../../guide/images/settings-assistant.png" alt="Ajustes del asistente de IA desactivado, con la opción para activarlo." width="560">
+  <img src="../images/settings-assistant.png" alt="Configuración del asistente de IA con Ollama, antes de enviar ninguna solicitud." width="560">
 </p>
 
 Tras activarlo, configura estas opciones en orden:

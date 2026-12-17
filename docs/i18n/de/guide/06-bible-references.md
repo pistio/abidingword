@@ -12,13 +12,13 @@ Wenn ein Buch etwa *Romans 8:1* oder *Joh 15,5* erwähnt, kannst du die Stelle m
 
 Bibelverweise im Buch sind **unterstrichen**. Klicke darauf und wähle im kleinen Menü **In der Bibel öffnen**. Links erscheint die Stelle.
 
-<p align="center"><img src="../../../guide/images/scripture-link.png" alt="Ein deutsches Andachtsbuch: Mal 4,3 wurde angeklickt, das Menü zum Öffnen ist sichtbar" width="440"></p>
+<p align="center"><img src="../images/scripture-link.png" alt="Die Verknüpfung zu Römer 8,1–4 mit der Aktion „In der Bibel öffnen“." width="440"></p>
 
 ## Zurück zur Studie
 
 Der Verweis ändert nicht die Stelle, um die es in deiner Studie geht. Über **Zurück zu Johannes 15,1–11** kehrst du direkt zur Hauptstelle der offenen Studie zurück. Mit **← →** blätterst du durch die besuchten Stellen.
 
-<p align="center"><img src="../../../guide/images/back-to-study.png" alt="Links ist Römer 8 geöffnet, darüber die Rückkehr zur Hauptstelle Johannes 15,1–11" width="900"></p>
+<p align="center"><img src="../images/back-to-study.png" alt="Römer 8 mit Rücksprung zu Johannes 15." width="900"></p>
 
 ## Verschiedene Sprachen, verschiedene Schreibweisen
 

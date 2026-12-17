@@ -11,7 +11,7 @@
 프레젠테이션을 위해 글을 또 쓸 필요는 없습니다. **가르침에서 슬라이드를 만들고 그 내용과 연결**하기 때문입니다. 가르침의 요점을 바꾸면 연결된 슬라이드도 바뀝니다. 청중에게 무엇을 어떤 순서로 보여 줄지, 무엇을 나만 볼지만 결정하세요.
 
 <p align="center">
-  <img src="../../../guide/images/presentation.png" alt="설교로 만든 프레젠테이션: 발표자 보기 시작, 내보내기, 슬라이드 목록, 가르침에서 가져온 소제목과 직접 쓰기 버튼" width="760">
+  <img src="../images/presentation.png" alt="참포도나무 가르침으로 만든 슬라이드 목록과 발표자 보기 시작, 내보내기." width="760">
 </p>
 
 ## 슬라이드 만들기
@@ -34,9 +34,9 @@
 
 **발표자 보기 시작**을 누르세요. 화면 크기에 맞춰 배치가 바뀝니다.
 
-| 컴퓨터 | 태블릿 크기의 창 | 휴대폰 크기의 창 |
+| 컴퓨터 | 태블릿 크기의 창 | 아주 좁은 창 |
 |---|---|---|
-| <img src="../images/presenter-desktop.png" alt="컴퓨터에서는 왼쪽에 모든 슬라이드, 가운데에 현재와 다음 슬라이드, 오른쪽에 발표자 원고가 보임" width="300"> | <img src="../../../guide/images/presenter-tablet.png" alt="태블릿 크기에서는 현재와 다음 슬라이드 옆에 발표자 원고, 아래에 이전과 다음 버튼이 보임" width="200"> | <img src="../../../guide/images/presenter-phone.png" alt="휴대폰 크기에서는 소제목, 큰 글자의 발표자 원고, 큰 이전과 다음 버튼이 보임" width="140"> |
+| <img src="../images/presenter-desktop.png" alt="참포도나무에 관한 가르침의 발표자 보기: 슬라이드 목록, 현재와 다음 슬라이드, 메모 영역." width="300"> | <img src="../images/presenter-tablet.png" alt="너비 820픽셀의 데스크톱 창에서 본 발표자 보기." width="200"> | <img src="../images/presenter-phone.png" alt="너비 640픽셀의 좁은 데스크톱 창에서 본 발표자 보기. 휴대폰 앱이 아닙니다." width="140"> |
 
 - **다음** 또는 **이전**을 누르거나 다음으로는 **→ / Page Down / Space**, 이전으로는 **← / Page Up**을 사용하세요. 프레젠테이션 리모컨은 별도 설정 없이 작동합니다.
 - **전체 보기**(또는 **O** 키)를 열면 모든 슬라이드가 한꺼번에 보입니다. 원하는 슬라이드를 누르거나 슬라이드 번호를 입력하고 **Enter**를 누르면 바로 이동합니다.
@@ -47,11 +47,11 @@
 - 이 화면에서는 편집할 수 없어 실수로 내용을 바꿀 일이 없습니다.
 
 <p align="center">
-  <img src="../../../guide/images/presenter-overview.png" alt="발표자 보기 위에 열린 전체 보기에서 슬라이드 아홉 장을 작게 표시하고 현재 슬라이드를 테두리로 강조한 모습" width="760">
+  <img src="../images/presenter-overview.png" alt="발표자 보기 위에 작게 표시한 여섯 개 슬라이드." width="760">
 </p>
 
 <p align="center">
-  <img src="../../../guide/images/presenter-view-panel.png" alt="발표자 보기 오른쪽에 열린 보기 옵션: 세 가지 배치, 글자 크기, 배경과 기타 옵션" width="760">
+  <img src="../images/presenter-view-panel.png" alt="발표자 보기의 배치, 글자 크기, 배경, 시계와 타이머 설정." width="760">
 </p>
 
 ### 발표자 보기의 배경
@@ -76,15 +76,15 @@
 - 실수로 청중 화면을 닫거나 프로젝터를 뽑으면 발표자 보기는 현재 위치에 머물며 **청중 화면 연결 끊김**을 표시합니다. **다시 보이기**를 누르세요.
 
 <p align="center">
-  <img src="../../../guide/images/presenter-pointer.png" alt="청중 화면이 켜진 발표자 보기: 현재 슬라이드의 노란색 강조와 빨간 포인터, 모서리의 포인터·형광펜·지우기, 이전과 다음 사이의 청중 화면 가리기" width="760">
+  <img src="../images/presenter-pointer.png" alt="청중 화면을 연 상태에서 사용할 수 있는 발표자 포인터와 강조 도구." width="760">
 </p>
 
 <p align="center">
-  <img src="../../../guide/images/presenter-audience-panel.png" alt="발표자 보기 위의 청중 화면 옵션: 이 창에 보이기와 청중에게 슬라이드만 표시된다는 안내" width="760">
+  <img src="../images/presenter-audience-panel.png" alt="별도 창 또는 현재 창에서 슬라이드만 보여 주는 청중 화면 설정." width="760">
 </p>
 
 <p align="center">
-  <img src="../../../guide/images/presentation-audience.png" alt="청중 화면에는 슬라이드만 보이고 조작 버튼과 비공개 메모는 보이지 않습니다." width="640">
+  <img src="../images/presentation-audience.png" alt="청중에게 표시된 요한복음 15:5 본문. 발표자 메모는 표시되지 않습니다." width="640">
 </p>
 
 ### 발표하던 곳을 유지한 채 성경 본문 열기
@@ -92,7 +92,7 @@
 **성경 본문**을 눌러 원하는 본문이나 프레젠테이션에 들어 있는 본문을 찾으세요. 어떤 화면 언어를 쓰더라도 *John 15:5*, *Joh 15,5*, *Johannes 15,5*, *Jean 15,5*, *요한복음 15장 5절*, *Иоанна 15:5*, *约翰福音 15:5*는 모두 같은 본문을 엽니다. [원하는 언어로 본문 입력하기](06-bible-references.md#typing-a-passage-in-any-language)를 참고하세요. 처음에는 나만 볼 수 있습니다. **청중에게 보이기**를 눌러 잠시 함께 보고, **슬라이드로 돌아가기**를 누르거나 다음으로 넘어가면 원래 발표를 이어갑니다. 현재 위치와 프레젠테이션은 바뀌지 않습니다.
 
 <p align="center">
-  <img src="../../../guide/images/presenter-scripture.png" alt="발표자 화면에서 성경 본문 낭독을 미리 보는 모습." width="760">
+  <img src="../images/presenter-scripture.png" alt="발표자 보기에서 찾아본 요한복음 15:5와 청중에게 보이기 버튼." width="760">
 </p>
 
 ## 교회의 슬라이드 디자인 사용하기
@@ -133,7 +133,7 @@
 글이 **서식의 상자에 들어가기에는 너무 길면** 알리지 않고 작게 줄이지 않습니다. 슬라이드에 글이 너무 길다고 표시하고, 목록 위에서 해당 슬라이드 수를 알려 주며, 내보내고 나서도 확인할 상자가 몇 개인지 알립니다. 글을 줄이거나 해당 상자에서 긴 글을 줄여 맞추는 옵션을 켜세요.
 
 <p align="center">
-  <img src="../../../guide/images/presentation-template.png" alt="교회 서식을 적용한 프레젠테이션. 성경 본문 슬라이드에는 배경 사진, 다른 슬라이드에는 로고와 바닥글이 보임" width="640">
+  <img src="../images/presentation-template.png" alt="말씀 모임 교회 서식과 바닥글을 적용한 슬라이드." width="640">
 </p>
 
 ### 간단한 서식 직접 만들기
@@ -145,7 +145,7 @@
 - 글자 크기, 정렬, 색, 굵게 또는 기울임을 설정하세요. 긴 글은 읽을 수 있는 크기까지 **줄여 맞출지** 정할 수 있습니다.
 
 <p align="center">
-  <img src="../../../guide/images/template-designer.png" alt="서식 편집 화면의 이름, 슬라이드 크기, 색, 글꼴, 배경 이미지, 로고, 바닥글과 성경 슬라이드의 상자 배치 미리 보기" width="640">
+  <img src="../images/template-designer.png" alt="말씀 모임 서식 편집기와 성경 본문 슬라이드의 레이아웃." width="640">
 </p>
 
 기능은 의도적으로 단순하게 두었습니다. 애니메이션, 슬라이드 마스터, 그리기 도구는 없습니다. 더 세밀한 디자인은 PowerPoint에서 만들어 가져오세요.
@@ -157,7 +157,7 @@
 **내보내기…**를 누르고 형식을 고른 뒤 저장할 위치를 선택하세요.
 
 <p align="center">
-  <img src="../../../guide/images/presentation-export.png" alt="프레젠테이션 내보내기: PowerPoint, PDF 슬라이드, 발표자 원고, Markdown, 발표 꾸러미" width="360">
+  <img src="../images/presentation-export.png" alt="PowerPoint, PDF, 발표자 원고 등 프레젠테이션 파일 내보내기 옵션." width="360">
 </p>
 
 | 형식 | 만들어지는 파일 |

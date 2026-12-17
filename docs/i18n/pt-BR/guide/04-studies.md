@@ -10,7 +10,7 @@ O **Estudo bíblico** é o lugar para trabalhar na compreensão do texto: o que 
 
 ## Comece um estudo
 
-<p align="center"><img src="../../../guide/images/new-study.png" alt="Formulário de novo estudo com opções de passagem, palavra, tema e preparação do ensino" width="700"></p>
+<p align="center"><img src="../images/new-study.png" alt="Formulário inicial com opções para criar um estudo bíblico" width="700"></p>
 
 1. Clique em **Novo estudo** ou use o formulário da Mesa de estudo.
 2. Informe o que quer estudar: uma passagem (`João 15:1-11`), palavra (`permanecer`) ou tema (`oração`).
@@ -35,13 +35,13 @@ Para reutilizar a estrutura, abra as informações do estudo e salve-o como mode
 
 Um **projeto** agrupa estudos que pertencem à mesma série de sermões, ao mesmo curso bíblico ou ao estudo de um livro, por exemplo.
 
-<p align="center"><img src="../../../guide/images/projects.png" alt="Lista de projetos e estudos, com um projeto sobre o Evangelho de João e outro sobre Romanos" width="700"></p>
+<p align="center"><img src="../images/projects.png" alt="Lista de estudos e projetos de exemplo" width="700"></p>
 
 Informe um nome em **Novo projeto** e clique em **Criar projeto**. Se preferir não usar projetos, os estudos continuam juntos em uma só lista.
 
 ## Dentro do estudo
 
-<p align="center"><img src="../../../guide/images/study.png" alt="Estudo sobre permanecer na videira, com título, passagens e seções de texto e observações" width="700"></p>
+<p align="center"><img src="../images/study.png" alt="Estudo bíblico fictício com texto e anotações em português" width="700"></p>
 
 | Parte | Para que serve |
 |---|---|
@@ -62,13 +62,13 @@ A linha em tom de latão indica a seção em que você está trabalhando. Seçõ
 
 ## Notas: observe, pergunte e tire conclusões
 
-<p align="center"><img src="../../../guide/images/add-menu.png" alt="Menu para adicionar texto ou uma nota, na seção de contexto" width="700"></p>
+<p align="center"><img src="../images/add-menu.png" alt="Menu Adicionar em uma parte do estudo bíblico" width="700"></p>
 
 1. No fim da seção, clique em **+ Adicionar** e escolha **Observação** ou outro tipo.
 2. Escreva a nota. Em **Opções**, você pode mudar seu tipo e vinculá-la à passagem que está lendo.
 3. Pressione **Ctrl + Enter** ou clique em **Salvar**.
 
-<p align="center"><img src="../../../guide/images/findings.png" alt="Observação ligada a João 15:4–5 e pergunta ligada a João 15:7" width="640"></p>
+<p align="center"><img src="../images/findings.png" alt="Observação fictícia com texto e citação em português" width="640"></p>
 
 Cada nota mostra o tipo e a passagem. Em **Detalhes** você pode mudar o tipo, movê-la, adicionar etiquetas ou [citar um livro da biblioteca](05-library.md#cite-um-livro-em-uma-nota-de-estudo). Se houver muitas notas, filtre pelo tipo na linha superior do estudo.
 

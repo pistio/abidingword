@@ -8,7 +8,7 @@
 
 Quando estiver pronto para compartilhar o estudo, prepare um sermão, um estudo em grupo, uma aula para crianças ou jovens ou uma palestra. **Você escreve o ensino.** O programa mantém seu trabalho de estudo à mão. Se quiser, o assistente pode oferecer uma segunda leitura.
 
-<p align="center"><img src="../../../guide/images/teaching.png" alt="Ensino bíblico com conteúdo editável, opções e materiais" width="900"></p>
+<p align="center"><img src="../images/teaching.png" alt="Editor de ensino em blocos para o exemplo em português" width="900"></p>
 
 O **estudo bíblico** pergunta o que o texto significa. O **ensino bíblico** pergunta como comunicar o que você entendeu. O ensino pode estar vinculado a um estudo bíblico ou existir de forma independente em um projeto. Quando há um estudo vinculado, você escolhe o que trazer dele.
 
@@ -40,7 +40,7 @@ Os ensinos no editor anterior mantêm seus formatos e campos. Nesse editor, a li
 | Estudo bíblico em grupo | O que o grupo deve descobrir, abertura e encerramento | Perguntas e respostas | Pergunta, possíveis caminhos, perguntas adicionais e notas de condução |
 | Aula ou crianças | O que lembrar | Plano de aula, em etapas | Campos conforme o tipo da etapa |
 
-<p align="center"><img src="../../../guide/images/teaching-lesson.png" alt="Aula infantil com ideia principal e etapas de boas-vindas e leitura bíblica" width="700"></p>
+<p align="center"><img src="../images/teaching-lesson.png" alt="Modelo de aula infantil em blocos" width="700"></p>
 
 | Tipo de etapa | O que você escreve |
 |---|---|
@@ -89,7 +89,7 @@ O assistente começa desligado. Depois de ativá-lo em [Configurações → Assi
 
 ### O que você pode pedir
 
-<p align="center"><img src="../../../guide/images/teaching-menu.png" alt="Menu de ajuda com escrita, revisão, estrutura, ilustrações e pesquisa" width="560"></p>
+<p align="center"><img src="../images/teaching-menu.png" alt="Escolhas de Ajuda da IA no ensino antes de enviar uma solicitação" width="560"></p>
 
 Abra **Ajuda da IA** na parte desejada. Em **O que ajudaria você?**, escolha a ajuda que procura. Use as setas para percorrer o menu. **Enter** ou **→** abre uma categoria; **←** ou **Esc** volta, e um segundo **Esc** fecha.
 

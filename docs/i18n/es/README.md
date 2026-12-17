@@ -4,6 +4,8 @@
 
 # Abiding Word
 
+Las capturas de Abiding Word 0.5.0 utilizan la Biblia Reina-Valera 1909 y ejemplos ficticios preparados para la guía.
+
 
 **Una aplicación de escritorio gratuita para estudiar las Escrituras a fondo y preparar tus enseñanzas.**
 
@@ -15,9 +17,8 @@ Lee con la Biblia, tus apuntes y tus fuentes a la vista. Anota lo que descubres 
 
 [Lee las Escrituras](#lee-las-escrituras) · [Estudia con tus fuentes](#estudia-con-tus-fuentes) · [Enseña y presenta](#enseña-y-presenta) · [Instalación y primeros pasos](#instalación-y-primeros-pasos)
 
-![La mesa de estudio con las Escrituras, un estudio y varias fuentes relacionadas abiertos en paralelo](images/workspace.png)
+![Mesa de estudio con Juan 15 en la Reina Valera 1909, un estudio de ejemplo y sus fuentes.](images/workspace.png)
 
-*La interfaz está en español. En el estudio de ejemplo se usa una edición bíblica en inglés.*
 
 ## Lee las Escrituras
 

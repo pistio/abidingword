@@ -28,7 +28,7 @@ Ainda não há versão para macOS.
 ## Ao abrir pela primeira vez
 
 <p align="center">
-  <img src="../../../guide/images/first-start.png" alt="Mesa de estudo vazia na primeira abertura, com o botão para adicionar uma Bíblia à esquerda" width="900">
+  <img src="../images/first-start.png" alt="A mesa ao abrir o aplicativo pela primeira vez, sem Bíblia, estudo ou fonte." width="900">
 </p>
 
 O painel esquerdo avisa que ainda não há nenhuma Bíblia. Comece adicionando uma.
@@ -40,13 +40,13 @@ O painel esquerdo avisa que ainda não há nenhuma Bíblia. Comece adicionando u
 3. Clique em **Adicionar…**.
 
 <p align="center">
-  <img src="../../../guide/images/add-bible.png" alt="Lista de edições com a Berean Standard Bible selecionada e opção para escolher arquivos próprios" width="760">
+  <img src="../images/add-bible.png" alt="Seleção da Bíblia Livre e botão para adicioná-la." width="760">
 </p>
 
 4. A janela de confirmação mostra o idioma e a licença. Clique em **Continuar** ou em **Cancelar** para escolher outra edição.
 
 <p align="center">
-  <img src="../../../guide/images/add-bible-confirm.png" alt="Confirmação da Berean Standard Bible, com idioma, licença e botões para cancelar ou continuar" width="760">
+  <img src="../images/add-bible-confirm.png" alt="Confirmação antes de verificar a Bíblia escolhida." width="760">
 </p>
 
 5. O Abiding Word verifica cada livro, capítulo e versículo e mostra o resultado. Clique em **Adicionar esta Bíblia**. Quando aparecer **Bíblia adicionada**, escolha **Ler agora** para abrir a Bíblia ou **Editar detalhes** para mudar como ela aparece na lista. Quando aparecer **Bíblia adicionada**, escolha **Ler agora** para abrir a edição. Use **Editar detalhes** para mudar como ela aparece na lista.
@@ -108,7 +108,7 @@ Você pode alterar nome, abreviação, idioma e licença antes de adicionar. **C
 Depois de incluir uma Bíblia, a **Mesa de estudo** tem três painéis lado a lado:
 
 <p align="center">
-  <img src="../images/workspace.png" alt="Bíblia à esquerda, estudo no centro e fontes à direita" width="900">
+  <img src="../images/workspace.png" alt="Mesa de estudo com a Bíblia Livre, um estudo de exemplo e fontes fictícias sobre João 15" width="900">
 </p>
 
 | Painel | Onde fica | Para que serve |

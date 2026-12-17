@@ -10,13 +10,13 @@ Ao ligar o **Assistente de IA** em **Configurações**, você pode pedir ajuda a
 
 ## Num estudo bíblico
 
-1. Clique em **💡** junto ao título da seção.
+1. Ao lado do título da seção, abra **⋯** e escolha **Ajuda**. O painel abre abaixo do título.
 2. Escolha o que o assistente deve examinar: toda a seção, parte dela, as palavras que você selecionou antes de abrir a ajuda ou uma de suas notas.
 3. Escolha o tipo de ajuda, por exemplo: o que diz o texto, se sua conclusão decorre dele, que pressupostos você tem, como cristãos o interpretam de maneiras diferentes, como pensar uma pergunta em aberto ou como escrever com mais clareza. Você pode fazer uma pergunta própria.
 4. Antes de enviar, confira **exatamente o que será enviado** e **a quem**. Abra cada item para ler o conteúdo na íntegra. O destino pode ser um serviço externo ou um modelo no seu computador. Esta operação não pesquisa na internet.
 5. Confirme o pedido. Você pode parar de esperar a qualquer momento.
 
-<p align="center"><img src="../../../guide/images/study-help-help-preview.png" alt="Pedido de ajuda na seção Observações, com o trecho, o tipo de ajuda e a lista do que será enviado" width="900"></p>
+<p align="center"><img src="../images/study-help-help-preview.png" alt="Prévia local da ajuda, antes de enviar qualquer conteúdo" width="900"></p>
 
 ### Leia a resposta
 
@@ -51,7 +51,7 @@ Selecione as palavras e clique no botão de ajuda da barra de seleção. A solic
 
 A resposta distingue as posições dos autores, citando suas palavras e as passagens bíblicas a que recorrem. Ela aponta concordâncias, divergências, pressupostos e o que não está sustentado pelos trechos. Se o material não for suficiente, a resposta pode dizer que não é possível comparar. Para guardar a comparação como nota no estudo aberto, use o comando de salvá-la: a nota cita cada trecho. Nada mais é pesquisado ou incluído além das seleções feitas.
 
-<p align="center"><img src="../../../guide/images/study-help-compare.png" alt="Comparação lado a lado de dois trechos, com concordância parcial e a posição de cada autor" width="900"></p>
+<p align="center"><img src="../images/study-help-compare.png" alt="Trechos selecionados para comparação antes do envio" width="900"></p>
 
 ---
 

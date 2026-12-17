@@ -36,7 +36,7 @@
 오른쪽의 **자료** 칸에는 왼쪽에 열린 본문을 다루는 자료실의 책과 **추천 이유**가 표시됩니다.
 
 <p align="center">
-  <img src="../../../guide/images/sources.png" alt="요한복음 15:1–11 관련 자료 네 권과 각각이 표시된 이유" width="440">
+  <img src="../images/sources.png" alt="요한복음 15장과 연결된 예시 자료 두 개와 연결 근거." width="440">
 </p>
 
 | 표시 | 뜻 |
@@ -53,7 +53,7 @@
 ## 책 읽기
 
 <p align="center">
-  <img src="../../../guide/images/source-reading.png" alt="자료 칸에 열린 Notes on Abiding의 요한복음 15:1–11 참포도나무 부분과 밑줄 친 성경 구절" width="440">
+  <img src="../images/source-reading.png" alt="자료 칸에서 열어 본 포도나무에 붙어 있는 가지의 읽기 보기." width="440">
 </p>
 
 - **자료로 돌아가기**를 누르면 자료 목록이 나옵니다.
@@ -69,7 +69,7 @@
 **이 자료에서 찾기**를 누르거나 **Ctrl+F**를 누른 뒤 단어를 입력하세요.
 
 <p align="center">
-  <img src="../../../guide/images/find-in-source.png" alt="Notes on Abiding에서 remain을 찾으니 두 곳이 표시되며 첫 번째 결과가 선택된 모습" width="440">
+  <img src="../images/find-in-source.png" alt="포도나무에 붙어 있는 가지에서 말씀을 검색한 화면." width="440">
 </p>
 
 - 단어가 나오는 곳에 표시가 붙고, *2개 중 1번째*처럼 몇 번째 결과인지 나옵니다.
@@ -99,7 +99,7 @@ Abiding Word는 원본 파일을 변경하지 않습니다. 앱에서 보이는 
 **PDF의 원본** 보기에서도 인식한 성경 구절에 밑줄이 표시됩니다. 해당 구절을 누르고 **성경에서 열기**를 선택하세요.
 
 <p align="center">
-  <img src="../../../guide/images/pdf-original.png" alt="PDF 원본 보기에서 밑줄 쳐진 John 15:4와 성경에서 열기 메뉴" width="900">
+  <img src="../images/pdf-original.png" alt="한국어 예시 PDF 원본의 요한복음 15:5 링크와 성경에서 열기." width="900">
 </p>
 
 - 여기서도 **찾기**를 사용할 수 있습니다. 검색한 페이지를 열고 정확한 위치를 확인할 수 있을 때 단어를 표시합니다.
@@ -124,13 +124,13 @@ Abiding Word는 원본 파일을 변경하지 않습니다. 앱에서 보이는 
 문구를 선택하면 읽기 화면 아래에 작은 도구 모음이 나타납니다.
 
 <p align="center">
-  <img src="../../../guide/images/source-selection.png" alt="Notes on Abiding에서 글을 선택하면 아래에 선택한 텍스트, 메모 추가, 강조 도구가 표시됨" width="440">
+  <img src="../images/source-selection.png" alt="한국어 예시 자료의 한 문장을 선택한 상태에서 표시되는 도구." width="440">
 </p>
 
 강조한 글은 색이 칠해지고 메모가 있는 글에는 점선 밑줄이 생깁니다. 표시가 들어 있는 문단 끝에는 작은 기호가 나타납니다. 눌러서 표시를 확인하고 강조 색을 바꾸거나, 메모를 고치고 삭제하거나, 책갈피를 지울 수 있습니다.
 
 <p align="center">
-  <img src="../../../guide/images/source-marks.png" alt="Notes on Abiding의 강조 문구와 메모, 열려 있는 메모 편집 및 삭제 메뉴" width="440">
+  <img src="../images/source-marks.png" alt="예시 자료에 표시한 문장과 강조 표시 메뉴." width="440">
 </p>
 
 - 성경에서와 같이 다섯 가지 색을 쓸 수 있습니다. 색에 정해진 뜻은 없습니다.
@@ -142,13 +142,13 @@ Abiding Word는 원본 파일을 변경하지 않습니다. 앱에서 보이는 
 **원본**에서도 확대 배율과 관계없이 해당 페이지에 표시가 보입니다.
 
 <p align="center">
-  <img src="../../../guide/images/pdf-marks.png" alt="PDF 원본 보기에서 두 줄에 걸친 문구가 강조된 모습" width="900">
+  <img src="../images/pdf-marks.png" alt="한국어 PDF 원본의 문장에 남긴 호박색 강조." width="900">
 </p>
 
 - **PDF**에서는 페이지에서 직접 문구를 선택해 표시할 수 있습니다. 페이지 아래에 같은 도구 모음이 나타납니다. 🔖와 📝 버튼으로 현재 페이지에 표시를 남길 수 있으며, 스캔 페이지에서도 가능합니다.
 
 <p align="center">
-  <img src="../../../guide/images/pdf-selection.png" alt="PDF 원본 보기에서 first readers before asking을 선택하고 메모 추가와 강조 도구가 표시된 모습" width="900">
+  <img src="../images/pdf-selection.png" alt="한국어 PDF 원본에서 글을 선택해 열린 메모 및 강조 도구." width="900">
 </p>
 
 - **EPUB**과 **Word** 문서에서는 원본에도 표시가 보입니다. 새 표시를 남길 때는 **읽기**에서 원하는 글을 선택하세요.
@@ -174,7 +174,7 @@ Abiding Word는 원본 파일을 변경하지 않습니다. 앱에서 보이는 
 5. **성경공부에 추가**를 누르거나 **Ctrl + Enter**를 누르세요. **Esc**나 **취소**를 누르면 아무것도 추가되지 않습니다.
 
 <p align="center">
-  <img src="../../../guide/images/add-to-study.png" alt="선택한 문구, 저자, 제목, 해당 부분, 내 메모와 종류, 들어갈 성경공부 부분을 보여 주는 추가 화면" width="440">
+  <img src="../images/add-to-study.png" alt="선택 문구, 출처, 기록을 넣을 성경공부가 표시된 추가 패널." width="440">
 </p>
 
 - **읽기**와 **PDF 원본**에서 고른 문구에 사용할 수 있습니다. 먼저 강조하지 않아도 됩니다.
@@ -185,7 +185,7 @@ Abiding Word는 원본 파일을 변경하지 않습니다. 앱에서 보이는 
 성경공부에는 **내 글이 먼저** 나오며 아래에는 책에서 옮긴 글과 출처가 놓입니다. 출처를 누르면 성경공부 옆에 책이 열리고 바로 그 문구로 이동합니다.
 
 <p align="center">
-  <img src="../../../guide/images/source-in-study.png" alt="내 글, 기울임꼴로 표시된 책의 인용문, 출처 링크가 있는 성경공부 메모" width="640">
+  <img src="../images/findings.png" alt="기록에 들어간 문구와 인용 출처." width="640">
 </p>
 
 > [!NOTE]
@@ -208,7 +208,7 @@ Abiding Word는 원본 파일을 변경하지 않습니다. 앱에서 보이는 
 2. 단어를 입력하고 **Enter**를 누르세요.
 
 <p align="center">
-  <img src="../../../guide/images/search.png" alt="remain을 자료실에서 검색한 세 결과에 책과 정확한 위치가 표시된 모습" width="900">
+  <img src="../images/search.png" alt="자료실에서 포도나무를 검색한 결과." width="900">
 </p>
 
 각 결과에 책, 해당 부분이나 페이지 등 정확한 출처가 나옵니다. 결과를 누르면 그 위치에서 책이 열립니다.

@@ -4,6 +4,8 @@
 
 # Abiding Word
 
+Les captures d’Abiding Word 0.5.0 utilisent la Bible Louis Segond 1910 et des exemples créés pour le guide.
+
 
 **Une application de bureau gratuite pour étudier les Écritures en profondeur et préparer vos enseignements.**
 
@@ -15,9 +17,8 @@ Lisez la Bible en gardant vos notes et vos sources sous les yeux. Gardez une tra
 
 [Lire les Écritures](#read-scripture) · [Étudier en s’appuyant sur ses sources](#study-with-your-sources) · [Enseigner et présenter](#teach-and-present) · [Installer et prendre en main](#install-and-get-started)
 
-![Le Bureau d’étude avec les Écritures, une étude et les sources associées côte à côte](images/workspace.png)
+![Bureau d’étude en français avec Jean 15 dans Louis Segond 1910, une étude et ses sources fictives.](images/workspace.png)
 
-*L’interface est en français. L’étude présentée utilise une édition biblique anglaise.*
 
 <a id="read-scripture"></a>
 ## Lire les Écritures
@@ -34,7 +35,7 @@ Lisez un commentaire ou vos propres documents sans perdre le fil dans la Bible. 
 
 Passez de l’étude à l’enseignement, préparez des questions de discussion et exportez un document Word à remettre aux participants. Les notes privées de l’étude et de l’animateur en restent exclues. Pendant la présentation, gardez la diapositive suivante et vos notes à l’écran : le public ne voit que la présentation.
 
-![Le mode Présentateur affiche la diapositive en cours, la suivante et les notes de l’orateur](images/presenter-desktop.png)
+![Mode présentateur : diapositives, commandes et notes pour l’enseignement fictif sur Jean 15.](images/presenter-desktop.png)
 
 ## Aimer Dieu. Aimer son prochain.
 

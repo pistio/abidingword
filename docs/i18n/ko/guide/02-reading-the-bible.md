@@ -9,7 +9,7 @@
 왼쪽의 **성경** 칸에서 말씀을 읽습니다.
 
 <p align="center">
-  <img src="../../../guide/images/scripture-pane.png" alt="World English Bible 요한복음 15장이 열린 성경 칸" width="420">
+  <img src="../images/scripture-pane.png" alt="성경전서 개역한글판의 요한복음 15장." width="420">
 </p>
 
 ## 본문으로 이동하기

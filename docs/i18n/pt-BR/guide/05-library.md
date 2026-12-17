@@ -33,7 +33,7 @@ Sua **Biblioteca** reúne livros, artigos, notas de sermão e documentos. O Abid
 
 O painel **Fontes**, à direita, lista os livros da biblioteca ligados à passagem aberta à esquerda e indica por que cada um apareceu.
 
-<p align="center"><img src="../../../guide/images/sources.png" alt="Fontes para João 15:1–11, cada uma com o motivo de aparecer na lista" width="440"></p>
+<p align="center"><img src="../images/sources.png" alt="Fontes fictícias relacionadas à passagem lida" width="440"></p>
 
 | Indicação | Significado |
 |---|---|
@@ -45,7 +45,7 @@ Livros com título de seção sobre a passagem aparecem primeiro. Clique no livr
 
 ## Leia um livro
 
-<p align="center"><img src="../../../guide/images/source-reading.png" alt="Livro aberto em Fontes com uma seção de João 15 e referências sublinhadas" width="440"></p>
+<p align="center"><img src="../images/source-reading.png" alt="Fonte em português aberta no modo Leitura" width="440"></p>
 
 - Use **Voltar às fontes** ou **Abrir leitor completo**. O lugar é mantido.
 - As setas **↶ ↷** percorrem lugares visitados dentro do livro.
@@ -57,7 +57,7 @@ Livros com título de seção sobre a passagem aparecem primeiro. Clique no livr
 
 Clique em **Localizar** ou use **Ctrl+F**. Digite a palavra.
 
-<p align="center"><img src="../../../guide/images/find-in-source.png" alt="Pesquisa de remain dentro de um livro, mostrando a primeira de duas ocorrências" width="440"></p>
+<p align="center"><img src="../images/find-in-source.png" alt="Resultados de permanecer na fonte aberta" width="440"></p>
 
 O leitor destaca as ocorrências e indica em qual você está, por exemplo **1 de 2**. Pressione **Enter** para avançar, **Shift+Enter** para voltar ou use as setas. Maiúsculas e acentos não restringem a busca: *rom* também encontra *Röm*. **Esc** ou **✕** fecha a pesquisa, mantendo o lugar no livro. Para buscar fora do livro aberto, use a pesquisa geral na barra superior.
 
@@ -76,7 +76,7 @@ PDF, EPUB e Word podem ser alternados entre **Leitura** e **Original**.
 
 O arquivo original fica intacto. A exibição pode variar em relação a outros leitores, por exemplo em PDFs com imagens JPEG 2000 ou fontes do Leste Asiático não incorporadas. Se a aparência exata for importante, confira o arquivo original no leitor que você costuma usar.
 
-<p align="center"><img src="../../../guide/images/pdf-original.png" alt="Página de PDF em Original, com a referência a João 15:4 e a opção de abrir na Bíblia" width="900"></p>
+<p align="center"><img src="../images/pdf-original.png" alt="Página original de um PDF fictício com referências bíblicas" width="900"></p>
 
 Em um PDF, **Original** também pode sublinhar as referências que puder localizar na página. Clique e escolha **Abrir na Bíblia**. A pesquisa pode abrir a página e marcar a ocorrência se a posição for conhecida com segurança; se não for possível garantir a posição exata, use **Leitura**. Em páginas que são só imagem, não há texto nativo para pesquisar ou clicar. O modo escolhido fica salvo por livro. Referências em cabeçalhos ou rodapés de página e em texto de lado ou da direita para a esquerda ficam sem link no PDF Original.
 
@@ -90,21 +90,21 @@ As marcas ficam no Abiding Word, não no arquivo.
 | 📝 **Nota** | Selecione palavras e clique em **Adicionar nota**, ou use o botão de nota para escrever sobre o parágrafo aberto. |
 | 🔖 **Marcador** | Use o botão para marcar o lugar atual. Clique novamente para remover a marca. |
 
-<p align="center"><img src="../../../guide/images/source-selection.png" alt="Texto selecionado no leitor e barra com as opções de adicionar nota e destacar" width="440"></p>
+<p align="center"><img src="../images/source-selection.png" alt="Trecho selecionado em uma fonte de exemplo, com comandos de marcação" width="440"></p>
 
 Trechos com nota ficam sublinhados com pontos. Clique no símbolo no fim do parágrafo para ver as marcas, trocar a cor, editar ou excluir uma nota ou remover um marcador. As cinco cores têm o mesmo uso livre das cores da Bíblia. A seleção pode atravessar parágrafos. Sem o mouse, o botão de nota permite escrever sobre o parágrafo atual ou destacá-lo.
 
-<p align="center"><img src="../../../guide/images/source-marks.png" alt="Trecho destacado e nota de leitura com opções de edição e exclusão" width="440"></p>
+<p align="center"><img src="../images/source-marks.png" alt="Marca e anotação em uma fonte fictícia" width="440"></p>
 
 ### Marcas no modo Original
 
 As marcas aparecem na página original em qualquer ampliação quando o programa consegue localizar as mesmas palavras.
 
-<p align="center"><img src="../../../guide/images/pdf-marks.png" alt="Página do PDF com uma expressão destacada em duas linhas" width="900"></p>
+<p align="center"><img src="../images/pdf-marks.png" alt="Trecho destacado em um PDF na exibição Original" width="900"></p>
 
 Em **PDF**, selecione as palavras na página para ver a barra de marcas. Os botões de nota e marcador também servem para marcar a página aberta, inclusive se for escaneada. Em **EPUB** e **Word**, as marcas aparecem na página, mas você faz novas marcas em **Leitura**. Se a posição não estiver clara no original, por exemplo em um cabeçalho, selecione em **Leitura**.
 
-<p align="center"><img src="../../../guide/images/pdf-selection.png" alt="Texto selecionado na página de um PDF com opções de nota e destaque" width="900"></p>
+<p align="center"><img src="../images/pdf-selection.png" alt="Texto selecionado na página original de um PDF fictício" width="900"></p>
 
 ### Todas as marcas de um livro
 
@@ -120,13 +120,13 @@ Se o texto de um livro mudar após uma correção da leitura do arquivo, por exe
 4. Escreva uma nota sua, se quiser. Se deixar em branco, o trecho entra como **Citação**; com seu texto, como **Observação**. Você também pode escolher outro tipo.
 5. Confirme com **Adicionar ao estudo** ou **Ctrl + Enter**. **Esc** ou **Cancelar** não acrescenta nada.
 
-<p align="center"><img src="../../../guide/images/add-to-study.png" alt="Seleção levada ao estudo, com autor, título, seção e campo para escrever uma observação" width="440"></p>
+<p align="center"><img src="../images/add-to-study.png" alt="Ferramenta Adicionar ao estudo com trecho e referência da fonte" width="440"></p>
 
 O comando funciona com texto selecionado em **Leitura** ou na página do PDF em **Original**, sem necessidade de destacar antes. Você também pode levar um destaque ou nota a partir das marcas do parágrafo, das **Marcas** do livro ou das **Marcas** no painel bíblico. As palavras da sua nota de leitura entram como nota do estudo e a citação vai junto. Marcadores não têm texto para levar. O programa nunca transfere marcas por conta própria.
 
 No estudo, aparece primeiro o que você escreveu, depois o trecho e a indicação de origem. Clique na fonte para abri-la ao lado do estudo naquele trecho.
 
-<p align="center"><img src="../../../guide/images/source-in-study.png" alt="Nota de estudo com comentário próprio, trecho citado e link para a fonte" width="640"></p>
+<p align="center"><img src="../images/source-in-study.png" alt="Citação fictícia de uma fonte mantida no estudo" width="640"></p>
 
 A citação e sua origem continuam salvas mesmo se você apagar o destaque ou remover o livro. Se remover o livro, o link não poderá mais abri-lo.
 
@@ -145,7 +145,7 @@ O programa só inclui dados disponíveis. Se não houver autor, ele fica de fora
 
 Selecione **Biblioteca** no menu de pesquisa da barra superior, digite uma palavra e pressione **Enter**. Cada resultado informa o livro e a seção ou página. Clique para abrir naquele lugar.
 
-<p align="center"><img src="../../../guide/images/search.png" alt="Busca no acervo com resultados que mostram o livro e a posição de cada ocorrência" width="900"></p>
+<p align="center"><img src="../images/search.png" alt="Busca na biblioteca com resultados e localização na fonte fictícia" width="900"></p>
 
 ## Cite um livro em uma nota de estudo
 

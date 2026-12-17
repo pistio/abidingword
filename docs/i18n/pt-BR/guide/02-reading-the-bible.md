@@ -9,7 +9,7 @@
 O painel **Bíblia**, à esquerda, é onde você lê as Escrituras.
 
 <p align="center">
-  <img src="../../../guide/images/scripture-pane.png" alt="Painel da Bíblia com João 15 na World English Bible" width="420">
+  <img src="../images/scripture-pane.png" alt="Painel Bíblia com a passagem de João 15 na edição Bíblia Livre" width="420">
 </p>
 
 ## Vá a uma passagem

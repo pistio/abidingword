@@ -15,7 +15,7 @@ Une **concordance** montre **toutes les occurrences d’un mot** dans une Bible 
 3. Laissez **Mot** sélectionné ou choisissez **Expression** pour chercher plusieurs mots qui se suivent, puis cliquez sur **Rechercher**.
 
 <p align="center">
-  <img src="../../../guide/images/concordance.png" alt="Concordance pour remain : 92 occurrences dans 85 versets, regroupées par livre avec le mot en gras" width="420">
+  <img src="../images/concordance.png" alt="Recherche du mot « demeurez » dans la concordance de Louis Segond 1910." width="420">
 </p>
 
 Les résultats indiquent :

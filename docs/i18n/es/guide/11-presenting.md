@@ -11,7 +11,7 @@ Cuando la enseñanza está escrita, Abiding Word te ayuda a **presentarla**: dia
 La presentación **se crea a partir de la enseñanza**. Si cambias un punto, su diapositiva también cambia. Tú eliges qué ve el público, en qué orden y qué queda solo para ti.
 
 <p align="center">
-  <img src="../../../guide/images/presentation.png" alt="Presentación creada a partir de un sermón, con botones de inicio y exportación, lista de diapositivas y una diapositiva abierta con un título que se puede personalizar" width="760">
+  <img src="../images/presentation.png" alt="Presentación creada a partir de un sermón, con botones de inicio y exportación, lista de diapositivas y una diapositiva abierta con un título que se puede personalizar" width="760">
 </p>
 
 ## Preparar las diapositivas
@@ -36,7 +36,7 @@ Inicia la **vista del presentador**. Se adapta al tamaño de la pantalla:
 
 | En un ordenador | En una ventana de tamaño tableta | En una ventana de tamaño móvil |
 |---|---|---|
-| <img src="../images/presenter-desktop.png" alt="Vista en ordenador: lista de diapositivas a la izquierda, diapositiva actual y siguiente en el centro y texto del orador a la derecha" width="300"> | <img src="../../../guide/images/presenter-tablet.png" alt="Vista en tableta: diapositiva actual y siguiente junto a las notas, y botones para avanzar y retroceder debajo" width="200"> | <img src="../../../guide/images/presenter-phone.png" alt="Vista en móvil: encabezado, texto del orador en letra grande y botones grandes para avanzar y retroceder" width="140"> |
+| <img src="../images/presenter-desktop.png" alt="Vista en ordenador: lista de diapositivas a la izquierda, diapositiva actual y siguiente en el centro y texto del orador a la derecha" width="300"> | <img src="../images/presenter-tablet.png" alt="Vista en tableta: diapositiva actual y siguiente junto a las notas, y botones para avanzar y retroceder debajo" width="200"> | Diseño no ilustrado en esta versión de escritorio. |
 
 - Avanza o retrocede con los botones o las teclas **→ / Av Pág / Espacio** y **← / Re Pág**. Puedes usar un mando para presentaciones sin configurarlo.
 - La **vista general** (tecla **O**) muestra todas las diapositivas. Pulsa una para abrirla. También puedes escribir su número y pulsar **Intro**.
@@ -47,11 +47,11 @@ Inicia la **vista del presentador**. Se adapta al tamaño de la pantalla:
 - Aquí no se puede editar nada, así que no se hacen cambios por accidente.
 
 <p align="center">
-  <img src="../../../guide/images/presenter-overview.png" alt="Vista general con nueve miniaturas sobre la vista del presentador; la diapositiva actual aparece enmarcada" width="760">
+  <img src="../images/presenter-overview.png" alt="Vista general de las seis diapositivas, con la actual marcada." width="760">
 </p>
 
 <p align="center">
-  <img src="../../../guide/images/presenter-view-panel.png" alt="Panel Vista con tres distribuciones, tamaño del texto, fondo y otras opciones" width="760">
+  <img src="../images/presenter-view-panel.png" alt="Panel Vista con tres distribuciones, tamaño del texto, fondo y otras opciones" width="760">
 </p>
 
 ### Fondo de la vista del presentador
@@ -76,15 +76,15 @@ Con la pantalla del público abierta:
 - Si se cierra la pantalla por accidente o se desconecta el proyector, tu vista conserva el lugar y muestra un aviso. Puedes volver a mostrar la pantalla cuando esté disponible.
 
 <p align="center">
-  <img src="../../../guide/images/presenter-pointer.png" alt="Vista del presentador con resaltado amarillo, puntero rojo y controles para marcar, borrar y dejar en blanco la pantalla del público" width="760">
+  <img src="../images/presenter-pointer.png" alt="Vista del presentador con el puntero rojo sobre la diapositiva y los controles de resaltado." width="760">
 </p>
 
 <p align="center">
-  <img src="../../../guide/images/presenter-audience-panel.png" alt="Panel de pantalla del público, con una opción para mostrar en esta ventana y una aclaración de que el público solo ve las diapositivas" width="760">
+  <img src="../images/presenter-audience-panel.png" alt="Panel de pantalla del público, con una opción para mostrar en esta ventana y una aclaración de que el público solo ve las diapositivas" width="760">
 </p>
 
 <p align="center">
-  <img src="../../../guide/images/presentation-audience.png" alt="La pantalla del público muestra solo la diapositiva, sin controles ni notas privadas." width="640">
+  <img src="../images/presentation-audience.png" alt="La diapositiva La vid verdadera tal como se muestra al público, sin las notas del orador." width="640">
 </p>
 
 ### Consultar un pasaje sin perder tu lugar
@@ -92,7 +92,7 @@ Con la pantalla del público abierta:
 Pulsa **Pasaje bíblico** para buscar cualquier pasaje o elegir uno de la presentación. Escríbelo como sueles hacerlo: *John 15:5*, *Joh 15,5*, *Johannes 15,5*, *Jean 15,5*, *요한복음 15장 5절*, *Иоанна 15:5* y *约翰福音 15:5* abren el mismo pasaje en cualquier idioma de la interfaz. Consulta [Referencias bíblicas](06-bible-references.md#escribir-un-pasaje-en-cualquier-idioma-compatible). Puedes leerlo en privado o decidir mostrarlo un momento en la pantalla del público. Después, elige volver a la diapositiva o avanza. No pierdes tu lugar ni se modifica la presentación.
 
 <p align="center">
-  <img src="../../../guide/images/presenter-scripture.png" alt="Vista previa de una lectura bíblica en el modo Presentador." width="760">
+  <img src="../images/presenter-scripture.png" alt="Vista previa de una lectura bíblica en el modo Presentador." width="760">
 </p>
 
 ## Plantillas de diapositivas de tu iglesia
@@ -133,7 +133,7 @@ Elígela en **Diseño**. Las miniaturas, las diapositivas de la vista del presen
 Si el texto **no cabe en una caja de la plantilla**, no se reduce sin avisar. La diapositiva muestra un aviso, encima de la lista aparece el número de diapositivas afectadas y, después de exportar, se indica cuántas cajas debes revisar. Puedes abreviar el texto o permitir que esa caja reduzca el tamaño de la letra para ajustarlo.
 
 <p align="center">
-  <img src="../../../guide/images/presentation-template.png" alt="Presentación con plantilla de iglesia: las diapositivas de pasajes muestran una foto de fondo; las demás, el logotipo y el pie" width="640">
+  <img src="../images/presentation-template.png" alt="Presentación con la plantilla del grupo bíblico y un pie de página en español." width="640">
 </p>
 
 ### Crear una plantilla sencilla
@@ -145,7 +145,7 @@ Si el texto **no cabe en una caja de la plantilla**, no se reduce sin avisar. La
 - Elige el tamaño, alineación, color, negrita o cursiva, y si el texto largo puede reducirse hasta un tamaño legible.
 
 <p align="center">
-  <img src="../../../guide/images/template-designer.png" alt="Diseñador de plantillas con nombre, tamaño, colores, fuentes, fondo, logotipo, pie y vista previa con las cajas de un pasaje bíblico" width="640">
+  <img src="../images/template-designer.png" alt="Diseñador con el texto del pie de página y la vista previa en español." width="640">
 </p>
 
 El diseñador es sencillo: no incluye animaciones, patrones de diapositivas ni herramientas de dibujo. Si necesitas algo más elaborado, créalo en PowerPoint e impórtalo.
@@ -157,7 +157,7 @@ Desde el gestor de plantillas, puedes guardar una plantilla como archivo para ll
 Pulsa **Exportar…**, elige un formato y selecciona dónde guardarlo:
 
 <p align="center">
-  <img src="../../../guide/images/presentation-export.png" alt="Formatos de exportación: PowerPoint, PDF de diapositivas, guion del orador, Markdown y paquete para presentar" width="360">
+  <img src="../images/presentation-export.png" alt="Formatos de exportación: PowerPoint, PDF de diapositivas, guion del orador, Markdown y paquete para presentar" width="360">
 </p>
 
 | Formato | Qué contiene |

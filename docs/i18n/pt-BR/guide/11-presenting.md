@@ -8,7 +8,7 @@
 
 Quando terminar de escrever, prepare slides para o público, use o modo do apresentador e exporte arquivos para levar: PowerPoint, PDF ou um roteiro para ler no celular. A apresentação vem do ensino e acompanha suas mudanças. Você escolhe o que vai para o público, em que ordem, e o que fica só com você.
 
-<p align="center"><img src="../../../guide/images/presentation.png" alt="Apresentação criada a partir de um sermão, com comandos de apresentação e exportação e lista de slides" width="760"></p>
+<p align="center"><img src="../images/presentation.png" alt="Editor de slides com opções de exportação e modo apresentador" width="760"></p>
 
 ## Crie os slides
 
@@ -30,9 +30,9 @@ Nas opções de nome, visual, Bíblia e tempo, escolha um fundo claro, escuro ou
 
 Clique em **Iniciar modo apresentador**. A interface se adapta à largura da janela.
 
-| Computador | Janela do tamanho de um tablet | Janela do tamanho de um celular |
+| Computador | Janela do tamanho de um tablet | Janela bem estreita |
 |---|---|---|
-| <img src="../images/presenter-desktop.png" alt="Slides à esquerda, atual e próximo no centro, notas à direita" width="300"> | <img src="../../../guide/images/presenter-tablet.png" alt="Slides ao lado das notas, com botões para avançar e voltar" width="200"> | <img src="../../../guide/images/presenter-phone.png" alt="Roteiro em letra grande, com título e botões grandes" width="140"> |
+| <img src="../images/presenter-desktop.png" alt="Modo apresentador com slide atual, próximo slide e notas" width="300"> | <img src="../images/presenter-tablet.png" alt="Modo apresentador em janela da largura de um tablet" width="200"> | <img src="../images/presenter-phone.png" alt="Modo apresentador em janela estreita, não um aplicativo de celular" width="140"> |
 
 - Avance com **→**, **Page Down** ou **Espaço**; volte com **←** ou **Page Up**. Um controle remoto de apresentação funciona sem configuração adicional.
 - A visão geral (**O**) mostra todos os slides. Clique em um ou digite seu número e pressione **Enter**.
@@ -41,9 +41,9 @@ Clique em **Iniciar modo apresentador**. A interface se adapta à largura da jan
 - A visão geral, a Bíblia, a tela do público e as opções de visualização abrem por cima, sem deslocar suas notas. Em janela estreita, abra pelo menu **☰**. **Esc** fecha uma camada por vez. Sem painéis abertos, sai do modo do apresentador; se a tela do público estiver ativa, pressione duas vezes para evitar sair por engano.
 - Quando o público vê uma passagem ou uma tela vazia, um aviso discreto indica o que está sendo mostrado. Use o comando de voltar ao slide para retomar. Esse modo não permite edição.
 
-<p align="center"><img src="../../../guide/images/presenter-overview.png" alt="Visão geral dos nove slides, com borda no slide atual" width="760"></p>
+<p align="center"><img src="../images/presenter-overview.png" alt="Visão geral com miniaturas dos slides" width="760"></p>
 
-<p align="center"><img src="../../../guide/images/presenter-view-panel.png" alt="Opções do apresentador: layout, tamanho de texto, fundo e demais ajustes" width="760"></p>
+<p align="center"><img src="../images/presenter-view-panel.png" alt="Opções de exibição e tamanho do texto do modo apresentador" width="760"></p>
 
 ### Fundo na sua tela
 
@@ -62,17 +62,17 @@ O público vê só os slides, nunca suas notas, seu manuscrito ou as indicaçõe
 - Use o ponteiro (ponto vermelho) ou o marca-texto sobre o slide atual. As marcas são temporárias: somem ao mudar de slide e não são salvas. Você pode limpar as marcas; **Esc** desativa o ponteiro ou o marca-texto.
 - Se o projetor for desconectado ou se a tela do público fechar, seu lugar não muda. O programa informa que a tela se desconectou. Use o comando de mostrar de novo.
 
-<p align="center"><img src="../../../guide/images/presenter-pointer.png" alt="Ponteiro vermelho e marca-texto no slide atual, com a tela do público ativa" width="760"></p>
+<p align="center"><img src="../images/presenter-pointer.png" alt="Controles de apontador e marcação durante a apresentação" width="760"></p>
 
-<p align="center"><img src="../../../guide/images/presenter-audience-panel.png" alt="Opções da tela do público, com opção para mostrar nesta mesma janela" width="760"></p>
+<p align="center"><img src="../images/presenter-audience-panel.png" alt="Comandos para escolher onde exibir os slides ao público" width="760"></p>
 
-<p align="center"><img src="../../../guide/images/presentation-audience.png" alt="A tela do público mostra apenas o slide, sem controles nem notas privadas." width="640"></p>
+<p align="center"><img src="../images/presentation-audience.png" alt="Slide em português na tela do público, sem notas do apresentador" width="640"></p>
 
 ### Abra uma passagem sem perder o lugar
 
 Abra o painel de passagem bíblica para consultar uma passagem da apresentação ou outra. Digite como costuma escrever: *João 15:5*, *Joh 15,5*, *Jean 15,5*, *요한복음 15장 5절*, *Иоанна 15:5* e *约翰福音 15:5* podem abrir a mesma passagem. Veja [Digite uma passagem em qualquer idioma reconhecido](06-bible-references.md#digite-uma-passagem-em-qualquer-idioma-reconhecido). A leitura é particular até você escolher mostrar a passagem ao público. Volte ao slide ou avance para seguir a apresentação sem perder o lugar nem alterar o arquivo.
 
-<p align="center"><img src="../../../guide/images/presenter-scripture.png" alt="Prévia de uma leitura bíblica no modo do apresentador." width="760"></p>
+<p align="center"><img src="../images/presenter-scripture.png" alt="Passagem bíblica consultada no modo apresentador antes de mostrar ao público" width="760"></p>
 
 ## Modelos de slides da igreja
 
@@ -100,7 +100,7 @@ Para títulos, passagens, citações e demais tipos de slide, confira a disposi�
 
 Selecione o modelo nas opções de visual da apresentação. As miniaturas, a tela do público, a prévia do slide no modo do apresentador, o PowerPoint e o PDF mostram o mesmo arranjo. O fundo da sua tela do apresentador é independente. Voltar ao fundo padrão não altera seus slides nem o ensino. Texto maior que a caixa gera um aviso no slide, um total acima da lista e um aviso na exportação. Encurte o texto ou autorize a redução do tamanho naquela caixa.
 
-<p align="center"><img src="../../../guide/images/presentation-template.png" alt="Slides com foto de fundo nas passagens e logotipo e rodapé do modelo da igreja" width="640"></p>
+<p align="center"><img src="../images/presentation-template.png" alt="Exemplo de apresentação com o modelo do grupo de estudo" width="640"></p>
 
 ### Crie um modelo simples
 
@@ -110,7 +110,7 @@ Ao criar ou editar um modelo, defina nome, proporção **16:9** ou **4:3**, quat
 - selecione e use as setas, com **Shift** para passos maiores, ou informe posição e tamanho em pontos;
 - escolha tamanho do texto, alinhamento, cor, negrito, itálico e se o texto pode diminuir para caber sem ficar ilegível.
 
-<p align="center"><img src="../../../guide/images/template-designer.png" alt="Editor de modelos com tamanho, cores, fontes, imagens e caixas na prévia" width="640"></p>
+<p align="center"><img src="../images/template-designer.png" alt="Editor de modelo de slides" width="640"></p>
 
 O editor não tem animações, mestres de slides nem ferramentas de desenho. Para um visual mais complexo, crie no PowerPoint e importe. Salve o modelo como arquivo no gerenciamento para levá-lo a outro computador. Se excluir o modelo, apresentações que o usavam voltam ao fundo padrão.
 
@@ -118,7 +118,7 @@ O editor não tem animações, mestres de slides nem ferramentas de desenho. Par
 
 Abra a exportação, escolha o formato e indique onde salvar.
 
-<p align="center"><img src="../../../guide/images/presentation-export.png" alt="Exportação em PowerPoint, PDF, roteiro, Markdown ou pacote de apresentação" width="360"></p>
+<p align="center"><img src="../images/presentation-export.png" alt="Opções de exportação da apresentação" width="360"></p>
 
 | Formato | Resultado |
 |---|---|

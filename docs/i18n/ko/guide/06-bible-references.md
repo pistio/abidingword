@@ -15,7 +15,7 @@
 3. **성경에서 열기**를 누르세요.
 
 <p align="center">
-  <img src="../../../guide/images/scripture-link.png" alt="자료 칸의 독일어 묵상 자료에서 Mal 4,3을 눌러 성경에서 열기 메뉴가 나온 모습" width="440">
+  <img src="../images/scripture-link.png" alt="예시 자료에 나온 요한복음 15:5의 성경에서 열기 메뉴." width="440">
 </p>
 
 왼쪽 **성경** 칸에서 해당 본문이 열립니다.
@@ -25,7 +25,7 @@
 인용 구절을 열어도 지금 공부하는 본문은 바뀌지 않습니다. Abiding Word는 읽던 곳을 기억합니다.
 
 <p align="center">
-  <img src="../../../guide/images/back-to-study.png" alt="참조를 따라 왼쪽에 로마서 8장이 열린 상태에서 요한복음 15:1–11로 돌아가기가 표시된 모습" width="900">
+  <img src="../images/back-to-study.png" alt="자료의 구절을 따라 성경전서 개역한글판에서 요한복음 15장 5절을 연 모습." width="900">
 </p>
 
 - **요한복음 15:1–11로 돌아가기**처럼 현재 성경공부의 중심 본문으로 돌아가는 버튼을 누르세요.

@@ -9,7 +9,7 @@
 왼쪽의 **톱니바퀴**를 누르면 **설정**이 열립니다. 위쪽에 고정된 **말씀 서재로 돌아가기**를 누르면 열어 둔 성경공부로 돌아갑니다.
 
 <p align="center">
-  <img src="../images/settings.png" alt="각 항목의 상태와 항목으로 바로 이동하는 메뉴가 보이는 설정 화면" width="900">
+  <img src="../images/settings.png" alt="한국어로 표시한 설정의 항목 목록과 바로 가기." width="900">
 </p>
 
 설정은 짧은 목록으로 정리되어 있습니다. 각 항목에는 이름과 현재 상태가 **한 줄**로 표시됩니다. 예를 들면 *업데이트 · 최신 상태*, *AI 도우미 · 꺼짐*과 같습니다. 항목을 누르거나 **Enter** 또는 **Space**를 눌러 열고 닫을 수 있으며, 다른 항목은 그대로 있습니다. 위쪽의 항목 이름을 누르면 해당 항목으로 이동하면서 펼쳐집니다. Abiding Word는 마지막으로 펼쳐 놓은 항목을 기억합니다.
@@ -32,14 +32,14 @@
 ## 화면
 
 <p align="center">
-  <img src="../../../guide/images/appearance.png" alt="밝게, 어둡게, 컴퓨터 설정 따르기와 여섯 가지 배경, 배치 초기화가 있는 화면 설정" width="560">
+  <img src="../images/appearance.png" alt="밝게, 어둡게, 컴퓨터 설정 따르기와 배경 선택, 서재 배치 초기화가 있는 화면 설정." width="560">
 </p>
 
 - **테마:** **밝게**, **어둡게**, **컴퓨터 설정 따르기** 중에서 고를 수 있습니다. 마지막 옵션은 지원되는 환경에서 시스템 설정을 그대로 따릅니다.
 - **배경:** 오래 읽고 써도 눈부심이 적도록 차분한 배경 여섯 가지를 준비했습니다. 양피지 계열, 크림색, 세이지색, 돌빛, 안개빛, 중간색입니다. 하나를 고르면 테마에 맞춰 밝은 색과 어두운 색이 바뀝니다. 어두운 테마의 세이지는 차분하고 어두운 세이지색이고, 어두운 양피지는 Abiding Word의 짙은 초록색입니다. 열두 가지 배경에서 모두 글을 읽을 수 있도록 대비를 유지하며, 완전히 검은 배경은 없습니다. 선택한 배경은 이 컴퓨터에 저장됩니다.
 
 <p align="center">
-  <img src="../../../guide/images/workspace-dark.png" alt="어두운 테마의 말씀 서재" width="900">
+  <img src="../images/workspace-dark.png" alt="어두운 테마에서 본 요한복음 15장, 성경공부와 관련 자료." width="900">
 </p>
 
 **서재 배치 → 배치 초기화**를 누르면 세 칸이 원래 순서와 크기로 돌아옵니다. 성경공부와 자료실은 그대로입니다.
@@ -47,7 +47,7 @@
 ## 성경 번역본
 
 <p align="center">
-  <img src="../../../guide/images/bible-texts.png" alt="World English Bible과 자세히, 제거, 성경 추가 항목이 보이는 성경 번역본 설정" width="660">
+  <img src="../images/bible-texts.png" alt="성경 번역본 설정의 성경전서 개역한글판과 자세히, 성경 추가 버튼." width="660">
 </p>
 
 - **성경 추가…**로 Abiding Word에 포함된 영어, 독일어, 한국어, 프랑스어, 스페인어, 포르투갈어의 무료 성경이나 내 성경 파일을 추가할 수 있습니다. [성경 추가하기](01-getting-started.md#add-a-bible)를 참고하세요.
@@ -75,7 +75,7 @@
 메뉴와 버튼의 언어를 **English, Deutsch, 한국어, Français, Español, Português** 중에서 고르세요. 화면은 즉시 바뀌며 성경공부와 메모, 성경은 그대로입니다.
 
 <p align="center">
-  <img src="../../../guide/images/german-ui.png" alt="메뉴와 버튼을 독일어로 표시한 Abiding Word" width="900">
+  <img src="../images/german-ui.png" alt="한국어 메뉴와 버튼이 보이는 언어 설정." width="900">
 </p>
 
 <a id="ai-assistant"></a>
@@ -85,7 +85,7 @@
 AI(인공지능) 도우미는 [성경공부](12-study-help.md)와 [가르침 준비](10-teaching.md)를 도울 수 있습니다. **AI 도우미 사용**을 선택하기 전에는 **꺼져** 있습니다. 사용을 켜면 서비스 선택과 연결 확인 항목이 나타납니다.
 
 <p align="center">
-  <img src="../../../guide/images/settings-assistant.png" alt="AI 도우미를 끈 설정 화면과 도우미를 켜는 옵션." width="560">
+  <img src="../images/settings-assistant.png" alt="AI 도우미가 꺼진 상태에서 AI 도우미 사용 항목이 보이는 설정." width="560">
 </p>
 
 도우미를 켠 뒤 위에서부터 설정하세요.

@@ -12,16 +12,14 @@ Con el asistente desactivado no aparecen estas opciones ni se envía nada.
 
 ## En un estudio bíblico
 
-Junto al título de cada apartado hay un botón pequeño **💡 Ayuda**.
-
-1. Pulsa **Ayuda** para abrir un panel debajo del título.
+1. Junto al título del apartado, abre **⋯** y elige **Ayuda**. Se abrirá el panel debajo del título.
 2. **Qué debe revisar.** Elige todo lo escrito en el apartado, un fragmento, las palabras que hayas seleccionado antes de pulsar **Ayuda** o uno de los apuntes del apartado.
 3. **Tipo de ayuda.** Por ejemplo: qué dice el texto, si tu conclusión se desprende de él, qué estás dando por supuesto, cómo lo interpretan otros cristianos, cómo abordar una pregunta pendiente o cómo mejorar la redacción. También puedes plantear tu propia pregunta.
 4. Antes de enviar nada, el panel muestra **qué se enviará**, pieza por pieza, y **adónde**: a un servicio remoto o a un modelo de tu propio ordenador. Abre cada pieza para leerla tal cual se enviará. No se hace una búsqueda en la web.
 5. Pulsa **Preguntar**. Puedes dejar de esperar la respuesta cuando quieras.
 
 <p align="center">
-  <img src="../../../guide/images/study-help-help-preview.png" alt="Ayuda sobre el apartado Observaciones, con la selección de lo que debe revisar, el tipo de ayuda y la lista de lo que se enviará" width="900">
+  <img src="../images/study-help-help-preview.png" alt="Vista previa de la ayuda con Texto: qué se consulta y qué datos recibiría el modelo local, antes de preguntar." width="900">
 </p>
 
 ### Leer la respuesta
@@ -65,7 +63,7 @@ El asistente solo trabaja con el texto del libro. Por eso no puedes usar un PDF 
 La comparación presenta la postura de cada autor, sus propias palabras, los textos bíblicos en los que se apoya, dónde coinciden o discrepan, qué dan por supuesto y qué no respaldan los fragmentos. No fuerza el acuerdo entre ellos. Si el texto no permite compararlos, te lo indica. Puedes guardar la comparación como un apunte en el estudio abierto, con una cita de cada fragmento. Solo se usan los fragmentos que has elegido; no se busca nada fuera de ellos.
 
 <p align="center">
-  <img src="../../../guide/images/study-help-compare.png" alt="Bandeja con dos fragmentos y una comparación que indica en qué coinciden parcialmente y explica la postura de cada autor" width="900">
+  <img src="../images/study-help-compare.png" alt="Bandeja con dos fragmentos seleccionados para comparar, antes de enviar una consulta." width="900">
 </p>
 
 ---

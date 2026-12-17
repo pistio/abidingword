@@ -14,7 +14,7 @@ A **concordância** mostra onde uma palavra aparece numa edição da Bíblia: qu
 2. Digite uma palavra, por exemplo `remain` na World English Bible.
 3. Mantenha **Palavra** selecionada ou escolha **Sequência de palavras** para uma sequência de palavras. Clique em **Procurar**.
 
-<p align="center"><img src="../../../guide/images/concordance.png" alt="Concordância de remain: 92 ocorrências em 85 versículos, agrupadas por livro" width="420"></p>
+<p align="center"><img src="../images/concordance.png" alt="Resultados da concordância para fruto na Bíblia Livre" width="420"></p>
 
 O programa mostra o total de ocorrências e de versículos, os resultados na ordem dos livros e o versículo completo com a palavra em negrito. Clique para abrir a passagem.
 

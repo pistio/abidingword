@@ -36,7 +36,7 @@ Votre **bibliothèque** rassemble vos livres, articles, notes de prédication et
 Le volet **Sources** à droite répertorie les livres de votre bibliothèque qui traitent du passage ouvert à gauche et explique **pourquoi** ils sont proposés :
 
 <p align="center">
-  <img src="../../../guide/images/sources.png" alt="Volet Sources pour Jean 15,1–11 avec quatre livres et la raison de leur présence" width="440">
+  <img src="../images/sources.png" alt="Les deux documents fictifs associés à Jean 15 dans le volet Sources." width="440">
 </p>
 
 | Indication | Signification |
@@ -53,7 +53,7 @@ Les livres dont un titre mentionne le passage apparaissent en premier. Cliquez s
 ## Lire un livre
 
 <p align="center">
-  <img src="../../../guide/images/source-reading.png" alt="Un ouvrage ouvert dans le volet Sources, avec une section sur Jean 15,1–11 en évidence et les références soulignées" width="440">
+  <img src="../images/source-reading.png" alt="Le document fictif Au fil de Jean 15, ouvert dans le volet Sources." width="440">
 </p>
 
 - **Retour aux sources** revient à la liste.
@@ -69,7 +69,7 @@ Les livres dont un titre mentionne le passage apparaissent en premier. Cliquez s
 Cliquez sur **Rechercher dans cette source**, ou appuyez sur **Ctrl+F**, puis saisissez un mot.
 
 <p align="center">
-  <img src="../../../guide/images/find-in-source.png" alt="Recherche de remain dans un ouvrage : résultat 1 sur 2, les deux occurrences sont signalées dans le texte" width="440">
+  <img src="../images/find-in-source.png" alt="Recherche du mot « sarments » dans le document fictif Au fil de Jean 15." width="440">
 </p>
 
 - Chaque occurrence est signalée. Un compteur indique votre position, par exemple **1 sur 2**.
@@ -99,7 +99,7 @@ Abiding Word ne modifie pas le fichier d’origine. Son rendu peut différer de 
 Dans la vue **Original** d’un **PDF**, les références reconnues sur la page sont également soulignées. Cliquez sur l’une d’elles puis sur **Ouvrir dans la Bible**.
 
 <p align="center">
-  <img src="../../../guide/images/pdf-original.png" alt="Une page PDF en affichage Original, avec la référence Jean 15,4 soulignée et la commande Ouvrir dans la Bible" width="900">
+  <img src="../images/pdf-original.png" alt="Le PDF fictif Lire Jean 15 ensemble, ouvert en affichage Original." width="900">
 </p>
 
 - La **recherche** y fonctionne aussi : elle ouvre la bonne page et marque le mot si l’occurrence exacte a pu être repérée.
@@ -123,13 +123,13 @@ Annotez vos livres comme sur papier : surlignez une phrase, notez une idée dans
 En sélectionnant du texte, vous faites apparaître une petite barre en bas du lecteur :
 
 <p align="center">
-  <img src="../../../guide/images/source-selection.png" alt="Texte sélectionné dans un ouvrage, avec la barre Texte sélectionné, Ajouter une note et Surligner" width="440">
+  <img src="../images/source-selection.png" alt="Un extrait sélectionné dans Au fil de Jean 15 avec les commandes d’annotation." width="440">
 </p>
 
 Les mots surlignés se détachent en couleur et les mots annotés sont soulignés en pointillés. Un symbole en fin de paragraphe indique qu’il porte des marques. Cliquez dessus pour les consulter, changer la couleur d’un surlignage, modifier ou supprimer une note, ou retirer un signet.
 
 <p align="center">
-  <img src="../../../guide/images/source-marks.png" alt="Un passage surligné et une note, avec les commandes de modification et suppression de la note" width="440">
+  <img src="../images/source-marks.png" alt="Les marques dans la source fictive Au fil de Jean 15." width="440">
 </p>
 
 - Les cinq couleurs sont les mêmes que dans la Bible. Aucune n’a de signification imposée.
@@ -141,13 +141,13 @@ Les mots surlignés se détachent en couleur et les mots annotés sont souligné
 Vos marques s’affichent aussi dans **Original**, sur la page elle-même, à n’importe quel niveau de zoom.
 
 <p align="center">
-  <img src="../../../guide/images/pdf-marks.png" alt="Page PDF en affichage Original avec une expression surlignée sur deux lignes" width="900">
+  <img src="../images/pdf-marks.png" alt="Fiche de lecture fictive en affichage Original avec un surlignage dans le PDF." width="900">
 </p>
 
 - Dans un **PDF**, vous pouvez sélectionner et annoter les mots directement sur la page : la même barre apparaît en dessous. 🔖 et 📝 permettent de marquer la page affichée, même si elle est numérisée.
 
 <p align="center">
-  <img src="../../../guide/images/pdf-selection.png" alt="Texte sélectionné sur une page PDF en affichage Original et commandes Ajouter une note et Surligner" width="900">
+  <img src="../images/pdf-selection.png" alt="Sélection du texte dans le PDF original fictif Lire Jean 15 ensemble." width="900">
 </p>
 
 - Dans les documents **EPUB** et **Word**, les marques s’affichent sur la page, mais pour en ajouter, sélectionnez les mots en mode **Lecture**.
@@ -172,7 +172,7 @@ Faites passer un extrait utile dans votre étude en une étape, sans perdre sa p
 5. Cliquez sur **Ajouter à l’étude** ou appuyez sur **Ctrl+Entrée**. **Échap** ou **Annuler** n’ajoutent rien.
 
 <p align="center">
-  <img src="../../../guide/images/add-to-study.png" alt="Panneau Ajouter à l’étude, avec le texte sélectionné, son auteur, son titre et sa section, puis les champs de la note, de son type et de la section de destination" width="440">
+  <img src="../images/add-to-study.png" alt="Panneau Ajouter à l’étude pour un extrait du document fictif Au fil de Jean 15." width="440">
 </p>
 
 - Vous pouvez sélectionner les mots dans **Lecture** ou sur les pages d’un **PDF** dans l’affichage **Original** sans les surligner d’abord.
@@ -183,7 +183,7 @@ Faites passer un extrait utile dans votre étude en une étape, sans perdre sa p
 Dans l’étude, la note affiche d’abord **vos propres mots**, puis l’extrait et sa provenance en dessous. Cliquez sur la source pour ouvrir le livre à côté de votre étude, à l’endroit exact de la citation.
 
 <p align="center">
-  <img src="../../../guide/images/source-in-study.png" alt="Note d’étude avec le texte rédigé par l’utilisateur, une citation du livre en italique et la référence cliquable" width="640">
+  <img src="../images/source-in-study.png" alt="Une note de l’étude fictive avec une citation du document Au fil de Jean 15." width="640">
 </p>
 
 > [!NOTE]
@@ -206,7 +206,7 @@ L’application n’utilise que les renseignements dont elle dispose sur le livr
 2. Saisissez un mot et appuyez sur **Entrée**.
 
 <p align="center">
-  <img src="../../../guide/images/search.png" alt="Recherche de remain dans la bibliothèque : trois résultats avec leur livre et leur emplacement précis" width="900">
+  <img src="../images/search.png" alt="Recherche de sarments dans la bibliothèque française, avec deux résultats et leurs références." width="900">
 </p>
 
 Chaque résultat indique sa provenance précise : livre, section ou page. Cliquez dessus pour ouvrir le livre à l’endroit voulu.

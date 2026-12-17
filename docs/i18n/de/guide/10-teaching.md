@@ -8,7 +8,7 @@
 
 Wenn du deine Studie weitergeben möchtest, bereitest du daraus eine Predigt, einen Hauskreis, einen Vortrag oder Bibelunterricht für Kinder oder Jugendliche vor. **Du schreibst selbst.** Deine Studie bleibt immer in Reichweite. Wenn du möchtest, hilft dir ein Assistent beim Gegenlesen.
 
-<p align="center"><img src="../../../guide/images/teaching.png" alt="Bibellehre mit dem bearbeitbaren Inhalt, Optionen und Materialien" width="900"></p>
+<p align="center"><img src="../images/teaching.png" alt="Eine Beispielpredigt mit Einleitung, Hauptteil und Schluss im Bereich Bibellehre." width="900"></p>
 
 Eine Bibelstudie fragt: *Was bedeutet dieser Text?* Die Lehrvorbereitung fragt: *Wie vermittle ich ihn?* Eine Bibellehre kann zu einem Bibelstudium gehören oder eigenständig in einem Projekt stehen. Wenn ein Bibelstudium verknüpft ist, kannst du gezielt daraus übernehmen.
 
@@ -40,7 +40,7 @@ Vorhandene Bibellehren im älteren Format behalten ihre Felder und Typen. Dort z
 | Hauskreis | Entdeckungsziel · Einstieg · Abschluss | Fragen und Antworten | Frage, mögliche Richtung, Anschlussfragen und Leitungsnotizen |
 | Kinder, Unterricht | Das soll hängen bleiben | Ablauf in Schritten | Je nach Typ des Schritts |
 
-<p align="center"><img src="../../../guide/images/teaching-lesson.png" alt="Kinderunterricht mit Merksatz und ersten Schritten zur Begrüßung und Bibelgeschichte" width="700"></p>
+<p align="center"><img src="../images/teaching-lesson.png" alt="Ein Unterrichtsentwurf zu Psalm 23 mit Vorbereitung, Geschichte und Fragen." width="700"></p>
 
 | Schritt | Was du einträgst |
 |---|---|
@@ -94,7 +94,6 @@ Schalte ihn unter [**Einstellungen → KI-Assistent**](08-settings-updates-backu
 
 Öffne am betreffenden Abschnitt **KI-Hilfe**. Unter **Was würde dir helfen?** kannst du eine passende Art von Hilfe wählen. Die Pfeiltasten bewegen die Auswahl. **Enter** oder **→** öffnet, **←** oder **Esc** führt zurück und ein weiteres **Esc** schließt. Kurze Felder wie Titel und Zielgruppe bieten weniger Optionen.
 
-<p align="center"><img src="../../../guide/images/teaching-menu.png" alt="Hilfemenü mit Formulierung, Rückmeldung, Struktur, Ideen, Recherche und freier Frage" width="560"></p>
 
 | Kategorie | Beispiele |
 |---|---|

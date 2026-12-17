@@ -11,7 +11,7 @@ Une **étude biblique** sert à **comprendre le texte biblique** : ce que vous y
 ## Commencer une étude
 
 <p align="center">
-  <img src="../../../guide/images/new-study.png" alt="Le formulaire de nouvelle étude propose une étude de passage, de mot ou de sujet, ou la préparation d’un enseignement" width="700">
+  <img src="../images/new-study.png" alt="Formulaire d’une nouvelle étude en français." width="700">
 </p>
 
 1. Cliquez sur **Nouvelle étude**, ou utilisez le formulaire de la page de départ.
@@ -41,7 +41,7 @@ Pour réutiliser la structure d’une étude, ouvrez ses **Informations** et cli
 Un **projet** réunit des études qui vont ensemble, par exemple pour une série de prédications, un cours biblique ou l’étude d’un livre de la Bible.
 
 <p align="center">
-  <img src="../../../guide/images/projects.png" alt="La page Projets montre deux projets sur Jean et Romains ainsi que la liste de toutes les études" width="700">
+  <img src="../images/projects.png" alt="La page Études avec le projet fictif Lire l’Évangile selon Jean et son exemple d’étude." width="700">
 </p>
 
 Saisissez un nom dans **Nouveau projet**, puis cliquez sur **Créer le projet**. Les projets sont facultatifs : tant que vous n’en utilisez pas, vos études figurent toutes dans une même liste.
@@ -49,7 +49,7 @@ Saisissez un nom dans **Nouveau projet**, puis cliquez sur **Créer le projet**.
 ## À l’intérieur d’une étude
 
 <p align="center">
-  <img src="../../../guide/images/study.png" alt="L’étude Demeurer dans le cep : bouton de retour, titre, Étude biblique et Enseignement biblique, passages, sections Texte et Observations avec un bouton Ajouter pour chacune" width="700">
+  <img src="../images/workspace.png" alt="L’étude fictive Demeurer dans le cep à côté de Jean 15 et de ses sources." width="700">
 </p>
 
 De haut en bas :
@@ -82,7 +82,7 @@ Tout s’**enregistre automatiquement** au fil de la saisie.
 En plus du texte rédigé, chaque section peut contenir de courtes **notes** correspondant à différentes démarches d’étude biblique : observer, poser une question, interpréter, appliquer, etc.
 
 <p align="center">
-  <img src="../../../guide/images/add-menu.png" alt="Le menu Ajouter de la section Contexte propose du texte, une observation, une question, une interprétation, une application et d’autres types" width="700">
+  <img src="../images/add-menu.png" alt="Menu Ajouter ouvert dans la partie Personnes de l’étude de Jean 15." width="700">
 </p>
 
 1. Au bas d’une section, cliquez sur **+ Ajouter**, puis choisissez **Observation** ou un autre type.
@@ -90,7 +90,7 @@ En plus du texte rédigé, chaque section peut contenir de courtes **notes** cor
 3. Appuyez sur **Ctrl + Entrée** ou cliquez sur **Enregistrer**. La note apparaît dans la section.
 
 <p align="center">
-  <img src="../../../guide/images/findings.png" alt="Deux notes sous Observations : une observation pour Jean 15,4–5 et une question pour Jean 15,7" width="640">
+  <img src="../images/findings.png" alt="Observations et questions de l’étude fictive Demeurer dans le cep." width="640">
 </p>
 
 Chaque note indique son type et son passage. Dans **Détails**, vous pouvez changer son type, la déplacer vers une autre section, lui attribuer des mots-clés ou **citer un livre de votre bibliothèque** (voir [Votre bibliothèque](05-library.md#citing-a-book-in-a-study-note)). Si vous avez beaucoup de notes, **Afficher les notes** en haut de l’étude permet de n’en montrer qu’un type.

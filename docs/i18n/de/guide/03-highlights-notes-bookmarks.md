@@ -20,7 +20,7 @@ Wie in einer gedruckten Bibel kannst du beim Lesen unterstreichen und notieren. 
 2. Unten öffnet sich die Leiste mit den Werkzeugen für diesen Vers.
 3. Wähle **Notiz hinzufügen**, **Markieren** (mit Farbauswahl) oder **Lesezeichen**.
 
-<p align="center"><img src="../../../guide/images/verse-tools.png" alt="Werkzeuge für Vers 7 mit Notiz, Markierung, Lesezeichen und einer vorhandenen Notiz" width="420"></p>
+<p align="center"><img src="../images/verse-tools.png" alt="Die Verswerkzeuge für Römer 8,7." width="420"></p>
 
 Die Leiste zeigt auch Vorhandenes. Im Beispiel hat Vers 7 schon eine Notiz; du kannst sie bearbeiten oder löschen. Mit **Esc** oder **✕** schließt du die Leiste.
 
@@ -33,7 +33,7 @@ Die Leiste zeigt auch Vorhandenes. Im Beispiel hat Vers 7 schon eine Notiz; du k
 
 **Bernstein, Grün, Blau, Rosa und Grau.** Die Farben haben keine festgelegte Bedeutung. Nutze sie so, wie sie dir beim Lesen helfen.
 
-<p align="center"><img src="../../../guide/images/highlights.png" alt="Vers 5 und 9 in Bernstein und Grün markiert, Vers 7 mit einem Notizsymbol" width="420"></p>
+<p align="center"><img src="../images/highlights.png" alt="Farblich markierte Verse und eine Anmerkung in Römer 8." width="420"></p>
 
 Ein kleines Symbol hinter einem Vers zeigt eine Notiz, ein Lesezeichen oder eine Markierung an. Klicke darauf, um sie anzusehen.
 
@@ -43,7 +43,7 @@ Ein kleines Symbol hinter einem Vers zeigt eine Notiz, ein Lesezeichen oder eine
 
 Öffne oben im Bibelbereich **Anmerkungen**. Die Liste umfasst deine Einträge aus der Bibel (in biblischer Reihenfolge) und aus deinen Büchern (nach Quelle und Lesereihenfolge).
 
-<p align="center"><img src="../../../guide/images/marks.png" alt="Liste mit Markierungen, einer Notiz und einem Lesezeichen in Johannes 15" width="420"></p>
+<p align="center"><img src="../images/marks.png" alt="Die Anmerkungen mit Filtern für Bibel, Quellen und Anmerkungsarten." width="420"></p>
 
 - Wähle **Bibel und Quellen**, **Nur Bibel** oder **Nur Quellen**.
 - Filtere nach **Notizen**, **Markierungen** oder **Lesezeichen**. Bei **Nur Bibel** kannst du auch nach Buch, bei **Nur Quellen** nach Quelle filtern.

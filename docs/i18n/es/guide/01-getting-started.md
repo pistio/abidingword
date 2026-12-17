@@ -28,7 +28,7 @@ Elige una [descarga para Linux de la versión 0.5.0](https://github.com/pistio/a
 La primera vez que inicies Abiding Word, verás esta pantalla:
 
 <p align="center">
-  <img src="../../../guide/images/first-start.png" alt="Mesa de estudio vacía al iniciar, con el botón Añadir una Biblia… en el panel izquierdo" width="900">
+  <img src="../images/first-start.png" alt="La mesa al abrir la aplicación por primera vez, sin Biblias, estudios ni fuentes." width="900">
 </p>
 
 El panel izquierdo te indica que aún no has añadido ninguna Biblia. Empieza por ahí.
@@ -40,13 +40,13 @@ El panel izquierdo te indica que aún no has añadido ninguna Biblia. Empieza po
 3. Pulsa **Añadir…**.
 
 <p align="center">
-  <img src="../../../guide/images/add-bible.png" alt="Pantalla para añadir una Biblia, con Berean Standard Bible seleccionada, el botón Añadir y la opción de elegir tus propios archivos" width="760">
+  <img src="../images/add-bible.png" alt="Selección de la Reina Valera 1909 y botón para añadirla." width="760">
 </p>
 
 4. Se abre una ventana de confirmación con el idioma y la licencia de la edición. Pulsa **Continuar**, o **Cancelar** si te has equivocado.
 
 <p align="center">
-  <img src="../../../guide/images/add-bible-confirm.png" alt="Ventana de confirmación para añadir Berean Standard Bible, con su idioma, licencia y los botones Cancelar y Continuar" width="760">
+  <img src="../images/add-bible-confirm.png" alt="Confirmación antes de comprobar la Biblia elegida." width="760">
 </p>
 
 5. Abiding Word comprueba cada libro, capítulo y versículo y te muestra el resultado. Pulsa **Añadir esta Biblia** para terminar. Cuando aparezca **Biblia añadida**, elige **Leer ahora** para abrirla. Con **Editar datos** puedes cambiar cómo aparece la edición.
@@ -110,7 +110,7 @@ Antes de añadir la Biblia, puedes cambiar el nombre, la abreviatura, el idioma 
 Con una Biblia añadida, tienes tres zonas en paralelo, llamadas **paneles**:
 
 <p align="center">
-  <img src="../images/workspace.png" alt="Los tres paneles: Biblia a la izquierda, Estudio en el centro y Fuentes a la derecha" width="900">
+  <img src="../images/workspace.png" alt="Mesa de estudio con Juan 15 en la Reina Valera 1909, un estudio de ejemplo y sus fuentes." width="900">
 </p>
 
 | Panel | Dónde está | Para qué sirve |

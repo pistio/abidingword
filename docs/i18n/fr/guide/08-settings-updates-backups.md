@@ -9,7 +9,7 @@
 Cliquez sur la **roue dentée** dans la barre latérale gauche pour ouvrir les **Paramètres**. **Retour au bureau** reste au-dessus de la page et vous ramène à l’étude que vous avez laissée ouverte.
 
 <p align="center">
-  <img src="../images/settings.png" alt="Les paramètres : une ligne par rubrique avec son état, et des raccourcis en haut de la page" width="900">
+  <img src="../images/settings.png" alt="Page Paramètres d’Abiding Word en français." width="900">
 </p>
 
 Les paramètres tiennent en une liste courte. Chaque rubrique présente **sur une ligne** son nom et son état, par exemple *Mises à jour · À jour* ou *Assistant IA · Désactivé*. Cliquez sur la ligne, ou sélectionnez-la et appuyez sur **Entrée** ou **Espace**, pour ouvrir ou fermer la rubrique. Les autres restent comme elles étaient. La rangée de liens en haut mène directement à la rubrique choisie et l’ouvre. Abiding Word mémorise les rubriques restées ouvertes.
@@ -32,14 +32,14 @@ Les fonctions principales de lecture, d’étude et d’enseignement ne nécessi
 ## Apparence
 
 <p align="center">
-  <img src="../../../guide/images/appearance.png" alt="Apparence : thèmes clair et sombre, choix du réglage système, six couleurs de fond et réinitialisation de la disposition" width="560">
+  <img src="../images/appearance.png" alt="Réglages d’apparence : thème, fonds, animations et disposition du bureau." width="560">
 </p>
 
 - **Thème :** *Clair*, *Sombre* ou **Comme mon ordinateur** (si votre système le permet).
 - **Arrière-plan :** six fonds doux et peu éblouissants pour les longues séances de lecture et d’écriture (*Parchemin*, *Crème*, *Sauge*, *Pierre*, *Brume*, *Neutre*). Chaque fond a une variante claire et sombre : faites votre choix parmi les six, il s’adaptera au thème. En mode sombre, *Sauge* prend une teinte sauge foncée et discrète, et *Parchemin* le vert profond d’Abiding Word. Le texte reste lisible sur les douze variantes, sans aucun noir pur. Le choix est mémorisé sur cet ordinateur.
 
 <p align="center">
-  <img src="../../../guide/images/workspace-dark.png" alt="Le bureau d’étude en thème sombre" width="900">
+  <img src="../images/workspace-dark.png" alt="Le bureau d’étude en thème sombre, en français." width="900">
 </p>
 
 **Agencer le bureau → Réinitialiser la disposition** remet les trois volets dans leur ordre habituel et à leur taille d’origine. Cela ne touche ni vos études ni votre bibliothèque.
@@ -47,7 +47,7 @@ Les fonctions principales de lecture, d’étude et d’enseignement ne nécessi
 ## Traductions de la Bible
 
 <p align="center">
-  <img src="../../../guide/images/bible-texts.png" alt="Rubrique Textes bibliques ouverte sur la World English Bible avec les commandes Détails, Retirer et Ajouter une Bible" width="660">
+  <img src="../images/bible-texts.png" alt="Les traductions de la Bible dans Paramètres, avec Louis Segond 1910." width="660">
 </p>
 
 - **Ajouter une Bible…** ajoute l’une des bibles gratuites fournies (en anglais, allemand, coréen, français, espagnol ou portugais) ou un fichier de Bible que vous possédez. Voir [Premiers pas](01-getting-started.md#add-a-bible).
@@ -75,7 +75,7 @@ Il ne s’agit pas des **modèles d’église** qui règlent les couleurs, les p
 Choisissez la langue des menus et boutons : **français, anglais, allemand, coréen, espagnol ou portugais**. Le changement est immédiat. Vos études, vos notes et vos bibles restent telles quelles.
 
 <p align="center">
-  <img src="../../../guide/images/german-ui.png" alt="Abiding Word avec menus et boutons en allemand" width="900">
+  <img src="../images/workspace.png" alt="Bureau d’étude et commandes de l’application en français." width="900">
 </p>
 
 <a id="ai-assistant"></a>
@@ -84,7 +84,7 @@ Choisissez la langue des menus et boutons : **français, anglais, allemand, cor�
 L’Assistant IA (intelligence artificielle) apporte une aide pour [préparer un enseignement](10-teaching.md). Il est **désactivé** tant que vous ne cochez pas **Utiliser l’assistant IA**. Avant cela, la rubrique vous invite simplement à l’activer pour choisir un service et vérifier la connexion.
 
 <p align="center">
-  <img src="../../../guide/images/settings-assistant.png" alt="Réglages de l’assistant IA : il est désactivé et peut être activé ici." width="560">
+  <img src="../images/settings-assistant.png" alt="Réglages de l’assistant IA et connexion non configurée, sans requête envoyée." width="560">
 </p>
 
 Une fois activé, configurez-le de haut en bas :

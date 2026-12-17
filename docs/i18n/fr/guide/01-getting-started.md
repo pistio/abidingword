@@ -28,7 +28,7 @@ Choisissez un [téléchargement Linux de la version 0.5.0](https://github.com/pi
 Voici ce que vous voyez au premier démarrage :
 
 <p align="center">
-  <img src="../../../guide/images/first-start.png" alt="Le bureau vide au premier démarrage, avec le bouton Ajouter une Bible à gauche" width="900">
+  <img src="../images/first-start.png" alt="Le bureau au premier démarrage, sans bible, étude ni source." width="900">
 </p>
 
 À gauche, l’application indique qu’aucune Bible n’a été ajoutée. Commencez par là.
@@ -41,13 +41,13 @@ Voici ce que vous voyez au premier démarrage :
 3. Cliquez sur **Ajouter…**.
 
 <p align="center">
-  <img src="../../../guide/images/add-bible.png" alt="Écran Ajouter une Bible avec la Berean Standard Bible sélectionnée, un bouton Ajouter et la possibilité de choisir ses propres fichiers" width="760">
+  <img src="../images/add-bible.png" alt="Sélection de la Bible Louis Segond 1910 et bouton pour l’ajouter." width="760">
 </p>
 
 4. Une fenêtre de confirmation affiche la langue et la licence de cette Bible. Cliquez sur **Continuer** ou sur **Annuler** si vous vous êtes trompé d’édition.
 
 <p align="center">
-  <img src="../../../guide/images/add-bible-confirm.png" alt="Fenêtre de confirmation de la Berean Standard Bible, avec sa langue, sa licence et les boutons Annuler et Continuer" width="760">
+  <img src="../images/add-bible-confirm.png" alt="Confirmation avant l’examen de la bible choisie." width="760">
 </p>
 
 5. Abiding Word vérifie chaque livre, chapitre et verset et vous présente le résultat. Cliquez sur **Ajouter cette Bible** pour terminer. Lorsque **Bible ajoutée** s’affiche, cliquez sur **La lire maintenant** pour l’ouvrir. **Modifier les informations** permet d’ajuster la façon dont l’édition est affichée.
@@ -110,7 +110,7 @@ Vous pouvez modifier le nom, le nom abrégé, la langue et la licence avant l’
 Après l’ajout d’une Bible, trois **volets** sont disposés côte à côte :
 
 <p align="center">
-  <img src="../images/workspace.png" alt="Trois volets : Écritures à gauche, Étude au centre, Sources à droite" width="900">
+  <img src="../images/workspace.png" alt="Bureau d’étude en français avec Jean 15 dans Louis Segond 1910, une étude et ses sources fictives." width="900">
 </p>
 
 | Volet | Emplacement | À quoi il sert |

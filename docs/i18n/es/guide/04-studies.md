@@ -11,7 +11,7 @@ En un **estudio bíblico** trabajas para **comprender el texto bíblico**: qué 
 ## Iniciar un estudio
 
 <p align="center">
-  <img src="../../../guide/images/new-study.png" alt="Formulario de nuevo estudio con opciones para estudiar un pasaje, una palabra o un tema, o preparar una enseñanza" width="700">
+  <img src="../images/new-study.png" alt="Formulario de nuevo estudio con opciones para estudiar un pasaje, una palabra o un tema, o preparar una enseñanza" width="700">
 </p>
 
 1. Pulsa **Nuevo estudio** (también puedes usar el formulario de la pantalla inicial).
@@ -41,7 +41,7 @@ Para reutilizar la estructura de un estudio, abre **Información** y elige **Gua
 Un **proyecto** agrupa estudios relacionados, por ejemplo una serie de sermones, un curso bíblico o un libro de la Biblia.
 
 <p align="center">
-  <img src="../../../guide/images/projects.png" alt="Página de proyectos con un proyecto sobre el Evangelio de Juan, una serie sobre Romanos y la lista de estudios" width="700">
+  <img src="../images/projects.png" alt="Lista de estudios y proyecto Evangelio de Juan." width="700">
 </p>
 
 Escribe un nombre en **Nuevo proyecto** y pulsa **Crear proyecto**. Los proyectos son opcionales. Si no los usas, tus estudios permanecen juntos en una sola lista.
@@ -49,7 +49,7 @@ Escribe un nombre en **Nuevo proyecto** y pulsa **Crear proyecto**. Los proyecto
 ## Dentro de un estudio
 
 <p align="center">
-  <img src="../../../guide/images/study.png" alt="Estudio sobre permanecer en la vid: botón para volver, título, Estudio bíblico, Enseñanza bíblica, pasajes y apartados Texto y Observaciones, cada uno con su botón Añadir" width="700">
+  <img src="../images/workspace.png" alt="El estudio Permanecer en la vid en la mesa de estudio, junto a la Biblia y las fuentes." width="700">
 </p>
 
 De arriba abajo:
@@ -81,7 +81,7 @@ Todo se **guarda automáticamente** mientras escribes.
 Además del texto corrido, en cada apartado puedes añadir **apuntes** breves de distintos tipos: observaciones, preguntas, interpretaciones, aplicaciones, etc.
 
 <p align="center">
-  <img src="../../../guide/images/add-menu.png" alt="Menú Añadir en el apartado Contexto, con opciones de texto, observación, pregunta, interpretación, aplicación y más tipos" width="700">
+  <img src="../images/add-menu.png" alt="Opciones para añadir un campo de texto, una pregunta con respuesta o un apunte al estudio." width="700">
 </p>
 
 1. Al final de un apartado, pulsa **+ Añadir** y elige **Observación** u otro tipo.
@@ -89,7 +89,7 @@ Además del texto corrido, en cada apartado puedes añadir **apuntes** breves de
 3. Pulsa **Ctrl + Intro** o **Guardar** para añadirlo al apartado.
 
 <p align="center">
-  <img src="../../../guide/images/findings.png" alt="Dos apuntes en Observaciones: una observación vinculada a Juan 15:4–5 y una pregunta vinculada a Juan 15:7" width="640">
+  <img src="../images/findings.png" alt="Observaciones guardadas en el estudio Permanecer en la vid." width="640">
 </p>
 
 Cada apunte indica su tipo y su pasaje. Abre **Detalles** para cambiar el tipo, moverlo a otro apartado, añadir etiquetas o **citar un libro de tu biblioteca**. Consulta [Citar un libro en un apunte](05-library.md#citing-a-book-in-a-study-note). Si hay muchos apuntes, el selector de la parte superior del estudio permite ver solo los de un tipo.

@@ -10,7 +10,7 @@ Eine **Bibelstudie** dient dazu, den biblischen Text zu verstehen: Was fällt di
 
 ## Eine Studie beginnen
 
-<p align="center"><img src="../../../guide/images/new-study.png" alt="Neue Studie mit Auswahl zwischen Bibelstelle, Wort, Thema und Lehrvorbereitung" width="700"></p>
+<p align="center"><img src="../images/new-study.png" alt="Das Formular für ein neues Bibelstudium mit den verfügbaren Studienarten." width="700"></p>
 
 1. Klicke auf **Neues Bibelstudium** oder nutze das Formular auf dem Schreibtisch.
 2. Gib eine Stelle (`Joh 15,1–11`), ein Wort (`bleiben`) oder ein Thema (`Gebet`) ein.
@@ -38,11 +38,11 @@ Um die Form wiederzuverwenden, öffne in der Studie **Info** und speichere sie a
 
 Ein **Projekt** gruppiert Studien, etwa für eine Predigtreihe, einen Bibelkurs oder ein biblisches Buch. Gib unter **Neues Projekt** einen Namen ein und klicke auf **Projekt erstellen**. Ohne Projekte stehen die Studien in einer gemeinsamen Liste.
 
-<p align="center"><img src="../../../guide/images/projects.png" alt="Projektübersicht mit zwei Beispielprojekten und einer Liste aller Studien" width="700"></p>
+<p align="center"><img src="../images/projects.png" alt="Die Studienliste mit dem Ordner „Johannesevangelium“ und zwei Beispielstudien." width="700"></p>
 
 ## In einer Studie
 
-<p align="center"><img src="../../../guide/images/study.png" alt="Eine Studie mit Titel, Umschalter für Studium und Lehre, Bibelstellen und Abschnitten" width="700"></p>
+<p align="center"><img src="../images/workspace.png" alt="Das Beispielstudium „Der wahre Weinstock“ mit Bibelstelle, Text und Beobachtung." width="700"></p>
 
 | Element | Was es tut |
 |---|---|
@@ -70,13 +70,13 @@ Die Abschnitte folgen dem Weg vom Text und der Beobachtung über Verständnis un
 
 Zusätzlich zum Fließtext kannst du kurze Notizen verschiedener Arten in jeden Abschnitt aufnehmen.
 
-<p align="center"><img src="../../../guide/images/add-menu.png" alt="Hinzufügen-Menü mit Text, Beobachtung, Frage, Auslegung, Anwendung und weiteren Typen" width="700"></p>
+<p align="center"><img src="../images/add-menu.png" alt="Das Menü zum Hinzufügen eines Textfelds oder einer Notiz im Bibelstudium." width="700"></p>
 
 1. Klicke am Abschnittsende **Hinzufügen** und wähle z. B. **Beobachtung**.
 2. Schreibe die Notiz. Die Art lässt sich noch ändern; unter **Optionen** verknüpfst du sie mit der gerade gelesenen Stelle.
 3. Über **Strg + Enter** oder **Speichern** erscheint die Notiz im Abschnitt.
 
-<p align="center"><img src="../../../guide/images/findings.png" alt="Zwei mit Bibelstellen verknüpfte Beobachtungen und Fragen" width="640"></p>
+<p align="center"><img src="../images/findings.png" alt="Eine Beobachtung mit eigenen Worten, Zitat und Quellenangabe." width="640"></p>
 
 Eine Notiz zeigt Art und Bibelstelle. Unter **Details** änderst du die Art, verschiebst sie, vergibst Schlagwörter oder hinterlegst einen [Quellennachweis](05-library.md#citing-a-book-in-a-study-note). Wenn viele Notizen zusammenkommen, filtere oben über die Notizanzeige. Beim Lesen kannst du auch Wörter auswählen und über [Zum Bibelstudium hinzufügen](05-library.md#using-a-book-in-your-study) mit Buch und exakter Fundstelle übernehmen.
 

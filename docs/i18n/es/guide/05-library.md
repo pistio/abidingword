@@ -36,7 +36,7 @@ La **biblioteca** reúne tus propios libros, artículos, apuntes de sermones y d
 El panel **Fuentes**, a la derecha, muestra qué libros de tu biblioteca hablan del pasaje abierto a la izquierda y explica **por qué** aparecen:
 
 <p align="center">
-  <img src="../../../guide/images/sources.png" alt="Panel de fuentes de Juan 15:1–11, con cuatro libros y el motivo por el que aparece cada uno" width="440">
+  <img src="../images/workspace.png" alt="Fuentes de ejemplo para Juan 15:1–11, con el motivo por el que aparece cada una." width="440">
 </p>
 
 | Si ves | Significa que |
@@ -53,7 +53,7 @@ Las fuentes que nombran el pasaje en un encabezado aparecen primero. Pulsa un li
 ## Leer un libro
 
 <p align="center">
-  <img src="../../../guide/images/source-reading.png" alt="Apuntes sobre permanecer en Cristo en el panel Fuentes, con Juan 15:1–11 resaltado y las referencias bíblicas subrayadas" width="440">
+  <img src="../images/source-reading.png" alt="Apuntes sobre la vid verdadera abiertos en Fuentes." width="440">
 </p>
 
 - **Volver a Fuentes** vuelve a la lista.
@@ -69,7 +69,7 @@ Las fuentes que nombran el pasaje en un encabezado aparecen primero. Pulsa un li
 Pulsa **Buscar** o **Ctrl+F** y escribe una palabra.
 
 <p align="center">
-  <img src="../../../guide/images/find-in-source.png" alt="Búsqueda dentro de una fuente: se ha escrito remain, aparecen dos coincidencias y el contador indica 1 de 2" width="440">
+  <img src="../images/find-in-source.png" alt="La búsqueda de «vid» en Apuntes sobre la vid verdadera, con las coincidencias resaltadas." width="440">
 </p>
 
 - Todas las apariciones de la palabra se marcan y el contador indica dónde estás, por ejemplo **1 de 2**.
@@ -99,7 +99,7 @@ Abiding Word conserva el archivo original sin cambios. La vista de la aplicació
 En la vista **Original** de un **PDF**, las referencias bíblicas que se pueden identificar con fiabilidad también aparecen subrayadas. Pulsa una y elige **Abrir en la Biblia**:
 
 <p align="center">
-  <img src="../../../guide/images/pdf-original.png" alt="Una página de PDF en la vista Original, con Juan 15:4 subrayado y la opción de abrirlo en la Biblia" width="900">
+  <img src="../images/pdf-original.png" alt="Vista Original del PDF ficticio Apuntes de lectura: Juan 15, con las referencias bíblicas subrayadas." width="900">
 </p>
 
 - **Buscar** también funciona aquí: abre la página correcta y marca la palabra si puede identificar su posición exacta.
@@ -123,13 +123,13 @@ Marca los libros como harías en papel: resalta una frase, escribe una nota al m
 Al seleccionar palabras, aparece una barra al pie del lector:
 
 <p align="center">
-  <img src="../../../guide/images/source-selection.png" alt="Texto seleccionado en un libro, con las opciones Añadir nota y Resaltar al pie" width="440">
+  <img src="../images/source-selection.png" alt="Texto seleccionado en un libro, con las opciones Añadir nota y Resaltar al pie" width="440">
 </p>
 
 El texto resaltado se muestra en color y el que tiene una nota se subraya con puntos. Un símbolo al final del párrafo indica que hay marcas. Desde él puedes verlas, cambiar el color, editar o eliminar una nota o quitar un marcador.
 
 <p align="center">
-  <img src="../../../guide/images/source-marks.png" alt="Frase resaltada y nota en un párrafo, con las opciones Editar nota y Eliminar nota" width="440">
+  <img src="../images/source-marks.png" alt="Una nota de lectura en Apuntes sobre la vid verdadera." width="440">
 </p>
 
 - Los cinco colores son los mismos que en la Biblia. Ninguno tiene un significado fijo.
@@ -141,13 +141,13 @@ El texto resaltado se muestra en color y el que tiene una nota se subraya con pu
 Tus marcas también se muestran en la página de la vista **Original**, con cualquier nivel de ampliación.
 
 <p align="center">
-  <img src="../../../guide/images/pdf-marks.png" alt="Vista Original de un PDF con una frase resaltada a lo largo de dos líneas" width="900">
+  <img src="../images/pdf-marks.png" alt="La vista Original del PDF con una frase resaltada." width="900">
 </p>
 
 - En un **PDF**, puedes seleccionar y marcar palabras directamente en la página. Aparece la misma barra. Los botones 🔖 y 📝 permiten marcar la página que estás viendo, incluso si es una página escaneada.
 
 <p align="center">
-  <img src="../../../guide/images/pdf-selection.png" alt="Palabras seleccionadas en la vista Original de un PDF, con las opciones Añadir nota y Resaltar debajo de la página" width="900">
+  <img src="../images/pdf-selection.png" alt="Las palabras «Jesús habla de la vida» seleccionadas en el PDF, con las opciones de marcado debajo." width="900">
 </p>
 
 - En **EPUB** y **Word**, las marcas se muestran en la página. Para añadir una, selecciona las palabras en **Lectura**.
@@ -172,7 +172,7 @@ Si encuentras algo útil para tu estudio, incorpóralo sin perder la referencia 
 5. Pulsa **Añadir al estudio** o **Ctrl + Intro**. **Esc** o **Cancelar** no añaden nada.
 
 <p align="center">
-  <img src="../../../guide/images/add-to-study.png" alt="Panel Añadir al estudio, con el texto seleccionado, autor, título, sección, un campo para tu apunte, el tipo y el apartado de destino" width="440">
+  <img src="../images/add-to-study.png" alt="La cita seleccionada, los datos de la fuente y el formulario para llevarla al estudio." width="440">
 </p>
 
 - Puedes seleccionar palabras en **Lectura** o en la vista **Original** de un **PDF**. No hace falta resaltarlas antes.
@@ -183,7 +183,7 @@ Si encuentras algo útil para tu estudio, incorpóralo sin perder la referencia 
 Dentro del estudio aparecen primero **tus propias palabras**, luego las del libro en un segundo plano y, debajo, su procedencia. Pulsa la cita para abrir el libro en ese punto junto al estudio.
 
 <p align="center">
-  <img src="../../../guide/images/source-in-study.png" alt="Apunte de estudio con el texto propio, la cita del libro en cursiva y su referencia con enlace" width="640">
+  <img src="../images/findings.png" alt="Apunte de estudio con el texto propio, la cita del libro en cursiva y su referencia con enlace" width="640">
 </p>
 
 > [!NOTE]
@@ -206,7 +206,7 @@ Abiding Word solo incluye los datos que conoce. Si no consta el autor, no lo ind
 2. Escribe una palabra y pulsa **Intro**.
 
 <p align="center">
-  <img src="../../../guide/images/search.png" alt="Búsqueda en la biblioteca con tres resultados, cada uno con su libro y ubicación exacta" width="900">
+  <img src="../images/search.png" alt="Resultados de búsqueda de «vid» en la biblioteca, con el nombre y la ubicación de la fuente." width="900">
 </p>
 
 Cada resultado indica su libro y su sección o página. Púlsalo para abrir el libro en el lugar exacto.

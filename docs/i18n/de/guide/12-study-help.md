@@ -10,13 +10,13 @@ Der **KI-Assistent** unter **Einstellungen → KI-Assistent** kann dich auch bei
 
 ## In einer Bibelstudie
 
-1. Klicke neben dem Namen eines Abschnitts auf **💡 Hilfe**.
+1. Klicke neben dem Namen eines Abschnitts auf **⋯** und dann auf **Hilfe**. Darunter öffnet sich die Vorschau.
 2. Wähle, worauf sich die Hilfe beziehen soll: den ganzen Abschnitt, einen Teil des Textes, zuvor ausgewählte Wörter oder eine Notiz.
 3. Wähle eine Frage, etwa: Was sagt der Text? Folgt mein Schluss aus dem Text? Welche Annahmen mache ich? Wie lesen Christen das unterschiedlich? Wie kann ich eine Frage weiterdenken oder verständlicher formulieren? Du kannst auch eine eigene Frage stellen.
 4. Vor dem Senden zeigt die App jeden einzelnen Inhalt und das Ziel an: einen Dienst außerhalb deines Rechners oder ein Modell auf deinem eigenen Computer. Klappe die Einträge auf, um sie im Wortlaut zu prüfen. Dabei wird nicht im Web gesucht.
 5. Klicke auf **Fragen**. Du kannst das Warten jederzeit beenden.
 
-<p align="center"><img src="../../../guide/images/study-help-help-preview.png" alt="Vorschau der Studienhilfe mit ausgewähltem Inhalt, Art der Hilfe und den zu sendenden Angaben" width="900"></p>
+<p align="center"><img src="../images/study-help-help-preview.png" alt="Die Vorschau zeigt, welche Texte der lokal konfigurierte Assistent bei einer Anfrage sehen würde. Es wurde keine Anfrage gesendet." width="900"></p>
 
 ### Die Antwort einordnen
 
@@ -52,7 +52,7 @@ Wähle im Buch Wörter aus und klicke unter der Auswahl auf **Hilfe**. Gesendet 
 
 Die Antwort beschreibt die Positionen mit dem jeweiligen Wortlaut und den angeführten Bibelstellen. Sie unterscheidet Übereinstimmungen, Unterschiede, Annahmen und Dinge, die aus dem Material nicht hervorgehen. Wenn die Stellen keinen tragfähigen Vergleich erlauben, meldet die App das. Du kannst den Vergleich mit Nachweisen in der offenen Studie als Notiz behalten. Nur die ausgewählten Stellen werden verwendet; eine Websuche findet nicht statt.
 
-<p align="center"><img src="../../../guide/images/study-help-compare.png" alt="Zwei gewählte Ausschnitte und ein Vergleich mit den jeweiligen Positionen" width="900"></p>
+<p align="center"><img src="../images/study-help-compare.png" alt="Zwei ausgewählte Zitate im Vergleichsbereich vor einer Anfrage." width="900"></p>
 
 ---
 

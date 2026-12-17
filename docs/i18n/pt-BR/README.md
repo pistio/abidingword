@@ -4,6 +4,8 @@
 
 # Abiding Word
 
+As capturas do Abiding Word 0.5.0 usam a [Bíblia Livre](https://ebible.org/find/details.php?id=porbr2018), © 2018 Diego Santos, Mario Sérgio e Marco Teles, segundo o aviso [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) do arquivo incluído nesta versão, e exemplos fictícios.
+
 
 **Um programa gratuito para estudar as Escrituras com profundidade e se preparar para ensinar.**
 
@@ -15,9 +17,8 @@ Leia com a Bíblia, suas anotações e suas fontes lado a lado. Registre o que d
 
 [Leia as Escrituras](#leia-as-escrituras) · [Estude com suas fontes](#estude-com-suas-fontes) · [Ensine e apresente](#ensine-e-apresente) · [Instale e comece a usar](#instale-e-comece-a-usar)
 
-![Mesa de estudo com a Bíblia, um estudo e fontes relacionadas abertos lado a lado](images/workspace.png)
+![Mesa de estudo com a Bíblia Livre, um estudo de exemplo e fontes fictícias sobre João 15](images/workspace.png)
 
-*A interface está em português do Brasil. O estudo de exemplo usa uma edição bíblica em inglês.*
 
 ## Leia as Escrituras
 
@@ -31,7 +32,7 @@ Leia um comentário bíblico ou seu próprio material sem perder o lugar na Bíb
 
 Transforme um estudo em material de ensino, prepare perguntas para discussão e exporte um material em Word para os participantes. As notas particulares do estudo e do líder não entram nesse material. Durante a apresentação, veja o próximo slide e suas notas enquanto o público vê apenas os slides.
 
-![Modo do apresentador com o slide atual, o próximo slide e as notas de apresentação](images/presenter-desktop.png)
+![Modo apresentador com slide atual, próximo slide e notas](images/presenter-desktop.png)
 
 ## Ame a Deus. Ame o próximo.
 

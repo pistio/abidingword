@@ -4,6 +4,8 @@
 
 # Abiding Word
 
+Die Abbildungen zeigen Abiding Word 0.5.0 mit der Lutherbibel 1912 und eigens erstellten Beispielen.
+
 
 **Eine kostenlose Desktop-App für gründliches Bibelstudium und die Vorbereitung von Predigten, Bibelstunden und Unterricht.**
 
@@ -15,9 +17,8 @@ Lies die Bibel, halte deine Notizen fest und ziehe deine Quellen heran, ohne zwi
 
 [Bibel lesen](#bibel-lesen) · [Mit Quellen arbeiten](#mit-quellen-arbeiten) · [Lehren und präsentieren](#lehren-und-präsentieren) · [Installieren und loslegen](#installieren-und-loslegen)
 
-![Der Schreibtisch mit Bibeltext, Studie und passenden Quellen nebeneinander](images/workspace.png)
+![Der Schreibtisch mit Lutherbibel 1912, Beispielstudium und deutschsprachigen Quellen.](images/workspace.png)
 
-*Die Oberfläche ist auf Deutsch eingestellt. Die Beispielstudie verwendet eine englische Bibelausgabe.*
 
 ## Bibel lesen
 
@@ -31,7 +32,7 @@ Lies einen Kommentar oder deine eigenen Unterlagen, ohne die Stelle in der Bibel
 
 Entwickle aus einer Studie eine Lehreinheit, bereite Fragen für das gemeinsame Gespräch vor und exportiere ein Word-Handout für die Teilnehmenden. Private Studien- und Leitungsnotizen bleiben aus dem Handout ausgeschlossen. Beim Präsentieren behältst du die nächste Folie und deine Vortragsnotizen im Blick; das Publikum sieht nur die Präsentation.
 
-![Referentenansicht mit aktueller Folie, nächster Folie und Vortragsnotizen](images/presenter-desktop.png)
+![Die Referentenansicht mit aktueller und nächster Folie sowie deutschen Vortragsnotizen.](images/presenter-desktop.png)
 
 ## Gott lieben. Den Nächsten lieben.
 

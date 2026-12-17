@@ -21,7 +21,7 @@ Comme avec un crayon dans la marge, marquez ce qui vous frappe dans le texte. Vo
 3. Choisissez **Ajouter une note**, **Surligner** (puis sélectionnez une couleur) ou ajoutez un **signet**.
 
 <p align="center">
-  <img src="../../../guide/images/verse-tools.png" alt="Outils pour le verset 7 : ajouter une note, surligner ou poser un signet. Une note existe déjà." width="420">
+  <img src="../images/verse-tools.png" alt="Outils du verset 7 de Jean 15 : note, surlignage et signet." width="420">
 </p>
 
 Le panneau indique aussi les marques déjà présentes. Sur la capture, le verset 7 comporte une note, que vous pouvez **modifier** ou **supprimer**.
@@ -38,7 +38,7 @@ Appuyez sur **Échap** ou cliquez sur **✕** pour fermer le panneau.
 **Ambre, vert, bleu, rose et gris.** Aucune couleur n’a de signification imposée : utilisez-les selon vos besoins.
 
 <p align="center">
-  <img src="../../../guide/images/highlights.png" alt="Les versets 5 et 9 sont surlignés en ambre et en vert ; le verset 7 porte un indicateur de note." width="420">
+  <img src="../images/highlights.png" alt="Un surlignage sur Jean 15,5 dans Louis Segond 1910." width="420">
 </p>
 
 Un petit symbole après le verset signale la présence d’une note, d’un signet ou d’un surlignage. Cliquez dessus pour les consulter.
@@ -49,7 +49,7 @@ Un petit symbole après le verset signale la présence d’une note, d’un sign
 Cliquez sur **Marques** en haut du volet des Écritures pour retrouver vos annotations dans la Bible (dans l’ordre des livres et des versets) et dans vos ouvrages (source par source, dans l’ordre de lecture).
 
 <p align="center">
-  <img src="../../../guide/images/marks.png" alt="La liste Marques montre des surlignages, une note et un signet dans Jean 15" width="420">
+  <img src="../images/marks.png" alt="Vue Marques dans la Bible, avec des annotations de l’exemple sur Jean 15." width="420">
 </p>
 
 - Choisissez **Bible et sources**, **Bible uniquement** ou **Sources uniquement**.

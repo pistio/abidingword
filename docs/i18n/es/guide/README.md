@@ -6,10 +6,13 @@
 
 <h1 align="center">Abiding Word: guía de usuario</h1>
 
+Las capturas de Abiding Word 0.5.0 utilizan la Biblia Reina-Valera 1909 y ejemplos ficticios preparados para la guía.
+
+
 <p align="center"><em>Estudia con diligencia. Enseña con amor.</em></p>
 
 <p align="center">
-  <img src="../images/workspace.png" alt="Abiding Word con Juan 15 a la izquierda, un estudio en el centro y los libros relacionados a la derecha" width="900">
+  <img src="../images/workspace.png" alt="Mesa de estudio con Juan 15 en la Reina Valera 1909, un estudio de ejemplo y sus fuentes." width="900">
 </p>
 
 Esta guía te explica paso a paso cómo usar Abiding Word, con capturas de la aplicación. Los instaladores y los cuadros de diálogo del sistema pueden verse de otra forma en Windows y Linux. No necesitas conocimientos técnicos.
@@ -18,8 +21,6 @@ Esta guía te explica paso a paso cómo usar Abiding Word, con capturas de la ap
 > Si es tu primera vez, empieza por **Primeros pasos**. En unos cinco minutos tendrás lo necesario para tu primer estudio.
 
 ## Índice
-
-Las capturas corresponden a la versión 0.5.0 y están en su mayoría en inglés. La guía utiliza los nombres de la interfaz en español.
 
 
 | | Capítulo | Qué aprenderás |

@@ -6,10 +6,13 @@
 
 <h1 align="center">Abiding Word : guide d’utilisation</h1>
 
+Les captures d’Abiding Word 0.5.0 utilisent la Bible Louis Segond 1910 et des exemples créés pour le guide.
+
+
 <p align="center"><em>Étudier avec rigueur. Enseigner avec amour.</em></p>
 
 <p align="center">
-  <img src="../images/workspace.png" alt="Abiding Word avec Jean 15 à gauche, une étude au centre et les ouvrages associés à droite" width="900">
+  <img src="../images/workspace.png" alt="Bureau d’étude en français avec Jean 15 dans Louis Segond 1910, une étude et ses sources fictives." width="900">
 </p>
 
 Bienvenue ! Ce guide explique le fonctionnement d’Abiding Word pas à pas, dans un langage courant, avec des captures de l’application. Les écrans d’installation et les fenêtres du système peuvent être différents sous Windows et sous Linux. Aucune connaissance technique n’est nécessaire.
@@ -18,8 +21,6 @@ Bienvenue ! Ce guide explique le fonctionnement d’Abiding Word pas à pas, dan
 > Vous découvrez l’application ? Commencez par **Premiers pas**. Ce chapitre se lit en cinq minutes environ et vous donne tout ce qu’il faut pour votre première étude.
 
 ## Sommaire
-
-Les captures montrent la version 0.5.0, le plus souvent en anglais. Le guide reprend les libellés de l’interface française.
 
 
 | | Chapitre | Ce que vous découvrirez |

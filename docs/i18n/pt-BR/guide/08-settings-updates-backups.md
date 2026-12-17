@@ -8,7 +8,7 @@
 
 Abra **Configurações** pela engrenagem da barra esquerda. **Voltar à mesa de estudo** fica acima da página e retoma o estudo que você deixou aberto.
 
-<p align="center"><img src="../images/settings.png" alt="Configurações com atalhos no topo e uma lista de seções, cada uma com um resumo do estado" width="900"></p>
+<p align="center"><img src="../images/settings.png" alt="Seções das configurações em português" width="900"></p>
 
 Cada linha mostra o nome e o estado da seção, como *Atualizações* ou *Assistente de IA desativado*. Clique na linha ou use **Enter** ou **Espaço** para abrir ou fechar apenas aquela seção. Os atalhos no alto abrem a seção correspondente. O programa lembra quais seções ficaram abertas.
 
@@ -22,18 +22,18 @@ O canal de desenvolvimento/teste é separado. Em versões configuradas para ele,
 
 ## Aparência
 
-<p align="center"><img src="../../../guide/images/appearance.png" alt="Opções de tema, seis fundos e comando para restaurar o layout" width="560"></p>
+<p align="center"><img src="../images/appearance.png" alt="Opções do tema e do fundo em Aparência" width="560"></p>
 
 - **Tema:** claro, escuro ou conforme a preferência do sistema, quando disponível.
 - **Fundo:** seis cores discretas para ler e escrever por mais tempo: pergaminho, creme, sálvia, pedra, névoa e neutro. Cada uma acompanha o tema claro ou escuro. Em tema escuro, pergaminho usa o verde profundo do programa; sálvia fica num verde mais suave. Nenhum fundo é preto puro. A escolha é salva neste computador.
 
-<p align="center"><img src="../../../guide/images/workspace-dark.png" alt="Mesa de estudo com tema escuro" width="900"></p>
+<p align="center"><img src="../images/workspace-dark.png" alt="Mesa de estudo em português no tema escuro" width="900"></p>
 
 Em **Organizar a mesa**, o botão **Redefinir disposição** devolve os três painéis aos tamanhos e à ordem iniciais. Estudos e biblioteca permanecem intactos.
 
 ## Traduções da Bíblia
 
-<p align="center"><img src="../../../guide/images/bible-texts.png" alt="Textos bíblicos com a World English Bible, opções da edição e botão para adicionar uma Bíblia" width="660"></p>
+<p align="center"><img src="../images/bible-texts.png" alt="Página de traduções com a Bíblia Livre adicionada" width="660"></p>
 
 - **Adicionar uma Bíblia…** inclui uma edição fornecida pelo programa ou um arquivo seu. Veja [Adicione uma Bíblia](01-getting-started.md#adicione-uma-bíblia).
 - **Detalhes** mostra idioma, editora, licença e conteúdo. Para corrigir só o idioma, escolha a opção de mudar idioma, selecione na lista e salve. Texto, notas e vínculos não mudam. As novas referências passam a usar o idioma escolhido imediatamente.
@@ -57,13 +57,13 @@ Seus modelos podem ser editados, duplicados ou excluídos. Mudar um modelo não 
 
 Escolha o idioma dos menus e botões: **English, Deutsch, 한국어, Français, Español ou Português**. A troca é imediata e não modifica estudos, notas ou Bíblias.
 
-<p align="center"><img src="../../../guide/images/german-ui.png" alt="Abiding Word com a interface em alemão" width="900"></p>
+<p align="center"><img src="../images/german-ui.png" alt="Idioma da interface definido como Português" width="900"></p>
 
 ## Assistente de IA
 
 O assistente de inteligência artificial é opcional e começa desativado. Ative-o apenas se quiser usá-lo em [estudo e pesquisa](12-study-help.md) ou na [preparação do ensino](10-teaching.md).
 
-<p align="center"><img src="../../../guide/images/settings-assistant.png" alt="Configurações do assistente de IA, desligado, com a opção de ativá-lo." width="560"></p>
+<p align="center"><img src="../images/settings-assistant.png" alt="Configuração do assistente opcional, sem envio de conteúdo" width="560"></p>
 
 1. **Serviço.** Pela internet, escolha Anthropic (Claude), Cohere (Command), DeepSeek, Google Gemini, MiniMax, Mistral (Mistral, Codestral), Moonshot AI (Kimi), OpenAI (ChatGPT), Perplexity, Qwen (Alibaba Cloud), xAI (Grok) ou Z.ai (GLM). Você precisa de uma chave e o texto escolhido é enviado ao serviço quando você pede ajuda. Para rodar o modelo no seu computador, escolha **Ollama** ou **LM Studio**: não precisam de chave ou conta para uso local. A ajuda abre as instruções oficiais. Para outro serviço compatível, informe o endereço indicado por ele.
 2. **Chave.** Abra a ajuda para obtê-la. Entre ou crie uma conta no site oficial do serviço, gere uma chave de API, copie, cole no campo **Chave**, salve a chave e teste a conexão. Muitos serviços cobram pelo uso e podem exigir dados de pagamento ou créditos antes. Consulte a tabela de preços no site deles. A chave fica no armazenamento de senhas do sistema (no Windows, no Gerenciador de Credenciais), nunca no estudo, e não volta a ser exibida.

@@ -9,7 +9,7 @@
 En el panel **Biblia**, a la izquierda, puedes leer la Biblia.
 
 <p align="center">
-  <img src="../../../guide/images/scripture-pane.png" alt="Panel de la Biblia con Juan 15 en la World English Bible" width="420">
+  <img src="../images/workspace.png" alt="Panel de la Biblia con Juan 15 en la Reina Valera 1909." width="420">
 </p>
 
 ## Abrir un pasaje

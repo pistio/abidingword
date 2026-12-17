@@ -15,7 +15,7 @@ Si un libro de tu biblioteca menciona un pasaje, como *Romanos 8:1* o *Joh 15,5*
 3. Pulsa **Abrir en la Biblia**.
 
 <p align="center">
-  <img src="../../../guide/images/scripture-link.png" alt="Devocional en alemán en el panel Fuentes; al pulsar Mal 4,3, aparece la opción Abrir en la Biblia" width="440">
+  <img src="../images/scripture-link.png" alt="La referencia Romanos 8:1–4 en una fuente, con la opción Abrir en la Biblia." width="440">
 </p>
 
 El panel **Escrituras**, a la izquierda, muestra ese pasaje.
@@ -25,7 +25,7 @@ El panel **Escrituras**, a la izquierda, muestra ese pasaje.
 Abrir una referencia no cambia el pasaje principal del estudio. Abiding Word recuerda de dónde venías:
 
 <p align="center">
-  <img src="../../../guide/images/back-to-study.png" alt="Romanos 8 abierto a la izquierda tras seguir una referencia, con un botón para volver a Juan 15:1–11" width="900">
+  <img src="../images/back-to-study.png" alt="Romanos 8 abierto a la izquierda tras seguir una referencia, con un botón para volver a Juan 15:1–11" width="900">
 </p>
 
 - **Volver a Juan 15:1–11**, si es el pasaje principal del estudio abierto, te lleva directamente a él.

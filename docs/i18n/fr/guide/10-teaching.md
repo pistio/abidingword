@@ -9,7 +9,7 @@
 Quand votre étude est prête à être partagée, Abiding Word vous aide à **préparer l’enseignement** : prédication, étude biblique en petit groupe, leçon pour enfants ou adolescents, ou exposé. **C’est vous qui écrivez.** L’application garde votre étude à portée de main. Si vous le souhaitez, un **assistant** peut vous apporter un deuxième regard.
 
 <p align="center">
-  <img src="../../../guide/images/teaching.png" alt="Écran de préparation d’un enseignement biblique" width="900">
+  <img src="../images/teaching.png" alt="Enseignement fictif en français, avec ses sections et blocs dans le bureau d’étude." width="900">
 </p>
 
 Une **étude biblique** demande : « Que signifie ce texte ? » Un **enseignement biblique** demande : « Comment vais-je le transmettre ? » Vous pouvez préparer un enseignement indépendant ou le lier à une étude pour retrouver vos notes, passages et sources.
@@ -48,7 +48,7 @@ Les enseignements créés avec l’ancien éditeur conservent leur structure : p
 | **Enfants**, Leçon | L’essentiel à retenir | **Plan de la leçon** : étapes dans l’ordre | Un type d’étape, avec les champs qui lui sont propres (voir ci-dessous) |
 
 <p align="center">
-  <img src="../../../guide/images/teaching-lesson.png" alt="Écran de préparation d’une leçon biblique" width="700">
+  <img src="../images/teaching-lesson.png" alt="Le choix de leçon biblique pour enfants et jeunes dans la préparation d’un enseignement." width="700">
 </p>
 
 Dans une leçon, chaque **étape** affiche son type et les champs nécessaires :
@@ -109,7 +109,7 @@ L’Assistant IA est **désactivé** tant que vous ne l’activez pas dans **Par
 Dans l’éditeur par blocs, **💡 Aide IA** à côté de la section ouvre la liste **Qu’est-ce qui vous aiderait ?**. Dans l’ancien éditeur, le menu est réparti en catégories. Choisissez une catégorie puis une demande. Utilisez les flèches pour vous déplacer, **Entrée** ou **→** pour ouvrir une catégorie, **←** ou **Échap** pour revenir, puis **Échap** à nouveau pour fermer.
 
 <p align="center">
-  <img src="../../../guide/images/teaching-menu.png" alt="Menu de l’assistant : retravailler la formulation, relire le texte, améliorer la structure, trouver des idées, faire une recherche ou poser une autre question" width="560">
+  <img src="../images/teaching-menu.png" alt="Menu « Qu’est-ce qui vous aiderait ? » d’une section d’enseignement, avant toute requête." width="560">
 </p>
 
 | Catégorie | Ce que vous pouvez demander |

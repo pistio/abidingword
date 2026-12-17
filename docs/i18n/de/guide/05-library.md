@@ -29,11 +29,11 @@ In deiner **Bibliothek** liegen eigene Bücher, Artikel, Predigtnotizen und Doku
 
 Rechts zeigt **Quellen**, weshalb ein Buch zur Stelle passt. *Erwähnt Johannes 15,5* heißt, dass es den Vers zitiert oder darauf verweist. *Abschnitt zu Johannes 15,1–11* heißt, dass die Stelle in einer Überschrift genannt wird. *S. 12* oder *¶ 1* gibt Seite bzw. Absatz an. Übereinstimmende Überschriften stehen zuerst. Öffne das Buch direkt dort oder springe über die kleinen Zusatzzeilen zu weiteren Treffern im selben Buch. Die App stützt sich auf tatsächliche Verweise; sie rät nicht, was thematisch passen könnte.
 
-<p align="center"><img src="../../../guide/images/sources.png" alt="Mehrere Quellen zu Johannes 15 mit dem Grund, warum sie angezeigt werden" width="440"></p>
+<p align="center"><img src="../images/workspace.png" alt="Die zu Johannes 15 passenden deutschsprachigen Beispielquellen." width="440"></p>
 
 ## Ein Buch lesen
 
-<p align="center"><img src="../../../guide/images/source-reading.png" alt="Offene Quelle mit hervorgehobenem Abschnitt und unterstrichenen Bibelverweisen" width="440"></p>
+<p align="center"><img src="../images/source-reading.png" alt="Die Beispielquelle „Notizen zum Weinstock“ in der Leseansicht." width="440"></p>
 
 Über **Zurück zu Quellen** kommst du zur Liste. Die größere Leseansicht nutzt das ganze Fenster und behält deine Position. **↶ ↷** wechseln zwischen besuchten Stellen, **Suchen** findet Begriffe, **Inhalt** öffnet Kapitel und **Markierungen** zeigt deine Einträge. 🔖 setzt ein Lesezeichen, 📝 eine Notiz an der aktuellen Stelle. Unterstrichene [Bibelverweise](06-bible-references.md) öffnen die Bibel.
 
@@ -41,7 +41,7 @@ Rechts zeigt **Quellen**, weshalb ein Buch zur Stelle passt. *Erwähnt Johannes 
 
 Klicke auf **Suchen** oder drücke **Strg+F**. Treffer werden markiert; der Zähler zeigt zum Beispiel **1 von 2**. **Enter** und **Umschalt+Enter** wechseln vor oder zurück, ebenso die kleinen Pfeile. Großbuchstaben und Akzente spielen hier keine Rolle: *rom* findet auch *Röm*. **Esc** oder **✕** schließt die Suche, ohne deine Leseposition zu ändern. Das durchsucht nur das offene Buch; für alle Bücher wähle die Bibliothek als Suchbereich oben in der App.
 
-<p align="center"><img src="../../../guide/images/find-in-source.png" alt="Suche im offenen Buch mit zwei markierten Treffern und Trefferzähler" width="440"></p>
+<p align="center"><img src="../images/find-in-source.png" alt="Eine Suche nach „bleiben“ innerhalb der deutschen Beispielquelle." width="440"></p>
 
 ### Inhaltsverzeichnis
 
@@ -56,7 +56,7 @@ Klicke auf **Suchen** oder drücke **Strg+F**. Treffer werden markiert; der Zäh
 
 Der Umschalter steht für PDF, EPUB und Word bereit. Die Datei selbst bleibt unverändert. Die Anzeige kann von anderen Programmen abweichen, etwa bei JPEG-2000-Bildern oder nicht eingebetteten ostasiatischen Schriften im PDF. Kommt es auf exakte Darstellung an, prüfe die unveränderte Datei in deinem gewohnten Programm.
 
-<p align="center"><img src="../../../guide/images/pdf-original.png" alt="Unterstrichener Bibelverweis auf einer PDF-Seite in der Originalansicht" width="900"></p>
+<p align="center"><img src="../images/pdf-original.png" alt="Die deutschsprachige PDF-Leseprobe in der Originalansicht." width="900"></p>
 
 Sicher erkannte Bibelverweise sind auch im PDF-Original anklickbar. Kopf- und Fußzeilen, gedrehter und rechtsläufiger Text bleiben absichtlich ausgenommen. Die Suche öffnet die passende Seite und markiert das Wort, wenn die Position eindeutig ist. Reine Bildseiten melden, dass kein nativer Text verfügbar ist. Die App merkt sich für jedes Buch die zuletzt verwendete Ansicht.
 
@@ -72,18 +72,18 @@ Markierungen und Notizen bleiben in der App, nicht in der Originaldatei.
 | 📝 **Notiz hinzufügen** | Wörter auswählen oder mit 📝 eine Notiz zum aktuellen Absatz schreiben. |
 | 🔖 **Lesezeichen** | Mit 🔖 den aktuellen Ort merken oder die Markierung durch erneutes Anklicken entfernen. |
 
-<p align="center"><img src="../../../guide/images/source-selection.png" alt="Ausgewählter Text unter der Quellenansicht mit Werkzeugen für Notiz und Markierung" width="440"></p>
+<p align="center"><img src="../images/source-selection.png" alt="Ausgewählter Text mit Aktionen zum Notieren, Markieren und Übernehmen." width="440"></p>
 
 Markierter Text ist farbig, Text mit Notiz gepunktet unterstrichen. Über das Symbol am Absatzende änderst du Farbe oder Notiz und entfernst Markierungen oder Lesezeichen. Die fünf Farben entsprechen denen der Bibel und haben keine vorgeschriebene Bedeutung. Eine Auswahl darf mehrere Absätze umfassen. Ohne Maus kannst du über 📝 den aktuellen Absatz notieren oder markieren.
 
-<p align="center"><img src="../../../guide/images/source-marks.png" alt="Markierung und Notiz einer Buchpassage mit geöffneten Bearbeitungsoptionen" width="440"></p>
+<p align="center"><img src="../images/source-marks.png" alt="Die Anmerkung zur markierten Stelle in der deutschsprachigen Beispielquelle." width="440"></p>
 
 ### Markierungen im Original
 
 Markierungen erscheinen auch beim Zoomen an der Originalposition. In PDFs kannst du Wörter direkt auf der Seite auswählen. 🔖 und 📝 beziehen sich auf die sichtbare Seite, auch bei einem Scan. In EPUB- und Word-Dateien werden vorhandene Markierungen im Original gezeigt; neue legst du unter **Lesen** an. Findet die App den genauen Wortlaut nicht eindeutig wieder, zeichnet sie keine Markierung an einer geratenen Stelle.
 
-<p align="center"><img src="../../../guide/images/pdf-marks.png" alt="Markierte Textstelle über zwei Zeilen in einer PDF-Originalseite" width="900"></p>
-<p align="center"><img src="../../../guide/images/pdf-selection.png" alt="Ausgewählter Text mit Werkzeugleiste unter der PDF-Originalseite" width="900"></p>
+<p align="center"><img src="../images/pdf-marks.png" alt="Eine hervorgehobene Stelle in der Originalansicht der PDF-Leseprobe." width="900"></p>
+<p align="center"><img src="../images/pdf-selection.png" alt="Ausgewählte Wörter und die Werkzeugleiste in der Originalansicht." width="900"></p>
 
 ### Alle Markierungen eines Buches
 
@@ -99,11 +99,11 @@ Die Liste **Markierungen** neben **Inhalt** folgt der Lesereihenfolge. Klicke au
 4. Schreibe auf Wunsch eine eigene Notiz. Ohne eigene Worte wird der Text als **Zitat**, mit eigenen Worten als **Beobachtung** eingefügt. Du kannst auch eine andere Notizart wählen.
 5. Bestätige mit **Zum Bibelstudium hinzufügen** oder **Strg + Enter**. **Esc** und **Abbrechen** übernehmen nichts.
 
-<p align="center"><img src="../../../guide/images/add-to-study.png" alt="Übernahme in eine Studie mit ausgewähltem Wortlaut, Fundstelle, eigener Notiz und Zielabschnitt" width="440"></p>
+<p align="center"><img src="../images/add-to-study.png" alt="Ein ausgewähltes Zitat mit Quellenangabe im Dialog zum Übernehmen ins Bibelstudium." width="440"></p>
 
 Das funktioniert unter **Lesen** und im **Original** eines Text-PDFs, ohne dass du vorher markieren musst. Vorhandene Notizen oder Markierungen übernimmst du am Absatz, über die Markierungsliste des Buches oder über die Liste im Bibelbereich. Deine Notiz beginnt mit deinem eigenen Text und behält den Wortlaut der Quelle. Ein Lesezeichen speichert nur einen Ort und bietet deshalb keinen Text zum Übernehmen. Nichts gelangt ohne deine Auswahl in eine Studie.
 
-<p align="center"><img src="../../../guide/images/source-in-study.png" alt="Studiennotiz mit eigenen Worten, Zitat und anklickbarem Quellennachweis" width="640"></p>
+<p align="center"><img src="../images/findings.png" alt="Eine gespeicherte Beobachtung mit Zitat und Quellenangabe." width="640"></p>
 
 In der Studie stehen zuerst deine Worte, darunter der Wortlaut der Quelle und der Nachweis. Klicke auf den Nachweis, um das Buch genau dort neben der Studie zu öffnen. Zitat und Nachweis bleiben lesbar, wenn du später die Markierung löschst oder das Buch entfernst; dann lässt sich das Buch aber nicht mehr öffnen.
 
@@ -122,7 +122,7 @@ Die App übernimmt nur vorhandene Angaben. Fehlt der Autor, fällt er weg; fehlt
 
 Wähle oben als Suchbereich **Bibliothek**, gib ein Wort ein und drücke **Enter**. Jeder Treffer nennt den Titel sowie Abschnitt oder Seite. Ein Klick führt an die Fundstelle.
 
-<p align="center"><img src="../../../guide/images/search.png" alt="Drei Bibliothekstreffer mit Buch und exakter Fundstelle" width="900"></p>
+<p align="center"><img src="../images/search.png" alt="Die Bibliothekssuche nach „Weinstock“ mit Quellenangaben und Fundstellen." width="900"></p>
 
 <a id="citing-a-book-in-a-study-note"></a>
 
