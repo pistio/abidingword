@@ -1,0 +1,77 @@
+<p align="center"><img src="../../../images/abiding-word.svg" alt="" width="84"></p>
+
+# Abiding Word
+
+[English](../../../README.md) · [Deutsch](../de/README.md) · [한국어](../ko/README.md) · [Português (Brasil)](../pt-BR/README.md) · [Español](../es/README.md)
+
+**Une application de bureau gratuite pour étudier les Écritures en profondeur et préparer vos enseignements.**
+
+Lisez la Bible en gardant vos notes et vos sources sous les yeux. Gardez une trace de vos découvertes et de leur provenance. Le moment venu, servez-vous de ce travail pour préparer un cours, une prédication ou une étude en groupe.
+
+**[Télécharger pour Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.0)** · [Téléchargements Linux](#linux-downloads) · [Lire le guide d’utilisation](guide/README.md) · [Donner votre avis](#help-shape-abiding-word)
+
+**Gratuit à télécharger et à utiliser.** Aucun achat ni abonnement n’est nécessaire. Vous pouvez [soutenir le projet sur Ko-fi](https://ko-fi.com/pistio) si vous le souhaitez. Ce soutien est facultatif et ne donne accès à aucune fonctionnalité supplémentaire.
+
+[Lire les Écritures](#read-scripture) · [Étudier en s’appuyant sur ses sources](#study-with-your-sources) · [Enseigner et présenter](#teach-and-present) · [Installer et prendre en main](#install-and-get-started)
+
+![Le Bureau d’étude avec les Écritures, une étude et les sources associées côte à côte](../../../images/workspace.png)
+
+<a id="read-scripture"></a>
+## Lire les Écritures
+
+Ouvrez un passage, comparez les éditions et utilisez la concordance pour retrouver les occurrences d’un mot. Gardez vos notes, surlignages et signets à côté du texte.
+
+<a id="study-with-your-sources"></a>
+## Étudier en s’appuyant sur ses sources
+
+Lisez un commentaire ou vos propres documents sans perdre le fil dans la Bible. Suivez les références bibliques reconnues pour revenir au passage, et accompagnez vos écrits d’une citation pour retrouver la source.
+
+<a id="teach-and-present"></a>
+## Enseigner et présenter
+
+Passez de l’étude à l’enseignement, préparez des questions de discussion et exportez un document Word à remettre aux participants. Les notes privées de l’étude et de l’animateur en restent exclues. Pendant la présentation, gardez la diapositive suivante et vos notes à l’écran : le public ne voit que la présentation.
+
+![Le mode Présentateur affiche la diapositive en cours, la suivante et les notes de l’orateur](../../../images/presenter-desktop.png)
+
+## Aimer Dieu. Aimer son prochain.
+
+Jésus place ces commandements au cœur de la Loi et des Prophètes ([Matthieu 22,36–40](https://www.biblegateway.com/passage/?search=Matthew+22%3A36-40&version=NKJV)). Aimer Dieu, c’est consacrer toute notre attention à sa Parole : prendre le temps de lire le passage dans son contexte avant d’en tirer des conclusions. Aimer notre prochain, c’est s’investir dans la transmission : vérifier ses sources, penser à ceux qui écouteront et mettre du cœur à rendre le message clair.
+
+<a id="install-and-get-started"></a>
+## Installer et prendre en main
+
+### Windows 11 x64
+
+1. **[Téléchargez Abiding Word 0.5.0](https://github.com/pistio/abidingword/releases/tag/v0.5.0)** en sélectionnant le programme d’installation Windows x64 dans **Assets**. La publication comprend aussi une somme de contrôle SHA-256.
+2. Pour une mise à niveau, [sauvegardez d’abord vos études](guide/08-settings-updates-backups.md#backups-by-hand). Il s’agit de la version stable actuelle, mais l’installateur n’est pas signé : Windows peut afficher un avertissement SmartScreen ou indiquer que l’éditeur est inconnu. Installez-le manuellement. La version stable ne propose pas encore de mises à jour automatiques.
+3. Ouvrez l’application, choisissez **Ajouter une Bible** et essayez Jean 15. L’interface est disponible en français, anglais, allemand, coréen, espagnol et portugais.
+
+Les fonctions essentielles de lecture, d’étude et d’enseignement fonctionnent hors ligne, sans compte. Les outils en ligne facultatifs, par exemple un assistant relié à un fournisseur externe, n’envoient des requêtes que lorsque vous décidez de les utiliser. [Découvrez comment fonctionne l’aide à l’étude](guide/12-study-help.md).
+
+<a id="linux-downloads"></a>
+### Téléchargements Linux
+
+- **[Paquet .deb Linux moderne](https://github.com/pistio/abidingword/releases/download/v0.5.0/Abiding-Word-0.5.0-Linux-amd64.deb)** : testé sur Parrot OS 7.5 et dans des conteneurs Debian 13 et Ubuntu 24.04 LTS.
+- **[Archive portable](https://github.com/pistio/abidingword/releases/download/v0.5.0/Abiding-Word-0.5.0-Linux-Portable-amd64.tar.gz)** : la même application moderne, testée dans un conteneur Fedora 44. Nécessite GTK 3 et WebKitGTK 4.1 sur le système. Ce n’est pas un RPM.
+
+> [!WARNING]
+> **Téléchargement compatible avec Debian 12 : le moteur WebKitGTK du système ne reçoit plus de correctifs de sécurité de Debian.** Cette version de compatibilité n’est pas recommandée pour un usage courant. Si vous choisissez de l’utiliser, travaillez hors ligne avec des fichiers locaux de confiance et laissez les fonctions en ligne facultatives désactivées. Préférez un système encore pris en charge. [Consultez l’avis de Debian](https://lists.debian.org/debian-security-announce/2026/msg00142.html) avant de [télécharger la version pour Debian 12 ou Chromebook](https://github.com/pistio/abidingword/releases/tag/v0.5.0#debian-12-compatibility-build-including-chromebook-linux).
+
+Les téléchargements Linux sont destinés aux systèmes x86-64. Les mises à jour sont manuelles. [Instructions d’installation et sommes de contrôle](https://github.com/pistio/abidingword/releases/tag/v0.5.0#linux-downloads-x86-64).
+
+<a id="help-shape-abiding-word"></a>
+## Contribuer à l’évolution d’Abiding Word
+
+Je suis Johannes Kim, le développeur d’Abiding Word. Je mène ce projet seul, avec l’aide de Codex et de Claude Code. Le développement n’en est qu’à ses débuts, mais cette version est faite pour étudier et enseigner, pas seulement pour essayer une démo.
+
+Si vous vous en servez pour préparer un cours, une prédication ou une étude personnelle, dites-moi ce qui vous a aidé et ce qui vous a gêné. [Donner votre avis ou signaler un problème sur GitHub](https://github.com/pistio/abidingword/issues). En cas de problème, indiquez la version de l’application, celle de votre système et les étapes qui permettent de le reproduire. N’envoyez ni notes privées, ni sauvegardes, ni fichiers protégés par le droit d’auteur.
+
+Si vous souhaitez contribuer au financement des travaux à venir, [soutenez Abiding Word sur Ko-fi](https://ko-fi.com/pistio). L’application reste gratuite dans tous les cas.
+
+[Guide d’utilisation](guide/README.md) · [Notes de version et sommes de contrôle](https://github.com/pistio/abidingword/releases) · [Éditions bibliques et crédits](bible-editions.md)
+
+Ce dépôt public regroupe les téléchargements, la documentation et les retours. Le développement de l’application est hébergé séparément.
+
+[Consignes pour les messages publics](feedback.md)
+
+[Notes de la version 0.5.0](release-0.5.0.md)

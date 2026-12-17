@@ -2,6 +2,8 @@
 
 # Abiding Word
 
+[Deutsch](docs/i18n/de/README.md) · [한국어](docs/i18n/ko/README.md) · [Français](docs/i18n/fr/README.md) · [Português (Brasil)](docs/i18n/pt-BR/README.md) · [Español](docs/i18n/es/README.md)
+
 **A free desktop app for studying Scripture carefully and preparing to teach.**
 
 Read with your Bible, notes and sources side by side. Keep track of what you found and where you found it. When it’s time to teach, turn that work into a lesson, sermon or group study.

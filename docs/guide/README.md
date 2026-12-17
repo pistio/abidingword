@@ -1,4 +1,6 @@
 <p align="center">
+
+[Deutsch](../i18n/de/guide/README.md) · [한국어](../i18n/ko/guide/README.md) · [Français](../i18n/fr/guide/README.md) · [Português (Brasil)](../i18n/pt-BR/guide/README.md) · [Español](../i18n/es/guide/README.md)
   <img src="../../resources/icons/abiding-word-logomark-color.svg" alt="" width="72">
 </p>
 
