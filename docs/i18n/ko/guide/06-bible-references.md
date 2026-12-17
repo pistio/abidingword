@@ -1,3 +1,5 @@
+[English](../../../guide/06-bible-references.md) · [Deutsch](../../de/guide/06-bible-references.md) · **한국어** · [Français](../../fr/guide/06-bible-references.md) · [Português (Brasil)](../../pt-BR/guide/06-bible-references.md) · [Español](../../es/guide/06-bible-references.md)
+
 # 🔗 6. 자료에 나오는 성경 구절
 
 [← 자료실](05-library.md) · [목차](README.md) · 다음: [용례 찾기 →](07-concordance.md)

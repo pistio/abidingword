@@ -1,3 +1,5 @@
+[English](../../../resources/scripture/README.md) · **Deutsch** · [한국어](../ko/bible-editions.md) · [Français](../fr/bible-editions.md) · [Português (Brasil)](../pt-BR/bible-editions.md) · [Español](../es/bible-editions.md)
+
 # Bibelausgaben und Rechtehinweise
 
 Abiding Word 0.5.0 enthält neun vollständige Bibelausgaben und vier weitere Ausgaben des griechischen Neuen Testaments. Du findest sie unter **Bibel hinzufügen**. Die App fügt sie deiner Bibliothek nicht automatisch hinzu.

@@ -1,3 +1,5 @@
+[English](../../../resources/scripture/README.md) · [Deutsch](../de/bible-editions.md) · **한국어** · [Français](../fr/bible-editions.md) · [Português (Brasil)](../pt-BR/bible-editions.md) · [Español](../es/bible-editions.md)
+
 # 성경 판본과 출처
 
 Abiding Word 0.5.0에는 성경전서 9종과 그리스어 신약성경 4종이 포함되어 있습니다. **성경 추가…**에서 선택해 추가할 수 있으며, 자동으로 내 성경 목록에 들어가지는 않습니다.

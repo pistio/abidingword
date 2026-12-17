@@ -1,3 +1,5 @@
+[English](../../../guide/06-bible-references.md) · **Deutsch** · [한국어](../../ko/guide/06-bible-references.md) · [Français](../../fr/guide/06-bible-references.md) · [Português (Brasil)](../../pt-BR/guide/06-bible-references.md) · [Español](../../es/guide/06-bible-references.md)
+
 # 🔗 6. Bibelverweise in deinen Büchern
 
 [← Deine Bibliothek](05-library.md) · [Inhalt](README.md) · Weiter: [Konkordanz →](07-concordance.md)

@@ -1,3 +1,5 @@
+[English](../../../guide/05-library.md) · [Deutsch](../../de/guide/05-library.md) · **한국어** · [Français](../../fr/guide/05-library.md) · [Português (Brasil)](../../pt-BR/guide/05-library.md) · [Español](../../es/guide/05-library.md)
+
 # 📚 5. 자료실
 
 [← 성경공부](04-studies.md) · [목차](README.md) · 다음: [자료에 나오는 성경 구절 →](06-bible-references.md)

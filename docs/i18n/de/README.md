@@ -1,8 +1,9 @@
+[English](../../../README.md) · **Deutsch** · [한국어](../ko/README.md) · [Français](../fr/README.md) · [Português (Brasil)](../pt-BR/README.md) · [Español](../es/README.md)
+
 <p align="center"><img src="../../../images/abiding-word.svg" alt="" width="84"></p>
 
 # Abiding Word
 
-[English](../../../README.md) · [한국어](../ko/README.md) · [Français](../fr/README.md) · [Português (Brasil)](../pt-BR/README.md) · [Español](../es/README.md)
 
 **Eine kostenlose Desktop-App für gründliches Bibelstudium und die Vorbereitung von Predigten, Bibelstunden und Unterricht.**
 

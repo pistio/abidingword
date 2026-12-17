@@ -1,3 +1,5 @@
+[English](../../../guide/07-concordance.md) · **Deutsch** · [한국어](../../ko/guide/07-concordance.md) · [Français](../../fr/guide/07-concordance.md) · [Português (Brasil)](../../pt-BR/guide/07-concordance.md) · [Español](../../es/guide/07-concordance.md)
+
 # 🔎 7. Konkordanz
 
 [← Bibelverweise in deinen Büchern](06-bible-references.md) · [Inhalt](README.md) · Weiter: [Einstellungen, Updates und Sicherungen →](08-settings-updates-backups.md)

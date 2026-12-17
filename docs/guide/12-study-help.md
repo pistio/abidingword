@@ -1,3 +1,5 @@
+**English** · [Deutsch](../i18n/de/guide/12-study-help.md) · [한국어](../i18n/ko/guide/12-study-help.md) · [Français](../i18n/fr/guide/12-study-help.md) · [Português (Brasil)](../i18n/pt-BR/guide/12-study-help.md) · [Español](../i18n/es/guide/12-study-help.md)
+
 # 💡 12. Help with study and research
 
 [← Presenting your teaching](11-presenting.md) · [Contents](README.md)

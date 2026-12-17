@@ -1,3 +1,5 @@
+[English](../../../guide/03-highlights-notes-bookmarks.md) · [Deutsch](../../de/guide/03-highlights-notes-bookmarks.md) · [한국어](../../ko/guide/03-highlights-notes-bookmarks.md) · **Français** · [Português (Brasil)](../../pt-BR/guide/03-highlights-notes-bookmarks.md) · [Español](../../es/guide/03-highlights-notes-bookmarks.md)
+
 # 🖍️ 3. Surlignages, notes et signets
 
 [← Lire la Bible](02-reading-the-bible.md) · [Sommaire](README.md) · [Études →](04-studies.md)

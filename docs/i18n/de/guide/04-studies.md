@@ -1,3 +1,5 @@
+[English](../../../guide/04-studies.md) · **Deutsch** · [한국어](../../ko/guide/04-studies.md) · [Français](../../fr/guide/04-studies.md) · [Português (Brasil)](../../pt-BR/guide/04-studies.md) · [Español](../../es/guide/04-studies.md)
+
 # ✍️ 4. Studien
 
 [← Markierungen, Notizen und Lesezeichen](03-highlights-notes-bookmarks.md) · [Inhalt](README.md) · Weiter: [Deine Bibliothek →](05-library.md)

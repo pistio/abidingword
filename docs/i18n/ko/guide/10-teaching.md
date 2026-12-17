@@ -1,3 +1,5 @@
+[English](../../../guide/10-teaching.md) · [Deutsch](../../de/guide/10-teaching.md) · **한국어** · [Français](../../fr/guide/10-teaching.md) · [Português (Brasil)](../../pt-BR/guide/10-teaching.md) · [Español](../../es/guide/10-teaching.md)
+
 # 🎤 10. 가르침 준비하기
 
 [← 자주 묻는 질문과 용어](09-questions-and-word-list.md) · [목차](README.md)

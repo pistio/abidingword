@@ -1,3 +1,5 @@
+[English](../../../guide/02-reading-the-bible.md) · **Deutsch** · [한국어](../../ko/guide/02-reading-the-bible.md) · [Français](../../fr/guide/02-reading-the-bible.md) · [Português (Brasil)](../../pt-BR/guide/02-reading-the-bible.md) · [Español](../../es/guide/02-reading-the-bible.md)
+
 # 📖 2. Die Bibel lesen
 
 [← Erste Schritte](01-getting-started.md) · [Inhalt](README.md) · Weiter: [Markierungen, Notizen und Lesezeichen →](03-highlights-notes-bookmarks.md)

@@ -1,3 +1,5 @@
+[English](../../../guide/README.md) · **Deutsch** · [한국어](../../ko/guide/README.md) · [Français](../../fr/guide/README.md) · [Português (Brasil)](../../pt-BR/guide/README.md) · [Español](../../es/guide/README.md)
+
 <p align="center"><img src="../../../../resources/icons/abiding-word-logomark-color.svg" alt="" width="72"></p>
 <h1 align="center">Abiding Word – Handbuch</h1>
 <p align="center"><em>Gründlich studieren. In Liebe lehren.</em></p>

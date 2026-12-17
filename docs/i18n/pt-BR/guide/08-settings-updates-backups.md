@@ -1,3 +1,5 @@
+[English](../../../guide/08-settings-updates-backups.md) · [Deutsch](../../de/guide/08-settings-updates-backups.md) · [한국어](../../ko/guide/08-settings-updates-backups.md) · [Français](../../fr/guide/08-settings-updates-backups.md) · **Português (Brasil)** · [Español](../../es/guide/08-settings-updates-backups.md)
+
 # ⚙️ 8. Configurações, atualizações e backups
 
 [← Concordância](07-concordance.md) · [Sumário](README.md) · [A seguir: Perguntas frequentes e glossário →](09-questions-and-word-list.md)

@@ -1,3 +1,5 @@
+[English](../../../guide/11-presenting.md) · [Deutsch](../../de/guide/11-presenting.md) · [한국어](../../ko/guide/11-presenting.md) · [Français](../../fr/guide/11-presenting.md) · **Português (Brasil)** · [Español](../../es/guide/11-presenting.md)
+
 # 📽️ 11. Apresente seu ensino
 
 [← Prepare-se para ensinar](10-teaching.md) · [Sumário](README.md) · [A seguir: Ajuda com estudo e pesquisa →](12-study-help.md)

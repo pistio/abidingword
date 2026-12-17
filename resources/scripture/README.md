@@ -1,3 +1,5 @@
+**English** · [Deutsch](../../docs/i18n/de/bible-editions.md) · [한국어](../../docs/i18n/ko/bible-editions.md) · [Français](../../docs/i18n/fr/bible-editions.md) · [Português (Brasil)](../../docs/i18n/pt-BR/bible-editions.md) · [Español](../../docs/i18n/es/bible-editions.md)
+
 # Bible editions and attribution
 
 Abiding Word 0.5.0 includes nine complete Bible editions and four additional Greek New Testament editions. They are available through **Add a Bible**; they are not added to your library automatically.

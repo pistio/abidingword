@@ -1,3 +1,5 @@
+[English](../../../guide/02-reading-the-bible.md) · [Deutsch](../../de/guide/02-reading-the-bible.md) · [한국어](../../ko/guide/02-reading-the-bible.md) · [Français](../../fr/guide/02-reading-the-bible.md) · **Português (Brasil)** · [Español](../../es/guide/02-reading-the-bible.md)
+
 # 📖 2. Leia a Bíblia
 
 [← Primeiros passos](01-getting-started.md) · [Sumário](README.md) · [A seguir: Destaques, notas e marcadores →](03-highlights-notes-bookmarks.md)

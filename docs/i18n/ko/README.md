@@ -1,8 +1,9 @@
+[English](../../../README.md) · [Deutsch](../de/README.md) · **한국어** · [Français](../fr/README.md) · [Português (Brasil)](../pt-BR/README.md) · [Español](../es/README.md)
+
 <p align="center"><img src="../../../images/abiding-word.svg" alt="" width="84"></p>
 
 # Abiding Word
 
-[English](../../../README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Português (Brasil)](../pt-BR/README.md) · [Español](../es/README.md)
 
 **성경을 깊이 공부하고 가르침을 준비하는 무료 데스크톱 앱입니다.**
 

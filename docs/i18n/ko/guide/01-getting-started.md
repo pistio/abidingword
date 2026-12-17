@@ -1,3 +1,5 @@
+[English](../../../guide/01-getting-started.md) · [Deutsch](../../de/guide/01-getting-started.md) · **한국어** · [Français](../../fr/guide/01-getting-started.md) · [Português (Brasil)](../../pt-BR/guide/01-getting-started.md) · [Español](../../es/guide/01-getting-started.md)
+
 # 🚀 1. 처음 시작하기
 
 [← 목차](README.md) · 다음: [성경 읽기 →](02-reading-the-bible.md)

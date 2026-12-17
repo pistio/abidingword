@@ -1,3 +1,5 @@
+[English](../../../guide/12-study-help.md) · [Deutsch](../../de/guide/12-study-help.md) · [한국어](../../ko/guide/12-study-help.md) · **Français** · [Português (Brasil)](../../pt-BR/guide/12-study-help.md) · [Español](../../es/guide/12-study-help.md)
+
 # 💡 12. Aide à l’étude et à la recherche
 
 [← Présenter un enseignement](11-presenting.md) · [Sommaire](README.md)

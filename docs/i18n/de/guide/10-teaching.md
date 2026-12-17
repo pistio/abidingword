@@ -1,3 +1,5 @@
+[English](../../../guide/10-teaching.md) · **Deutsch** · [한국어](../../ko/guide/10-teaching.md) · [Français](../../fr/guide/10-teaching.md) · [Português (Brasil)](../../pt-BR/guide/10-teaching.md) · [Español](../../es/guide/10-teaching.md)
+
 # 🎤 10. Lehren vorbereiten
 
 [← Häufige Fragen und Begriffe](09-questions-and-word-list.md) · [Inhalt](README.md) · Weiter: [Eine Lehreinheit präsentieren →](11-presenting.md)

@@ -1,3 +1,5 @@
+[English](../../../guide/11-presenting.md) · **Deutsch** · [한국어](../../ko/guide/11-presenting.md) · [Français](../../fr/guide/11-presenting.md) · [Português (Brasil)](../../pt-BR/guide/11-presenting.md) · [Español](../../es/guide/11-presenting.md)
+
 # 📽️ 11. Eine Lehreinheit präsentieren
 
 [← Lehren vorbereiten](10-teaching.md) · [Inhalt](README.md) · Weiter: [Hilfe beim Studieren und Recherchieren →](12-study-help.md)

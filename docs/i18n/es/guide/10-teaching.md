@@ -1,3 +1,5 @@
+[English](../../../guide/10-teaching.md) · [Deutsch](../../de/guide/10-teaching.md) · [한국어](../../ko/guide/10-teaching.md) · [Français](../../fr/guide/10-teaching.md) · [Português (Brasil)](../../pt-BR/guide/10-teaching.md) · **Español**
+
 # 🎤 10. Preparar una enseñanza
 
 [← Preguntas frecuentes y glosario](09-questions-and-word-list.md) · [Índice](README.md)

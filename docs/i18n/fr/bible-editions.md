@@ -1,3 +1,5 @@
+[English](../../../resources/scripture/README.md) · [Deutsch](../de/bible-editions.md) · [한국어](../ko/bible-editions.md) · **Français** · [Português (Brasil)](../pt-BR/bible-editions.md) · [Español](../es/bible-editions.md)
+
 # Éditions bibliques et crédits
 
 Abiding Word 0.5.0 comprend neuf bibles complètes et quatre éditions supplémentaires du Nouveau Testament grec. Elles sont accessibles via **Ajouter une Bible** et ne sont pas ajoutées automatiquement à votre bibliothèque.

@@ -1,8 +1,9 @@
+[English](../../../README.md) · [Deutsch](../de/README.md) · [한국어](../ko/README.md) · **Français** · [Português (Brasil)](../pt-BR/README.md) · [Español](../es/README.md)
+
 <p align="center"><img src="../../../images/abiding-word.svg" alt="" width="84"></p>
 
 # Abiding Word
 
-[English](../../../README.md) · [Deutsch](../de/README.md) · [한국어](../ko/README.md) · [Português (Brasil)](../pt-BR/README.md) · [Español](../es/README.md)
 
 **Une application de bureau gratuite pour étudier les Écritures en profondeur et préparer vos enseignements.**
 

@@ -1,3 +1,5 @@
+[English](../../../guide/04-studies.md) · [Deutsch](../../de/guide/04-studies.md) · **한국어** · [Français](../../fr/guide/04-studies.md) · [Português (Brasil)](../../pt-BR/guide/04-studies.md) · [Español](../../es/guide/04-studies.md)
+
 # ✍️ 4. 성경공부
 
 [← 강조 표시, 메모, 책갈피](03-highlights-notes-bookmarks.md) · [목차](README.md) · 다음: [자료실 →](05-library.md)

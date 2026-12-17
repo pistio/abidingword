@@ -1,3 +1,5 @@
+[English](../../../guide/09-questions-and-word-list.md) · [Deutsch](../../de/guide/09-questions-and-word-list.md) · [한국어](../../ko/guide/09-questions-and-word-list.md) · [Français](../../fr/guide/09-questions-and-word-list.md) · **Português (Brasil)** · [Español](../../es/guide/09-questions-and-word-list.md)
+
 # ❓ 9. Perguntas frequentes e glossário
 
 [← Configurações, atualizações e backups](08-settings-updates-backups.md) · [Sumário](README.md) · [A seguir: Prepare-se para ensinar →](10-teaching.md)

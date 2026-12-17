@@ -1,3 +1,5 @@
+[English](../../../guide/09-questions-and-word-list.md) · [Deutsch](../../de/guide/09-questions-and-word-list.md) · **한국어** · [Français](../../fr/guide/09-questions-and-word-list.md) · [Português (Brasil)](../../pt-BR/guide/09-questions-and-word-list.md) · [Español](../../es/guide/09-questions-and-word-list.md)
+
 # ❓ 9. 자주 묻는 질문과 용어
 
 [← 설정, 업데이트, 백업](08-settings-updates-backups.md) · [목차](README.md) · 다음: [가르침 준비하기 →](10-teaching.md)

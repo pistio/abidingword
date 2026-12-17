@@ -1,3 +1,5 @@
+[English](../../../guide/README.md) · [Deutsch](../../de/guide/README.md) · [한국어](../../ko/guide/README.md) · [Français](../../fr/guide/README.md) · **Português (Brasil)** · [Español](../../es/guide/README.md)
+
 <p align="center"><img src="../../../../resources/icons/abiding-word-logomark-color.svg" alt="" width="72"></p>
 
 <h1 align="center">Abiding Word — Guia do usuário</h1>

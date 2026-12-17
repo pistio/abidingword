@@ -1,3 +1,5 @@
+[English](../../../guide/05-library.md) · [Deutsch](../../de/guide/05-library.md) · [한국어](../../ko/guide/05-library.md) · **Français** · [Português (Brasil)](../../pt-BR/guide/05-library.md) · [Español](../../es/guide/05-library.md)
+
 # 📚 5. Votre bibliothèque
 
 [← Études](04-studies.md) · [Sommaire](README.md) · [Références bibliques dans vos livres →](06-bible-references.md)

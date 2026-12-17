@@ -1,3 +1,5 @@
+[English](../../../guide/11-presenting.md) · [Deutsch](../../de/guide/11-presenting.md) · **한국어** · [Français](../../fr/guide/11-presenting.md) · [Português (Brasil)](../../pt-BR/guide/11-presenting.md) · [Español](../../es/guide/11-presenting.md)
+
 # 📽️ 11. 가르침 발표하기
 
 [← 가르침 준비하기](10-teaching.md) · [목차](README.md)

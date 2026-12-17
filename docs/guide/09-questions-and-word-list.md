@@ -1,3 +1,5 @@
+**English** · [Deutsch](../i18n/de/guide/09-questions-and-word-list.md) · [한국어](../i18n/ko/guide/09-questions-and-word-list.md) · [Français](../i18n/fr/guide/09-questions-and-word-list.md) · [Português (Brasil)](../i18n/pt-BR/guide/09-questions-and-word-list.md) · [Español](../i18n/es/guide/09-questions-and-word-list.md)
+
 # ❓ 9. Questions and word list
 
 [← Settings, updates and backups](08-settings-updates-backups.md) · [Contents](README.md) · Next: [Preparing to teach →](10-teaching.md)

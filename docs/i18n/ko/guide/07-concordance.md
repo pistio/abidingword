@@ -1,3 +1,5 @@
+[English](../../../guide/07-concordance.md) · [Deutsch](../../de/guide/07-concordance.md) · **한국어** · [Français](../../fr/guide/07-concordance.md) · [Português (Brasil)](../../pt-BR/guide/07-concordance.md) · [Español](../../es/guide/07-concordance.md)
+
 # 🔎 7. 용례 찾기
 
 [← 자료에 나오는 성경 구절](06-bible-references.md) · [목차](README.md) · 다음: [설정, 업데이트, 백업 →](08-settings-updates-backups.md)

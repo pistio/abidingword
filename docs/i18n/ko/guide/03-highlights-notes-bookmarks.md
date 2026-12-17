@@ -1,3 +1,5 @@
+[English](../../../guide/03-highlights-notes-bookmarks.md) · [Deutsch](../../de/guide/03-highlights-notes-bookmarks.md) · **한국어** · [Français](../../fr/guide/03-highlights-notes-bookmarks.md) · [Português (Brasil)](../../pt-BR/guide/03-highlights-notes-bookmarks.md) · [Español](../../es/guide/03-highlights-notes-bookmarks.md)
+
 # 🖍️ 3. 강조 표시, 메모, 책갈피
 
 [← 성경 읽기](02-reading-the-bible.md) · [목차](README.md) · 다음: [성경공부 →](04-studies.md)

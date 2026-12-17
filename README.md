@@ -1,8 +1,9 @@
+**English** · [Deutsch](docs/i18n/de/README.md) · [한국어](docs/i18n/ko/README.md) · [Français](docs/i18n/fr/README.md) · [Português (Brasil)](docs/i18n/pt-BR/README.md) · [Español](docs/i18n/es/README.md)
+
 <p align="center"><img src="images/abiding-word.svg" alt="" width="84"></p>
 
 # Abiding Word
 
-[Deutsch](docs/i18n/de/README.md) · [한국어](docs/i18n/ko/README.md) · [Français](docs/i18n/fr/README.md) · [Português (Brasil)](docs/i18n/pt-BR/README.md) · [Español](docs/i18n/es/README.md)
 
 **A free desktop app for studying Scripture carefully and preparing to teach.**
 

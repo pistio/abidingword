@@ -1,3 +1,5 @@
+**English** · [Deutsch](../i18n/de/guide/06-bible-references.md) · [한국어](../i18n/ko/guide/06-bible-references.md) · [Français](../i18n/fr/guide/06-bible-references.md) · [Português (Brasil)](../i18n/pt-BR/guide/06-bible-references.md) · [Español](../i18n/es/guide/06-bible-references.md)
+
 # 🔗 6. Bible references in your books
 
 [← Your library](05-library.md) · [Contents](README.md) · Next: [Concordance →](07-concordance.md)

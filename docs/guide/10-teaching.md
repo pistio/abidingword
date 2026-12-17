@@ -1,3 +1,5 @@
+**English** · [Deutsch](../i18n/de/guide/10-teaching.md) · [한국어](../i18n/ko/guide/10-teaching.md) · [Français](../i18n/fr/guide/10-teaching.md) · [Português (Brasil)](../i18n/pt-BR/guide/10-teaching.md) · [Español](../i18n/es/guide/10-teaching.md)
+
 # 🎤 10. Preparing to teach
 
 [← Questions and word list](09-questions-and-word-list.md) · [Contents](README.md)

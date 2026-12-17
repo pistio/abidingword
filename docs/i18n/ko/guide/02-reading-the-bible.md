@@ -1,3 +1,5 @@
+[English](../../../guide/02-reading-the-bible.md) · [Deutsch](../../de/guide/02-reading-the-bible.md) · **한국어** · [Français](../../fr/guide/02-reading-the-bible.md) · [Português (Brasil)](../../pt-BR/guide/02-reading-the-bible.md) · [Español](../../es/guide/02-reading-the-bible.md)
+
 # 📖 2. 성경 읽기
 
 [← 처음 시작하기](01-getting-started.md) · [목차](README.md) · 다음: [강조 표시, 메모, 책갈피 →](03-highlights-notes-bookmarks.md)

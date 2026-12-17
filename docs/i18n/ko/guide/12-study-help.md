@@ -1,3 +1,5 @@
+[English](../../../guide/12-study-help.md) · [Deutsch](../../de/guide/12-study-help.md) · **한국어** · [Français](../../fr/guide/12-study-help.md) · [Português (Brasil)](../../pt-BR/guide/12-study-help.md) · [Español](../../es/guide/12-study-help.md)
+
 # 💡 12. 공부와 자료 조사에 도움받기
 
 [← 가르침 발표하기](11-presenting.md) · [목차](README.md)

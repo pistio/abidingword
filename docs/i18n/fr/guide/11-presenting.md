@@ -1,3 +1,5 @@
+[English](../../../guide/11-presenting.md) · [Deutsch](../../de/guide/11-presenting.md) · [한국어](../../ko/guide/11-presenting.md) · **Français** · [Português (Brasil)](../../pt-BR/guide/11-presenting.md) · [Español](../../es/guide/11-presenting.md)
+
 # 📽️ 11. Présenter un enseignement
 
 [← Préparer un enseignement](10-teaching.md) · [Sommaire](README.md)

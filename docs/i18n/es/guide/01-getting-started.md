@@ -1,3 +1,5 @@
+[English](../../../guide/01-getting-started.md) · [Deutsch](../../de/guide/01-getting-started.md) · [한국어](../../ko/guide/01-getting-started.md) · [Français](../../fr/guide/01-getting-started.md) · [Português (Brasil)](../../pt-BR/guide/01-getting-started.md) · **Español**
+
 # 🚀 1. Primeros pasos
 
 [← Índice](README.md) · Siguiente: [Leer la Biblia →](02-reading-the-bible.md)
