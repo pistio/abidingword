@@ -42,7 +42,7 @@ Core reading, study and teaching work offline, without an account. Optional onli
 
 ## Help shape Abiding Word
 
-I’m Johannes Kim, the developer behind Abiding Word. It’s a one-person project, built with help from Codex. It’s still early in development, but I’ve made this release for real study and teaching, not just for trying out a demo.
+I’m Johannes Kim, the developer behind Abiding Word. It’s a one-person project, built with help from Codex and Claude Code. It’s still early in development, but I’ve made this release for real study and teaching, not just for trying out a demo.
 
 If you use it to prepare a lesson, a sermon or your own study, I’d like to hear what helped and what got in your way. [Share feedback or report a problem on GitHub](https://github.com/pistio/abidingword/issues). For a bug, include your app version, Windows version and the steps that led to it. Please leave out private study notes, backups and copyrighted files.
 
