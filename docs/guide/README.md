@@ -39,8 +39,8 @@ with pictures of the real program. You do not need any technical knowledge.
 Abiding Word is a desktop program for careful Bible study. It follows a simple
 path: **read the Word → understand it → teach it**.
 
-- **Everything stays on your computer.** No account, no internet connection,
-  no cloud. Your studies belong to you.
+- **Core study works offline.** Reading, notes and teaching stay on your computer without an account.
+  Optional online tools send requests when you use them. See [Help with study and research](12-study-help.md) for what is shared when you use the assistant.
 - **Three panes side by side:** the Bible on the left, your study in the
   middle, and your own books on the right.
 - **Nothing is guessed.** When Abiding Word shows that a book mentions

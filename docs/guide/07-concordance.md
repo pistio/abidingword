@@ -76,10 +76,6 @@ have these annotations.
    counts. Tick one or more to see only those words; **Show all forms** undoes
    it.
 
-<p align="center">
-  <img src="../images/original-language-v0.21/v021-lemma-grammar-en-light-1280.png" alt="Lemma search: one entry's four occurrences, its written forms, grammar codes described in words, and the verses with each occurrence highlighted" width="760">
-</p>
-
 > [!IMPORTANT]
 > Everything here comes from **the Bible's own annotations**. Abiding Word
 > looks nothing up elsewhere and invents nothing. Grammar codes are described
@@ -107,10 +103,6 @@ number, as do *H430* and *H0430*, or *1254a* and *1254 a* — and click
 Hebrew Bible writes prefixes such as *c/430*), you can also choose **All
 words with lexical number …**.
 
-<p align="center">
-  <img src="../images/original-language-v0.22/v022-number-search-en-light-1280.png" alt="Lexical number search: g3056 typed, the heading Lexical number G3056, three occurrences in three verses with their written forms, each occurrence highlighted" width="760">
-</p>
-
 > [!NOTE]
 > A lexical number points to an entry in a numbered lexicon. It is **not a
 > definition**, and two words with the same number are not proven to mean the
@@ -132,10 +124,6 @@ publishers' pages:
 | Robinson–Pierpont Byzantine NT, eBible.org | ✓ | — | ✓ (Robinson; your choice) | ✓ | the USFM `.zip` |
 | SBL Greek NT, eBible.org | ✓ | — | — | ✓ | the USFM `.zip` |
 
-<p align="center">
-  <img src="../images/original-language-v0.22/v022-import-grammar-choice-en-light-1280.png" alt="The review of a new Bible: under Original-language research, the written word, dictionary form, grammar and lexical number counts, and an unticked choice to describe the grammar codes as Robinson's Greek parsing codes" width="760">
-</p>
-
 Hebrew Bibles number some verses differently (Joel has four chapters, many
 Psalm titles are verse 1). Choose the edition's **verse map** together with
 its files and the verses are renumbered to the usual English numbering; the
@@ -153,10 +141,6 @@ grammar, and how often that entry occurs in this Bible. From there:
 - **Find this lemma** opens the concordance on it;
 - **Study this word** puts it into the Word Study that is open (if that study
   already studies another word, you are asked first).
-
-<p align="center">
-  <img src="../images/original-language-v0.21/v021-word-details-en-light-1280.png" alt="Word details for a selected Hebrew word: its lemma, lexical number, grammar in words with the code, how often it occurs, and the buttons Find this lemma and Study this word" width="760">
-</p>
 
 ---
 

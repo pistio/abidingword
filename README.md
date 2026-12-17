@@ -2,41 +2,52 @@
 
 # Abiding Word
 
-**A free Bible study desk for reading Scripture closely and preparing to teach.**
+**A free Windows app for studying Scripture carefully and preparing to teach.**
 
-Read with your Bible, notes and sources side by side. Keep track of what you found and where you found it. When it’s time to teach, turn that work into material for the people in front of you.
+Read with your Bible, notes and sources side by side. Keep track of what you found and where you found it. When it’s time to teach, turn that work into a lesson, sermon or group study.
 
-[Read Scripture](#read-scripture) · [Study and follow sources](#study-and-follow-sources) · [Teach and present](#teach-and-present) · [Get started](#get-started)
+**[Download for Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.0)** · [Read the user guide](docs/guide/README.md) · [Share feedback](#help-shape-abiding-word)
 
-![Abiding Word’s Study Desk: Scripture, an open study and related sources side by side](images/workspace.png)
+**Free to download and use.** No purchase or subscription is required. [Support the project on Ko-fi](https://ko-fi.com/pistio) if you’d like; sponsorship is optional and doesn’t unlock features.
+
+[Read Scripture](#read-scripture) · [Study with your sources](#study-with-your-sources) · [Teach and present](#teach-and-present) · [Install and get started](#install-and-get-started)
+
+![The Study Desk with Scripture, a study and related sources open side by side](images/workspace.png)
+
+## Read Scripture
+
+Open a passage, compare editions and use the concordance to see where a word appears. Keep notes, highlights and bookmarks alongside the text.
+
+## Study with your sources
+
+Read a commentary or your own material without losing your place in Scripture. Follow recognised Bible references back to the passage, and keep a citation with what you write so you can find the source again.
+
+## Teach and present
+
+Turn a study into a teaching, prepare discussion questions and export a Word handout for participants. Private Study and leader notes stay out of the participant handout. When presenting, keep the next slide and your speaker notes in view while the audience sees only the presentation.
+
+![Presenter View with the current slide, next slide and speaker notes](images/presenter-desktop.png)
 
 ## Love God. Love your neighbour.
 
 Jesus places these commands at the centre of the Law and the Prophets ([Matthew 22:36–40](https://www.biblegateway.com/passage/?search=Matthew+22%3A36-40&version=NKJV)). Loving God means giving his Word our full attention: staying with the passage, reading it in context and resisting conclusions we haven’t earned. Loving our neighbour means doing the work to teach it well: checking our sources, thinking about the people who will hear it, and putting our heart into making it clear.
 
-## Read Scripture
+## Install and get started
 
-Start with a passage. Compare editions, look up where a word occurs, and keep notes, highlights or bookmarks alongside the text.
+1. **[Get Abiding Word 0.5.0](https://github.com/pistio/abidingword/releases/tag/v0.5.0)** and select the Windows x64 installer under **Assets**. The release also includes a SHA-256 checksum.
+2. If you’re upgrading, [back up your studies first](docs/guide/08-settings-updates-backups.md#backups-by-hand). This is the current stable release, but the installer is unsigned, so Windows may show an unknown-publisher or SmartScreen warning. Install it manually; automatic updates for the stable release are not yet available.
+3. Open the app, choose **Add a Bible**, and try John 15. The interface is available in English, Deutsch, 한국어, Français, Español and Português.
 
-## Study and follow sources
+Core reading, study and teaching work offline, without an account. Optional online tools, such as an assistant connected to an external provider, send requests when you choose to use them. [See how optional study help works](docs/guide/12-study-help.md).
 
-Keep the passage and your writing open while you consult a commentary or your own material. Follow a recognised Bible reference from a source back to Scripture and record the citation as you go.
+## Help shape Abiding Word
 
-## Teach and present
+I’m Johannes Kim, the developer behind Abiding Word. It’s a one-person project, built with help from Codex. It’s still early in development, but I’ve made this release for real study and teaching, not just for trying out a demo.
 
-Turn your study into a teaching, prepare questions, and export a participant Word handout. Private Study and leader notes stay out of that handout. Keep speaker notes in view while presenting.
+If you use it to prepare a lesson, a sermon or your own study, I’d like to hear what helped and what got in your way. [Share feedback or report a problem on GitHub](https://github.com/pistio/abidingword/issues). For a bug, include your app version, Windows version and the steps that led to it. Please leave out private study notes, backups and copyrighted files.
 
-![Presenter View with the current slide, next slide and speaker notes](images/presenter-desktop.png)
+If you’d like to help fund future work, [support Abiding Word on Ko-fi](https://ko-fi.com/pistio). The app is free either way.
 
-## Get started
+[User guide](docs/guide/README.md) · [Release notes and checksums](https://github.com/pistio/abidingword/releases) · [Bible editions and attribution](resources/scripture/README.md)
 
-**[Download Abiding Word 0.5.0 for Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.0).** The release page includes the installer and its SHA-256 checksum. This installer is unsigned; Windows may show an unknown-publisher or SmartScreen warning. Back up your studies before upgrading. Install this version manually; automatic Stable updates are not available yet.
-
-Open Abiding Word, choose **Add a Bible…** and try John 15. Core Bible reading, study and teaching work offline. The interface is available in English, Deutsch, 한국어, Français, Español and Português.
-
-Abiding Word is free to use. No purchase or subscription is required. [Optional support](https://ko-fi.com/pistio) does not unlock features.
-
-Developed by Johannes Kim with assistance from Codex.
-
-
-[User guide](docs/guide/README.md) · [Bible editions and attribution](resources/scripture/README.md)
+This public repository hosts downloads, documentation and feedback. Application development is kept separately.

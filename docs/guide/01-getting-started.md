@@ -212,7 +212,7 @@ C:\Users\<your name>\AppData\Roaming\Abiding Word
 ```
 
 You can see the exact folder in **Settings**. To keep a copy safe, see
-[Backups](08-settings-updates-backups.md#backups).
+[Backups](08-settings-updates-backups.md#backups-by-hand).
 
 ---
 

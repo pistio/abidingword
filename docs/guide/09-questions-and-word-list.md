@@ -18,7 +18,7 @@ then, to look for a newer version. If there is no connection, nothing changes.
 <summary><strong>Is my data sent anywhere?</strong></summary>
 
 No. There is no account and no cloud. Your studies, notes and library stay in
-one folder on your computer (see [Backups](08-settings-updates-backups.md#backups)).
+one folder on your computer (see [Backups](08-settings-updates-backups.md#backups-by-hand)).
 
 </details>
 
@@ -104,7 +104,7 @@ Malachi when it has a capital M **and** a verse, like *Mal 4,3*.
 <summary><strong>How do I make a backup?</strong></summary>
 
 Close Abiding Word and copy the **Abiding Word** folder (shown in Settings)
-somewhere safe. See [Backups](08-settings-updates-backups.md#backups).
+somewhere safe. See [Backups](08-settings-updates-backups.md#backups-by-hand).
 
 </details>
 

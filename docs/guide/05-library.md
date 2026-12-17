@@ -286,7 +286,7 @@ Click a result to open the book at that place.
 The quickest way is **Add to Study** while you read (see
 [Using a book in your study](#using-a-book-in-your-study)). You can also cite
 a book from the study itself: in a
-[study note](04-studies.md#study-notes-capturing-what-you-discover), open
+[study note](04-studies.md#notes-what-you-observe-ask-and-conclude), open
 **Details** and search your library for the passage you want to cite, then
 click **Cite**. The citation stays readable even if you later remove the book
 from your library.

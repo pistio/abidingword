@@ -104,10 +104,9 @@ mean Habakkuk 3:5 / Hebrews 3:5*. English is not a hidden tie-breaker. Names
 you would mean otherwise are never taken from another language: *Sam 3:5* is
 not read as some language's Psalms, and *Jud 3:5* says Jude has one chapter.
 
-The 100 languages are listed in the technical notes
-([reference language packs](../reference-language-packs.md)). Underlined
-references inside your books are read more carefully than what you type: a
-book is read in the six languages below plus its own language.
+Typing a passage supports more languages than automatic links in a book.
+For links in your books, Abiding Word checks the six languages in the table
+above and the language you chose for that book.
 
 ## References without a book name
 
