@@ -2,11 +2,11 @@
 
 # Abiding Word
 
-**A free Windows app for studying Scripture carefully and preparing to teach.**
+**A free desktop app for studying Scripture carefully and preparing to teach.**
 
 Read with your Bible, notes and sources side by side. Keep track of what you found and where you found it. When it’s time to teach, turn that work into a lesson, sermon or group study.
 
-**[Download for Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.0)** · [Read the user guide](docs/guide/README.md) · [Share feedback](#help-shape-abiding-word)
+**[Download for Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.0)** · [Linux downloads](#linux-downloads) · [Read the user guide](docs/guide/README.md) · [Share feedback](#help-shape-abiding-word)
 
 **Free to download and use.** No purchase or subscription is required. [Support the project on Ko-fi](https://ko-fi.com/pistio) if you’d like; sponsorship is optional and doesn’t unlock features.
 
@@ -34,17 +34,29 @@ Jesus places these commands at the centre of the Law and the Prophets ([Matthew 
 
 ## Install and get started
 
+### Windows 11 x64
+
 1. **[Get Abiding Word 0.5.0](https://github.com/pistio/abidingword/releases/tag/v0.5.0)** and select the Windows x64 installer under **Assets**. The release also includes a SHA-256 checksum.
 2. If you’re upgrading, [back up your studies first](docs/guide/08-settings-updates-backups.md#backups-by-hand). This is the current stable release, but the installer is unsigned, so Windows may show an unknown-publisher or SmartScreen warning. Install it manually; automatic updates for the stable release are not yet available.
 3. Open the app, choose **Add a Bible**, and try John 15. The interface is available in English, Deutsch, 한국어, Français, Español and Português.
 
 Core reading, study and teaching work offline, without an account. Optional online tools, such as an assistant connected to an external provider, send requests when you choose to use them. [See how optional study help works](docs/guide/12-study-help.md).
 
+### Linux downloads
+
+- **[Modern Linux .deb](https://github.com/pistio/abidingword/releases/download/v0.5.0/Abiding-Word-0.5.0-Linux-amd64.deb)**: tested on Parrot OS 7.5 and in Debian 13 and Ubuntu 24.04 LTS test containers.
+- **[Portable archive](https://github.com/pistio/abidingword/releases/download/v0.5.0/Abiding-Word-0.5.0-Linux-Portable-amd64.tar.gz)**: the same modern app, tested in a Fedora 44 container. Requires system GTK 3 and WebKitGTK 4.1. Not an RPM.
+
+> [!WARNING]
+> **Debian 12 compatibility download: the system WebKitGTK engine no longer receives Debian security fixes.** This is a compatibility option, not recommended for regular use. If you choose to use it, use trusted local files offline and keep optional online features off. Prefer a supported system. [Read Debian’s advisory](https://lists.debian.org/debian-security-announce/2026/msg00142.html) before [downloading the Debian 12 or Chromebook build](https://github.com/pistio/abidingword/releases/tag/v0.5.0#debian-12-compatibility-build-including-chromebook-linux).
+
+Linux downloads are x86-64 and update manually. [Install instructions and checksums](https://github.com/pistio/abidingword/releases/tag/v0.5.0#linux-downloads-x86-64).
+
 ## Help shape Abiding Word
 
 I’m Johannes Kim, the developer behind Abiding Word. It’s a one-person project, built with help from Codex and Claude Code. It’s still early in development, but I’ve made this release for real study and teaching, not just for trying out a demo.
 
-If you use it to prepare a lesson, a sermon or your own study, I’d like to hear what helped and what got in your way. [Share feedback or report a problem on GitHub](https://github.com/pistio/abidingword/issues). For a bug, include your app version, Windows version and the steps that led to it. Please leave out private study notes, backups and copyrighted files.
+If you use it to prepare a lesson, a sermon or your own study, I’d like to hear what helped and what got in your way. [Share feedback or report a problem on GitHub](https://github.com/pistio/abidingword/issues). For a bug, include your app version, operating system version and the steps that led to it. Please leave out private study notes, backups and copyrighted files.
 
 If you’d like to help fund future work, [support Abiding Word on Ko-fi](https://ko-fi.com/pistio). The app is free either way.
 
