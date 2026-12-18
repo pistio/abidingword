@@ -23,7 +23,9 @@
 
 ## 업데이트
 
-**0.5.0**은 [Windows와 Linux에서 직접 다운로드](https://github.com/pistio/abidingword/releases/tag/v0.5.0)하는 버전입니다. Windows 설치 파일은 안정판으로 표시되지만 안정판 자동 업데이트는 아직 제공되지 않습니다. Linux 다운로드에도 자동 업데이트가 없습니다. 새 버전을 설치하기 전에 작업을 백업하세요.
+0.5.0 이하 버전을 사용 중이라면 0.5.1을 한 번 직접 설치하세요. 0.5.1부터는 **설정 → 업데이트**에서 Windows용 Abiding Word 업데이트를 확인하고 바로 설치할 수 있습니다. Linux에서는 업데이트를 직접 설치해야 합니다. 업데이트하기 전에 작업을 백업해 주세요.
+
+[Windows 릴리스 안내](https://github.com/pistio/abidingword/releases/tag/v0.5.1) · [Linux 릴리스 안내](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux)
 
 **개발·테스트 버전**은 별도입니다. 그 채널용으로 구성한 빌드에서는 **설정 → 업데이트 → 업데이트 확인**에서 새 테스트 버전이 있는지 확인할 수 있습니다. 안정판을 출시해도 이 채널은 바뀌지 않습니다.
 

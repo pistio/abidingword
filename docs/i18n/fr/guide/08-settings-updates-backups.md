@@ -23,7 +23,9 @@ Ces liens mènent aux **Mises à jour**, à l’**Apparence**, aux **Traductions
 
 ## Mises à jour
 
-**0.5.0** se [télécharge manuellement pour Windows et Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.0). L’installateur Windows indique le canal stable, mais aucun flux de mise à jour automatique n’est encore disponible pour ce canal. Les téléchargements Linux ne proposent pas de mise à jour automatique. Sauvegardez votre travail avant d’installer une version ultérieure.
+Si vous utilisez la version 0.5.0 ou une version antérieure, installez manuellement la version 0.5.1 une seule fois. À partir de la 0.5.1, vous pouvez rechercher et installer les mises à jour d’Abiding Word pour Windows dans **Paramètres → Mises à jour**. Sous Linux, les mises à jour sont manuelles. Sauvegardez votre travail avant une mise à niveau.
+
+[Notes de version pour Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.1) · [Notes de version pour Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux)
 
 Le canal **Développement/Test** est distinct. Dans les versions configurées pour ce canal, **Paramètres → Mises à jour → Rechercher des mises à jour** vérifie si une nouvelle version de test est disponible. La publication stable ne modifie pas ce canal.
 

@@ -8,17 +8,17 @@
 
 ## Instalar Abiding Word
 
-Descarga [Abiding Word 0.5.0 para Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.0).
+Descarga [Abiding Word 0.5.1 para Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.1).
 
 1. Si ya usas Abiding Word, haz una copia completa en [**Configuración → Datos y copia de seguridad**](08-settings-updates-backups.md#copias-de-seguridad-manuales).
 2. Comprueba que el SHA-256 del instalador coincide con el publicado. El instalador no está firmado, por lo que Windows puede mostrar una advertencia de editor desconocido o de SmartScreen. Si el equipo bloquea las aplicaciones sin firmar o no puedes verificar la descarga, no continúes.
-3. Ejecuta el instalador y abre **Abiding Word** desde el menú Inicio. Se probó la actualización desde la versión preliminar de Windows, pero no el cambio desde una compilación de desarrollo o de pruebas.
+3. Ejecuta el instalador y abre **Abiding Word** desde el menú Inicio. Se probó la actualización desde la versión 0.5.0, pero no el cambio desde una compilación de desarrollo o de pruebas.
 
-Las Escrituras, el estudio y la enseñanza funcionan sin conexión una vez instalada la aplicación. Si falta Microsoft Edge WebView2, es posible que la instalación necesite conexión. Esta versión se instala manualmente; por ahora, el canal estable no se actualiza automáticamente.
+Las Escrituras, el estudio y la enseñanza funcionan sin conexión una vez instalada la aplicación. Si falta Microsoft Edge WebView2, es posible que la instalación necesite conexión. Si usas la versión 0.5.0 o una anterior, instala 0.5.1 manualmente una sola vez. A partir de la 0.5.1, puedes buscar e instalar actualizaciones de Abiding Word para Windows en **Configuración → Actualizaciones**.
 
 ### Linux (x86-64)
 
-Elige una [descarga para Linux de la versión 0.5.0](https://github.com/pistio/abidingword/releases/tag/v0.5.0#linux-downloads-x86-64). El paquete `.deb` moderno se probó en Parrot OS 7.5 y en contenedores de Debian 13 y Ubuntu 24.04 LTS. El archivo portátil se probó en un contenedor de Fedora 44, con GTK 3 y WebKitGTK 4.1 instalados en el sistema. En Linux, las actualizaciones son manuales.
+Elige una [descarga de Linux 0.5.1](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux). El paquete `.deb` para sistemas actuales requiere glibc 2.39 o posterior, GTK 3 y WebKitGTK 4.1, disponibles en Debian 13 y Ubuntu 24.04 LTS. El archivo portátil requiere las mismas bibliotecas del sistema. Se comprobó el arranque en Fedora 44. No es un RPM. En Linux, las actualizaciones son manuales. Haz una copia de seguridad de tu trabajo antes de actualizar.
 
 > [!WARNING]
 > **Debian 12 y Linux de Chromebook con Debian 12:** Debian ha dejado de publicar actualizaciones de seguridad para WebKitGTK en esa versión. La descarga de compatibilidad no se recomienda para el uso habitual. Si decides usarla, trabaja sin conexión con archivos locales de confianza y deja desactivadas las funciones en línea opcionales. [Lee el aviso de seguridad](https://lists.debian.org/debian-security-announce/2026/msg00142.html) antes de descargar. Todavía no hay versión para macOS.

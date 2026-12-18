@@ -53,4 +53,6 @@ path: **read the Word → understand it → teach it**.
 - **Six languages:** English, Deutsch, 한국어, Français, Español and Português.
 
 > [!NOTE]
-> This guide covers [Abiding Word 0.5.0 for Windows and Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.0). Features marked *planned* are not available yet.
+> This guide covers [Abiding Word 0.5.1](https://github.com/pistio/abidingword/releases/tag/v0.5.1). Features marked *planned* are not available yet.
+>
+> [Windows release notes](https://github.com/pistio/abidingword/releases/tag/v0.5.1) · [Linux release notes](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux)

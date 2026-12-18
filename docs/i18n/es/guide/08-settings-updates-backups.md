@@ -23,7 +23,9 @@ Al **añadir una Biblia** o **editar una plantilla** se abre una vista encima de
 
 ## Actualizaciones
 
-La versión **0.5.0** se [descarga manualmente para Windows y Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.0). El instalador de Windows se identifica como estable, pero aún no hay actualizaciones automáticas para ese canal. Los paquetes de Linux tampoco las incluyen. Haz una copia de seguridad antes de instalar una versión posterior.
+Si usas la versión 0.5.0 o una anterior, instala 0.5.1 manualmente una sola vez. A partir de la 0.5.1, puedes buscar e instalar actualizaciones de Abiding Word para Windows en **Configuración → Actualizaciones**. En Linux, las actualizaciones son manuales. Haz una copia de seguridad de tu trabajo antes de actualizar.
+
+[Notas de la versión para Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.1) · [Notas de la versión para Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux)
 
 El canal **Desarrollo/Pruebas** va por separado. En las compilaciones configuradas para él, **Configuración → Actualizaciones → Buscar actualizaciones** comprueba si hay una versión de pruebas más reciente. Publicar la versión estable no cambia ese canal.
 

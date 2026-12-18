@@ -49,4 +49,6 @@ Abiding Word es una aplicación de escritorio para estudiar la Biblia a fondo. S
 - **Seis idiomas:** English, Deutsch, 한국어, Français, Español y Português.
 
 > [!NOTE]
-> Esta guía cubre [Abiding Word 0.5.0 para Windows y Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.0). Las funciones que figuran como *previstas* aún no están disponibles.
+> Esta guía cubre [Abiding Word 0.5.1](https://github.com/pistio/abidingword/releases/tag/v0.5.1). Las funciones que figuran como *previstas* aún no están disponibles.
+>
+> [Notas de la versión para Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.1) · [Notas de la versión para Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux)

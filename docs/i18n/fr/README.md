@@ -11,7 +11,7 @@ Les captures d’Abiding Word 0.5.0 utilisent la Bible Louis Segond 1910 et des 
 
 Lisez la Bible en gardant vos notes et vos sources sous les yeux. Gardez une trace de vos découvertes et de leur provenance. Le moment venu, servez-vous de ce travail pour préparer un cours, une prédication ou une étude en groupe.
 
-**[Télécharger pour Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.0)** · [Téléchargements Linux](#linux-downloads) · [Lire le guide d’utilisation](guide/README.md) · [Donner votre avis](#help-shape-abiding-word)
+**[Télécharger pour Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.1)** · [Téléchargements Linux](#linux-downloads) · [Lire le guide d’utilisation](guide/README.md) · [Donner votre avis](#help-shape-abiding-word)
 
 **Gratuit à télécharger et à utiliser.** Aucun achat ni abonnement n’est nécessaire. Vous pouvez [soutenir le projet sur Ko-fi](https://ko-fi.com/pistio) si vous le souhaitez. Ce soutien est facultatif et ne donne accès à aucune fonctionnalité supplémentaire.
 
@@ -46,8 +46,8 @@ Jésus place ces commandements au cœur de la Loi et des Prophètes ([Matthieu 2
 
 ### Windows 11 x64
 
-1. **[Téléchargez Abiding Word 0.5.0](https://github.com/pistio/abidingword/releases/tag/v0.5.0)** en sélectionnant le programme d’installation Windows x64 dans **Assets**. La publication comprend aussi une somme de contrôle SHA-256.
-2. Pour une mise à niveau, [sauvegardez d’abord vos études](guide/08-settings-updates-backups.md#backups-by-hand). Il s’agit de la version stable actuelle, mais l’installateur n’est pas signé : Windows peut afficher un avertissement SmartScreen ou indiquer que l’éditeur est inconnu. Installez-le manuellement. La version stable ne propose pas encore de mises à jour automatiques.
+1. **[Téléchargez Abiding Word 0.5.1](https://github.com/pistio/abidingword/releases/tag/v0.5.1)** en sélectionnant le programme d’installation Windows x64 dans **Assets**. La publication comprend aussi une somme de contrôle SHA-256.
+2. Pour une mise à niveau, [sauvegardez d’abord vos études](guide/08-settings-updates-backups.md#backups-by-hand). Il s’agit de la version stable actuelle, mais l’installateur n’est pas signé : Windows peut afficher un avertissement SmartScreen ou indiquer que l’éditeur est inconnu. Si vous utilisez la version 0.5.0 ou une version antérieure, installez manuellement la version 0.5.1 une seule fois. À partir de la 0.5.1, vous pouvez rechercher et installer les mises à jour d’Abiding Word pour Windows dans **Paramètres → Mises à jour**.
 3. Ouvrez l’application, choisissez **Ajouter une Bible** et essayez Jean 15. L’interface est disponible en français, anglais, allemand, coréen, espagnol et portugais.
 
 Les fonctions essentielles de lecture, d’étude et d’enseignement fonctionnent hors ligne, sans compte. Les outils en ligne facultatifs, par exemple un assistant relié à un fournisseur externe, n’envoient des requêtes que lorsque vous décidez de les utiliser. [Découvrez comment fonctionne l’aide à l’étude](guide/12-study-help.md).
@@ -55,13 +55,13 @@ Les fonctions essentielles de lecture, d’étude et d’enseignement fonctionne
 <a id="linux-downloads"></a>
 ### Téléchargements Linux
 
-- **[Paquet .deb Linux moderne](https://github.com/pistio/abidingword/releases/download/v0.5.0/Abiding-Word-0.5.0-Linux-amd64.deb)** : testé sur Parrot OS 7.5 et dans des conteneurs Debian 13 et Ubuntu 24.04 LTS.
-- **[Archive portable](https://github.com/pistio/abidingword/releases/download/v0.5.0/Abiding-Word-0.5.0-Linux-Portable-amd64.tar.gz)** : la même application moderne, testée dans un conteneur Fedora 44. Nécessite GTK 3 et WebKitGTK 4.1 sur le système. Ce n’est pas un RPM.
+- **[Paquet .deb Linux moderne](https://github.com/pistio/abidingword/releases/download/v0.5.1-linux/Abiding-Word-0.5.1-Linux-amd64.deb)** : Le paquet `.deb` pour les systèmes récents nécessite glibc 2.39 ou une version ultérieure, GTK 3 et WebKitGTK 4.1, disponibles notamment sous Debian 13 et Ubuntu 24.04 LTS.
+- **[Archive portable](https://github.com/pistio/abidingword/releases/download/v0.5.1-linux/Abiding-Word-0.5.1-Linux-Portable-amd64.tar.gz)** : L’archive portable nécessite les mêmes bibliothèques système. Le démarrage a été vérifié sous Fedora 44. Ce n’est pas un paquet RPM.
 
 > [!WARNING]
-> **Téléchargement compatible avec Debian 12 : le moteur WebKitGTK du système ne reçoit plus de correctifs de sécurité de Debian.** Cette version de compatibilité n’est pas recommandée pour un usage courant. Si vous choisissez de l’utiliser, travaillez hors ligne avec des fichiers locaux de confiance et laissez les fonctions en ligne facultatives désactivées. Préférez un système encore pris en charge. [Consultez l’avis de Debian](https://lists.debian.org/debian-security-announce/2026/msg00142.html) avant de [télécharger la version pour Debian 12 ou Chromebook](https://github.com/pistio/abidingword/releases/tag/v0.5.0#debian-12-compatibility-build-including-chromebook-linux).
+> **Téléchargement compatible avec Debian 12 : le moteur WebKitGTK du système ne reçoit plus de correctifs de sécurité de Debian.** Cette version de compatibilité n’est pas recommandée pour un usage courant. Si vous choisissez de l’utiliser, travaillez hors ligne avec des fichiers locaux de confiance et laissez les fonctions en ligne facultatives désactivées. Préférez un système encore pris en charge. [Consultez l’avis de Debian](https://lists.debian.org/debian-security-announce/2026/msg00142.html) avant de [télécharger la version pour Debian 12 ou Chromebook](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux#debian-12-and-chromebook-linux-compatibility).
 
-Les téléchargements Linux sont destinés aux systèmes x86-64. Les mises à jour sont manuelles. [Instructions d’installation et sommes de contrôle](https://github.com/pistio/abidingword/releases/tag/v0.5.0#linux-downloads-x86-64).
+Les téléchargements Linux sont destinés aux systèmes x86-64. Les mises à jour sont manuelles. [Instructions d’installation et sommes de contrôle](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux).
 
 <a id="help-shape-abiding-word"></a>
 ## Contribuer à l’évolution d’Abiding Word
@@ -78,4 +78,4 @@ Ce dépôt public regroupe les téléchargements, la documentation et les retour
 
 [Consignes pour les messages publics](feedback.md)
 
-[Notes de la version 0.5.0](release-0.5.0.md)
+[Notes de version pour Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.1) · [Notes de version pour Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux)
