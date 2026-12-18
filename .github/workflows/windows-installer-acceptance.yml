@@ -3,10 +3,12 @@ on:
   push:
     branches: [release-check/windows-0.5.1]
     paths: ['.github/workflows/windows-installer-acceptance.yml']
-permissions:
-  contents: read
+permissions: {}
 jobs:
   installer-upgrade:
+    # Draft assets require maintainership access.
+    permissions:
+      contents: write
     runs-on: windows-2025
     timeout-minutes: 8
     steps:
