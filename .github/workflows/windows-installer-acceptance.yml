@@ -1,0 +1,69 @@
+name: Windows installer acceptance
+on:
+  push:
+    branches: [release-check/windows-0.5.1]
+    paths: ['.github/workflows/windows-installer-acceptance.yml']
+permissions:
+  contents: read
+jobs:
+  installer-upgrade:
+    runs-on: windows-2025
+    timeout-minutes: 8
+    steps:
+      - name: Verify and execute the exact installers
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if ($env:GITHUB_ACTIONS -ne 'true' -or $env:RUNNER_ENVIRONMENT -ne 'github-hosted' -or !$env:RUNNER_TEMP) { throw 'Requires an ephemeral hosted runner' }
+          $test = Join-Path $env:RUNNER_TEMP 'abidingword-installer-acceptance'
+          $null = New-Item -ItemType Directory -Path $test
+          $old = Join-Path $test 'old.exe'
+          $new = Join-Path $test 'candidate.exe'
+          $install = Join-Path $test 'installed'
+          $exe = Join-Path $install 'abiding-word.exe'
+          $env:ABIDING_WORD_DATA_DIR = Join-Path $test 'data'
+          $env:WEBVIEW2_USER_DATA_FOLDER = Join-Path $test 'webview'
+          $db = Join-Path $env:ABIDING_WORD_DATA_DIR 'database\abiding-word.db'
+          $headers = @{Authorization="Bearer $env:GH_TOKEN";Accept='application/octet-stream';'X-GitHub-Api-Version'='2022-11-28'}
+          Invoke-WebRequest 'https://api.github.com/repos/pistio/abidingword/releases/assets/901652420' -Headers $headers -OutFile $new -TimeoutSec 60
+          Invoke-WebRequest 'https://github.com/pistio/abidingword/releases/download/v0.5.0/Abiding-Word-0.5.0-Windows-x64-setup.exe' -OutFile $old -TimeoutSec 60
+          Remove-Item Env:GH_TOKEN
+          if ((Get-FileHash $new).Hash -ne '84FFE25C9010DDD72D995EE8F7A7D3904B457CD0B14A820F80F2DFDFCB63D006') { throw 'Candidate installer hash mismatch' }
+          if ((Get-FileHash $old).Hash -ne '23F4B86119F4C724F75FEF699CCAEB151365DB47980D756487212B2625D78EBE') { throw 'Public baseline installer hash mismatch' }
+          function Run-Setup($file) {
+            $p = Start-Process -FilePath $file -ArgumentList @('/S','/NS',"/D=$install") -WindowStyle Hidden -PassThru
+            if (!$p.WaitForExit(120000)) { $p.Kill($true); throw 'Setup timeout' }
+            if ($p.ExitCode) { throw "Setup exit code: $($p.ExitCode)" }
+            if (!(Test-Path -LiteralPath $exe)) { throw 'Setup did not install app in the disposable directory' }
+          }
+          function Run-App {
+            $p = Start-Process -FilePath $exe -WorkingDirectory $install -PassThru
+            try {
+              $end = [DateTime]::UtcNow.AddSeconds(50)
+              do {
+                $p.Refresh()
+                if ($p.HasExited) { throw "App startup exit code: $($p.ExitCode)" }
+                if ($p.MainWindowHandle -ne [IntPtr]::Zero -and (Test-Path -LiteralPath $db)) { break }
+                Start-Sleep -Milliseconds 250
+              } while ([DateTime]::UtcNow -lt $end)
+              if ($p.MainWindowHandle -eq [IntPtr]::Zero -or !(Test-Path -LiteralPath $db)) { throw 'App did not open the disposable profile' }
+              if (!$p.CloseMainWindow() -or !$p.WaitForExit(15000) -or $p.ExitCode) { throw 'App did not close normally' }
+            } finally {
+              if (!$p.HasExited) { $p.Kill($true) }
+              $p.Dispose()
+            }
+          }
+          Run-Setup $old
+          Run-App
+          'Public Windows 0.5.0 setup and isolated startup passed.'
+          Run-Setup $new
+          if ((Get-FileHash $exe).Hash -ne 'A84614EE4C87C64F3D3DA3EE8983D2225F23DE683EA9BCD7422C15DFBC61C22B') { throw 'Installed executable hash mismatch' }
+          $registry = Get-ItemProperty -LiteralPath 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\Abiding Word'
+          if ($registry.DisplayVersion -ne '0.5.1') { throw 'Installed product version mismatch' }
+          $resourceCount = @(Get-ChildItem -LiteralPath (Join-Path $install 'scripture'),(Join-Path $install 'licenses') -Recurse -File).Count
+          if ($resourceCount -ne 22) { throw "Installed resource count mismatch: $resourceCount" }
+          Run-App
+          Run-App
+          'Windows 0.5.1 actual installer upgrade and two isolated launches passed. Checksum and 22 installed resources verified.'
