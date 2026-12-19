@@ -13,7 +13,11 @@ Lee con la Biblia, tus apuntes y tus fuentes a la vista. Anota lo que descubres 
 
 **[Descargar para Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.2)** · [Descargas para Linux](#descargas-para-linux) · [Leer la guía de usuario](guide/README.md) · [Enviar comentarios](#ayuda-a-mejorar-abiding-word)
 
-**Descarga y uso gratuitos.** No hace falta comprar nada ni suscribirse. Si quieres, puedes [apoyar el proyecto en Ko-fi](https://ko-fi.com/pistio). Tu aportación es voluntaria y no da acceso a funciones adicionales.
+**Abiding Word es una aplicación completa y gratuita para estudiar y enseñar la Biblia, y seguirá siéndolo.** Las funciones que hoy son gratuitas no pasarán a ser de pago, y las mejoras de las herramientas principales de estudio y enseñanza también seguirán siendo gratuitas.
+
+En el futuro, podrán ofrecerse por separado para su compra complementos opcionales, así como determinadas traducciones de la Biblia y recursos de estudio con sus propias licencias. Cada elemento de pago y su precio se indicarán claramente. Estas compras no serán necesarias para utilizar plenamente la aplicación gratuita.
+
+Si quieres, puedes [apoyar el proyecto en Ko-fi](https://ko-fi.com/pistio). Tu aportación es voluntaria y no desbloquea funciones.
 
 [Lee las Escrituras](#lee-las-escrituras) · [Estudia con tus fuentes](#estudia-con-tus-fuentes) · [Enseña y presenta](#enseña-y-presenta) · [Instalación y primeros pasos](#instalación-y-primeros-pasos)
 

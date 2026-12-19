@@ -11,7 +11,11 @@ Read with your Bible, notes and sources side by side. Keep track of what you fou
 
 **[Download for Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.2)** · [Linux downloads](#linux-downloads) · [Read the user guide](docs/guide/README.md) · [Share feedback](#help-shape-abiding-word)
 
-**Free to download and use.** No purchase or subscription is required. [Support the project on Ko-fi](https://ko-fi.com/pistio) if you’d like; sponsorship is optional and doesn’t unlock features.
+**The complete Bible study and teaching app is free and will remain free.** Existing free capabilities will not move behind a paywall. Future improvements to the core study and teaching tools will also remain free.
+
+Optional plugins and separately licensed Bible translations and reference resources may be offered for purchase in the future. They will be clearly identified and priced separately, and are not required to use the complete free app.
+
+[Support the project on Ko-fi](https://ko-fi.com/pistio) if you’d like; sponsorship is optional and doesn’t unlock features.
 
 [Read Scripture](#read-scripture) · [Study with your sources](#study-with-your-sources) · [Teach and present](#teach-and-present) · [Install and get started](#install-and-get-started)
 
