@@ -11,7 +11,7 @@ As capturas do Abiding Word 0.5.0 usam a [Bíblia Livre](https://ebible.org/find
 
 Leia com a Bíblia, suas anotações e suas fontes lado a lado. Registre o que descobriu e onde encontrou cada informação. Na hora de ensinar, use esse trabalho para preparar uma aula, um sermão ou um estudo em grupo.
 
-**[Baixe para Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.1)** · [Downloads para Linux](#downloads-para-linux) · [Leia o guia do usuário](guide/README.md) · [Envie sua opinião](#ajude-a-melhorar-o-abiding-word)
+**[Baixe para Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.2)** · [Downloads para Linux](#downloads-para-linux) · [Leia o guia do usuário](guide/README.md) · [Envie sua opinião](#ajude-a-melhorar-o-abiding-word)
 
 **Gratuito para baixar e usar.** Não é preciso pagar nem assinar. Se quiser, [apoie o projeto no Ko-fi](https://ko-fi.com/pistio). O apoio é opcional e não desbloqueia recursos.
 
@@ -42,21 +42,20 @@ Jesus coloca esses mandamentos no centro da Lei e dos Profetas ([Mateus 22:36–
 
 ### Windows 11 x64
 
-1. **[Baixe o Abiding Word 0.5.1](https://github.com/pistio/abidingword/releases/tag/v0.5.1)** e escolha o instalador para Windows x64 em **Assets**. A página da versão também fornece a soma de verificação SHA-256.
-2. Se estiver atualizando, [faça primeiro um backup dos seus estudos](guide/08-settings-updates-backups.md#backups-manuais). Esta é a versão estável atual, mas o instalador não tem assinatura digital do Windows. Por isso, o sistema pode exibir um aviso de fornecedor desconhecido ou do SmartScreen. Se você usa a versão 0.5.0 ou anterior, instale a 0.5.1 manualmente uma única vez. A partir da 0.5.1, você pode verificar e instalar atualizações do Abiding Word para Windows em **Configurações → Atualizações**.
+1. **[Baixe o Abiding Word 0.5.2](https://github.com/pistio/abidingword/releases/tag/v0.5.2)** e escolha o instalador para Windows x64 em **Assets**. A página da versão também fornece a soma de verificação SHA-256.
+2. Se estiver atualizando, [faça primeiro um backup dos seus estudos](guide/08-settings-updates-backups.md#backups-manuais). Esta é a versão estável atual, mas o instalador não tem assinatura digital do Windows. Por isso, o sistema pode exibir um aviso de fornecedor desconhecido ou do SmartScreen. Instale esta versão manualmente.
 3. Abra o programa, escolha **Adicionar uma Bíblia** e experimente ler João 15. A interface está disponível em English, Deutsch, 한국어, Français, Español e Português.
 
 A leitura, o estudo e a preparação do ensino funcionam sem internet e sem conta. Recursos on-line opcionais, como um assistente conectado a um provedor externo, enviam solicitações quando você decide usá-los. [Entenda como funciona a ajuda opcional para o estudo](guide/12-study-help.md).
 
 ### Downloads para Linux
 
-- **[Pacote .deb para Linux recente](https://github.com/pistio/abidingword/releases/download/v0.5.1-linux/Abiding-Word-0.5.1-Linux-amd64.deb)**: O pacote `.deb` para sistemas recentes exige glibc 2.39 ou superior, GTK 3 e WebKitGTK 4.1, disponíveis no Debian 13 e no Ubuntu 24.04 LTS.
-- **[Arquivo portátil](https://github.com/pistio/abidingword/releases/download/v0.5.1-linux/Abiding-Word-0.5.1-Linux-Portable-amd64.tar.gz)**: O arquivo portátil exige as mesmas bibliotecas do sistema. A inicialização foi verificada no Fedora 44. Não é um pacote RPM.
+- **[Pacote .deb para Linux recente](https://github.com/pistio/abidingword/releases/download/v0.5.2-linux/Abiding-Word_0.5.2_amd64.deb)**: O pacote `.deb` para sistemas recentes exige glibc 2.39 ou superior, GTK 3 e WebKitGTK 4.1, disponíveis no Debian 13 e no Ubuntu 24.04 LTS.
 
 > [!WARNING]
-> **Versão de compatibilidade com Debian 12: o WebKitGTK do sistema não recebe mais correções de segurança do Debian.** É uma alternativa de compatibilidade, não recomendada para uso regular. Se optar por usá-la, trabalhe sem internet com arquivos locais de confiança e deixe os recursos on-line opcionais desativados. Prefira um sistema com suporte. [Leia o aviso do Debian](https://lists.debian.org/debian-security-announce/2026/msg00142.html) antes de [baixar a versão para Debian 12 ou Chromebook](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux#debian-12-and-chromebook-linux-compatibility).
+> **0.5.1 · Versão de compatibilidade com Debian 12: o WebKitGTK do sistema não recebe mais correções de segurança do Debian.** É uma alternativa de compatibilidade, não recomendada para uso regular. Se optar por usá-la, trabalhe sem internet com arquivos locais de confiança e deixe os recursos on-line opcionais desativados. Prefira um sistema com suporte. [Leia o aviso do Debian](https://lists.debian.org/debian-security-announce/2026/msg00142.html) antes de [baixar a versão para Debian 12 ou Chromebook](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux#debian-12-and-chromebook-linux-compatibility).
 
-Os downloads para Linux são para x86-64, com atualização manual. [Instruções de instalação e somas de verificação](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux).
+Os downloads para Linux são para x86-64, com atualização manual. [Instruções de instalação e somas de verificação](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux).
 
 ## Ajude a melhorar o Abiding Word
 
@@ -72,4 +71,4 @@ Este repositório público reúne downloads, documentação e sugestões de usu�
 
 [Orientações para relatos públicos](feedback.md)
 
-[Notas da versão para Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.1) · [Notas da versão para Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux)
+[Notas da versão para Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.2) · [Notas da versão para Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux)

@@ -6,7 +6,7 @@
 
 <h1 align="center">Abiding Word 사용자 안내서</h1>
 
-이미지는 Abiding Word 0.5.0에서 대한성서공회 성경전서 개역한글판(1961년)과 안내서용 예시 자료를 사용해 촬영했습니다.
+이미지는 Abiding Word
 
 
 <p align="center"><em>부지런히 공부하고, 사랑으로 가르칩니다.</em></p>
@@ -49,6 +49,6 @@ Abiding Word는 성경을 깊이 공부하는 데 쓰는 데스크톱 앱입니�
 - **여섯 가지 화면 언어:** English, Deutsch, 한국어, Français, Español, Português.
 
 > [!NOTE]
-> 이 안내서는 [Abiding Word 0.5.1](https://github.com/pistio/abidingword/releases/tag/v0.5.1)을 기준으로 합니다. *예정*이라고 표시한 기능은 아직 사용할 수 없습니다.
+> 이 안내서는 [Abiding Word 0.5.2](https://github.com/pistio/abidingword/releases/tag/v0.5.2)을 기준으로 합니다. *예정*이라고 표시한 기능은 아직 사용할 수 없습니다.
 >
-> [Windows 릴리스 안내](https://github.com/pistio/abidingword/releases/tag/v0.5.1) · [Linux 릴리스 안내](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux)
+> [Windows 릴리스 안내](https://github.com/pistio/abidingword/releases/tag/v0.5.2) · [Linux 릴리스 안내](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux)

@@ -8,17 +8,17 @@
 
 ## Instale o Abiding Word
 
-Baixe o [Abiding Word 0.5.1 para Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.1).
+Baixe o [Abiding Word 0.5.2 para Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.2).
 
 1. Se já usa o Abiding Word, faça um backup completo em [**Configurações → Dados e cópia de segurança**](08-settings-updates-backups.md#backups-manuais).
 2. Compare o SHA-256 do instalador com o publicado na página da versão. Como o instalador não tem assinatura digital, o Windows pode exibir um aviso de fornecedor desconhecido ou do SmartScreen. Se o seu dispositivo bloquear programas sem assinatura, ou se você não conseguir verificar o download, não prossiga.
-3. Execute o instalador e abra o **Abiding Word** pelo menu Iniciar. A atualização a partir da versão 0.5.0 foi testada. A migração de uma versão de desenvolvimento ou teste não fez parte do teste.
+3. Execute o instalador e abra o **Abiding Word** pelo menu Iniciar.
 
-Com o programa instalado, a leitura da Bíblia, os estudos e a preparação do ensino funcionam sem internet. A instalação pode precisar de internet se o Microsoft Edge WebView2 não estiver instalado. Se você usa a versão 0.5.0 ou anterior, instale a 0.5.1 manualmente uma única vez. A partir da 0.5.1, você pode verificar e instalar atualizações do Abiding Word para Windows em **Configurações → Atualizações**.
+Com o programa instalado, a leitura da Bíblia, os estudos e a preparação do ensino funcionam sem internet. A instalação pode precisar de internet se o Microsoft Edge WebView2 não estiver instalado. Instale esta versão manualmente.
 
 ### Linux (x86-64)
 
-Escolha um [download para Linux da versão 0.5.1](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux). O pacote `.deb` para sistemas recentes exige glibc 2.39 ou superior, GTK 3 e WebKitGTK 4.1, disponíveis no Debian 13 e no Ubuntu 24.04 LTS. O arquivo portátil exige as mesmas bibliotecas do sistema. A inicialização foi verificada no Fedora 44. Não é um pacote RPM. No Linux, as atualizações são manuais. Faça um backup do seu trabalho antes de atualizar.
+Escolha um [download para Linux da versão 0.5.2](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux). Use o pacote .deb em sistemas com suporte, como Debian 13 ou Ubuntu 24.04 LTS. Instale as atualizações manualmente e faça antes um backup do seu trabalho.
 
 > [!WARNING]
 > **Debian 12 e Chromebook com Debian 12 no Linux:** o WebKitGTK não recebe mais correções de segurança do Debian 12. O download de compatibilidade não é recomendado para uso regular. Se optar por ele, trabalhe sem internet com arquivos locais de confiança e deixe os recursos on-line opcionais desligados. [Leia o aviso de segurança](https://lists.debian.org/debian-security-announce/2026/msg00142.html) antes de baixar.

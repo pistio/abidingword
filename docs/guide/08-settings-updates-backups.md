@@ -33,9 +33,9 @@ stays behind, exactly as you left it. Close them with **Cancel**/**Back** or
 
 ## Updates
 
-Install 0.5.1 manually once if you’re on 0.5.0 or earlier. From 0.5.1 on, check for and install future Abiding Word updates in **Settings → Updates**. Linux updates are manual. Back up your work before upgrading.
+Install this release manually. Linux updates are manual. Back up your work before upgrading.
 
-[Windows release notes](https://github.com/pistio/abidingword/releases/tag/v0.5.1) · [Linux release notes](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux)
+[Windows release notes](https://github.com/pistio/abidingword/releases/tag/v0.5.2) · [Linux release notes](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux)
 
 **Development/Test** is separate. In builds configured for that channel, **Settings → Updates → Check for updates** checks for a newer test version. Nothing changes in that channel as a result of the Stable release.
 

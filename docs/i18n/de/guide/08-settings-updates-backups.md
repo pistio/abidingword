@@ -16,9 +16,9 @@ Jeder Bereich hat eine Zeile mit Namen und Status. Klicke darauf oder drücke **
 
 ## Updates
 
-Nutzt du Version 0.5.0 oder älter, installiere 0.5.1 einmal von Hand. Ab 0.5.1 kannst du unter **Einstellungen → Updates** nach Updates für Abiding Word suchen und sie direkt installieren. Unter Linux installierst du Updates manuell. Sichere deine Arbeit vor einem Upgrade.
+Installiere diese Version manuell. Unter Linux installierst du Updates manuell. Sichere deine Arbeit vor einem Upgrade.
 
-[Versionshinweise für Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.1) · [Versionshinweise für Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux)
+[Versionshinweise für Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.2) · [Versionshinweise für Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux)
 
 **Entwicklung/Test** ist ein eigener Kanal. In den dafür vorgesehenen Testversionen prüfst du über **Einstellungen → Updates → Nach Updates suchen**, ob eine neuere Testversion vorliegt. Die stabile Veröffentlichung ändert an diesem Kanal nichts. Lesen, Studieren und Lehrvorbereitung erfordern im Kern keine Internetverbindung.
 

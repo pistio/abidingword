@@ -23,9 +23,9 @@ Ces liens mènent aux **Mises à jour**, à l’**Apparence**, aux **Traductions
 
 ## Mises à jour
 
-Si vous utilisez la version 0.5.0 ou une version antérieure, installez manuellement la version 0.5.1 une seule fois. À partir de la 0.5.1, vous pouvez rechercher et installer les mises à jour d’Abiding Word pour Windows dans **Paramètres → Mises à jour**. Sous Linux, les mises à jour sont manuelles. Sauvegardez votre travail avant une mise à niveau.
+Installez cette version manuellement. Sous Linux, les mises à jour sont manuelles. Sauvegardez votre travail avant une mise à niveau.
 
-[Notes de version pour Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.1) · [Notes de version pour Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux)
+[Notes de version pour Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.2) · [Notes de version pour Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux)
 
 Le canal **Développement/Test** est distinct. Dans les versions configurées pour ce canal, **Paramètres → Mises à jour → Rechercher des mises à jour** vérifie si une nouvelle version de test est disponible. La publication stable ne modifie pas ce canal.
 

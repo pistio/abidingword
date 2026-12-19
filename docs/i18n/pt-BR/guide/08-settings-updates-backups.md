@@ -16,9 +16,9 @@ Os atalhos dão acesso a atualizações, aparência, textos bíblicos, fontes, m
 
 ## Atualizações
 
-Se você usa a versão 0.5.0 ou anterior, instale a 0.5.1 manualmente uma única vez. A partir da 0.5.1, você pode verificar e instalar atualizações do Abiding Word para Windows em **Configurações → Atualizações**. No Linux, as atualizações são manuais. Faça um backup do seu trabalho antes de atualizar.
+Instale esta versão manualmente. No Linux, as atualizações são manuais. Faça um backup do seu trabalho antes de atualizar.
 
-[Notas da versão para Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.1) · [Notas da versão para Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux)
+[Notas da versão para Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.2) · [Notas da versão para Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux)
 
 O canal de desenvolvimento/teste é separado. Em versões configuradas para ele, **Configurações → Atualizações** permite verificar se há uma nova versão de teste. A versão estável não altera esse canal. Os principais recursos de leitura, estudo e ensino funcionam sem internet.
 

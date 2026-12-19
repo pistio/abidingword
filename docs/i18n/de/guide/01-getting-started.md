@@ -8,17 +8,17 @@
 
 ## Abiding Word installieren
 
-Lade [Abiding Word 0.5.1 für Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.1) herunter.
+Lade [Abiding Word 0.5.2 für Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.2) herunter.
 
 1. Wenn du Abiding Word bereits benutzt, erstelle unter [**Einstellungen → Daten und Sicherung**](08-settings-updates-backups.md#backups-by-hand) eine vollständige Sicherung.
 2. Vergleiche die SHA-256-Prüfsumme mit der veröffentlichten Prüfsumme. Das Installationsprogramm ist nicht signiert. Windows zeigt möglicherweise eine SmartScreen-Warnung an oder meldet einen unbekannten Herausgeber. Wenn dein Gerät unsignierte Apps blockiert oder du die Datei nicht überprüfen kannst, brich ab.
-3. Führe die Installation aus und öffne **Abiding Word** über das Startmenü. Das Upgrade von 0.5.0 wurde geprüft. Der Wechsel von einer Entwicklungs- oder Testversion war nicht Teil der Prüfung.
+3. Führe die Installation aus und öffne **Abiding Word** über das Startmenü.
 
-Nach der Installation funktionieren Bibel, Studien und Lehreinheiten offline. Die Installation benötigt unter Umständen Internetzugang, wenn Microsoft Edge WebView2 fehlt. Nutzt du Version 0.5.0 oder älter, installiere 0.5.1 einmal von Hand. Ab 0.5.1 kannst du unter **Einstellungen → Updates** nach Updates für Abiding Word suchen und sie direkt installieren.
+Nach der Installation funktionieren Bibel, Studien und Lehreinheiten offline. Die Installation benötigt unter Umständen Internetzugang, wenn Microsoft Edge WebView2 fehlt. Installiere diese Version manuell.
 
 ### Linux (x86-64)
 
-Wähle einen [Linux-Download für 0.5.1](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux). Das `.deb` für aktuelle Systeme benötigt glibc ab 2.39, GTK 3 und WebKitGTK 4.1, wie sie etwa Debian 13 und Ubuntu 24.04 LTS bereitstellen. Das portable Archiv benötigt dieselben Systembibliotheken. Der Start wurde unter Fedora 44 geprüft. Es ist kein RPM-Paket. Unter Linux installierst du Updates manuell. Sichere deine Arbeit vor einem Upgrade.
+Wähle einen [Linux-Download für 0.5.2](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux). Das .deb ist für unterstützte Systeme wie Debian 13 oder Ubuntu 24.04 LTS vorgesehen. Installiere Linux-Updates manuell und sichere vor einem Update deine Arbeit.
 
 > [!WARNING]
 > **Debian 12 und Chromebook-Linux mit Debian 12:** Debian liefert für WebKitGTK in dieser Version keine Sicherheitsupdates mehr. Der separate Kompatibilitätsdownload ist nicht für den regelmäßigen Gebrauch empfohlen. Wenn du ihn trotzdem nutzt, arbeite offline mit vertrauenswürdigen lokalen Dateien und lass optionale Online-Funktionen ausgeschaltet. Lies vor dem Download den [Sicherheitshinweis](https://lists.debian.org/debian-security-announce/2026/msg00142.html). Für macOS gibt es noch keine Version.
