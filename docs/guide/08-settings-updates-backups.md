@@ -33,7 +33,11 @@ stays behind, exactly as you left it. Close them with **Cancel**/**Back** or
 
 ## Updates
 
-Install 0.5.1 manually once if you’re on 0.5.0 or earlier. From 0.5.1 on, check for and install future Abiding Word updates in **Settings → Updates**. Linux updates are manual. Back up your work before upgrading.
+**Stable — Windows:** If you are using version 0.5.0 or earlier, install 0.5.1 manually once. From 0.5.1 onwards, you can check for and install future Windows updates in **Settings → Updates**.
+
+**Linux:** Updates remain manual.
+
+Back up your work before upgrading.
 
 [Windows release notes](https://github.com/pistio/abidingword/releases/tag/v0.5.1) · [Linux release notes](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux)
 
