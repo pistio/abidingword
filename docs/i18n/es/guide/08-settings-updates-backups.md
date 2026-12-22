@@ -23,9 +23,9 @@ Al **añadir una Biblia** o **editar una plantilla** se abre una vista encima de
 
 ## Actualizaciones
 
-Instala esta versión manualmente. En Linux, las actualizaciones son manuales. Haz una copia de seguridad de tu trabajo antes de actualizar.
+En Windows, utiliza **Configuración → Actualizaciones → Buscar actualizaciones**. En Linux, las actualizaciones son manuales. Haz una copia de seguridad de tu trabajo antes de actualizar.
 
-[Notas de la versión para Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.2) · [Notas de la versión para Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux)
+[Notas de la versión para Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.3) · [Notas de la versión para Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.3-linux)
 
 El canal **Desarrollo/Pruebas** va por separado. En las compilaciones configuradas para él, **Configuración → Actualizaciones → Buscar actualizaciones** comprueba si hay una versión de pruebas más reciente. Publicar la versión estable no cambia ese canal.
 
@@ -113,7 +113,13 @@ La sección **Avanzado** contiene la dirección del servicio. Solo necesitas cam
 
 Pulsa **Guardar** para aplicar las opciones adicionales. La activación o desactivación del asistente, la elección del servicio, el guardado de la clave y la comprobación de la conexión se guardan automáticamente.
 
+## Complementos opcionales
+
+Descarga el [complemento gratuito de Markdown y Joplin](https://github.com/pistio/abidingword/releases/download/v0.5.3/markdown-joplin.awplugin). En **Configuración → Complementos**, elige **Añadir complemento…** e instala el archivo. En Estudio o Enseñanza puedes guardar o abrir archivos Markdown editables, o conectar un cuaderno privado de Joplin. Las transferencias son manuales y las versiones distintas se conservan. Cierra el aviso de código copiado en Joplin antes de elegir **Buscar cuadernos** en Abiding Word. Al quitar el complemento, se conservan tus documentos y notas de Joplin. Instala este archivo en Abiding Word, no en Joplin. El Markdown editable funciona sin Joplin.
+
 ## Datos y copia de seguridad
+
+Una copia completa restaura tu trabajo en Abiding Word, pero no los complementos instalados. Vuelve a descargarlos e instalarlos después de restaurar y conecta Joplin de nuevo si lo utilizas. Abiding Word no hace copias de las notas propias de Joplin.
 
 Importar o exportar un proyecto, guardar una copia completa y recuperar una copia automática son acciones distintas.
 

@@ -49,6 +49,6 @@ Abiding Word는 성경을 깊이 공부하는 데 쓰는 데스크톱 앱입니�
 - **여섯 가지 화면 언어:** English, Deutsch, 한국어, Français, Español, Português.
 
 > [!NOTE]
-> 이 안내서는 [Abiding Word 0.5.2](https://github.com/pistio/abidingword/releases/tag/v0.5.2)을 기준으로 합니다. *예정*이라고 표시한 기능은 아직 사용할 수 없습니다.
+> 이 안내서는 [Abiding Word 0.5.3](https://github.com/pistio/abidingword/releases/tag/v0.5.3)을 기준으로 합니다. *예정*이라고 표시한 기능은 아직 사용할 수 없습니다.
 >
-> [Windows 릴리스 안내](https://github.com/pistio/abidingword/releases/tag/v0.5.2) · [Linux 릴리스 안내](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux)
+> [Windows 릴리스 안내](https://github.com/pistio/abidingword/releases/tag/v0.5.3) · [Linux 릴리스 안내](https://github.com/pistio/abidingword/releases/tag/v0.5.3-linux)

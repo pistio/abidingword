@@ -8,17 +8,17 @@
 
 ## Installer Abiding Word
 
-Téléchargez [Abiding Word 0.5.2 pour Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.2).
+Téléchargez [Abiding Word 0.5.3 pour Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.3).
 
 1. Si vous utilisez déjà Abiding Word, faites une sauvegarde complète depuis [**Paramètres → Données et sauvegarde**](08-settings-updates-backups.md#backups-by-hand).
 2. Vérifiez le programme d’installation à l’aide de la somme de contrôle SHA-256 publiée. Le programme n’est pas signé : Windows peut afficher un avertissement SmartScreen ou indiquer que l’éditeur est inconnu. Si votre appareil bloque les applications non signées ou si vous ne pouvez pas vérifier le téléchargement, arrêtez-vous.
 3. Lancez le programme d’installation puis ouvrez **Abiding Word** depuis le menu Démarrer.
 
-Une fois l’application installée, la lecture des Écritures, l’étude et la préparation des enseignements fonctionnent hors ligne. Le programme d’installation peut avoir besoin d’Internet si Microsoft Edge WebView2 manque. Installez cette version manuellement.
+Une fois l’application installée, la lecture des Écritures, l’étude et la préparation des enseignements fonctionnent hors ligne. Le programme d’installation peut avoir besoin d’Internet si Microsoft Edge WebView2 manque. Si vous utilisez déjà Abiding Word sous Windows, recherchez les mises à jour dans Paramètres → Mises à jour.
 
 ### Linux (x86-64)
 
-Choisissez un [téléchargement de Linux 0.5.2](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux). Utilisez le paquet .deb sur un système pris en charge, comme Debian 13 ou Ubuntu 24.04 LTS. Installez les mises à jour Linux manuellement et sauvegardez votre travail au préalable.
+Choisissez un [téléchargement de Linux 0.5.3](https://github.com/pistio/abidingword/releases/tag/v0.5.3-linux). Utilisez le paquet .deb sur un système pris en charge, comme Debian 13 ou Ubuntu 24.04 LTS. Installez les mises à jour Linux manuellement et sauvegardez votre travail au préalable.
 
 > [!WARNING]
 > **Debian 12 et Linux sous Debian 12 sur Chromebook :** Debian ne fournit plus de correctifs de sécurité pour WebKitGTK sur cette version. Le téléchargement de compatibilité distinct n’est pas recommandé pour un usage courant. Si vous le choisissez, travaillez hors ligne avec des fichiers locaux de confiance et laissez désactivées les fonctions en ligne facultatives. [Consultez l’avis de sécurité](https://lists.debian.org/debian-security-announce/2026/msg00142.html) avant de télécharger. Il n’existe pas encore de version pour macOS.

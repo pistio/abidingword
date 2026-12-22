@@ -23,9 +23,9 @@ Ces liens mènent aux **Mises à jour**, à l’**Apparence**, aux **Traductions
 
 ## Mises à jour
 
-Installez cette version manuellement. Sous Linux, les mises à jour sont manuelles. Sauvegardez votre travail avant une mise à niveau.
+Sous Windows, utilisez **Paramètres → Mises à jour → Rechercher des mises à jour**. Sous Linux, les mises à jour sont manuelles. Sauvegardez votre travail avant une mise à niveau.
 
-[Notes de version pour Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.2) · [Notes de version pour Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux)
+[Notes de version pour Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.3) · [Notes de version pour Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.3-linux)
 
 Le canal **Développement/Test** est distinct. Dans les versions configurées pour ce canal, **Paramètres → Mises à jour → Rechercher des mises à jour** vérifie si une nouvelle version de test est disponible. La publication stable ne modifie pas ce canal.
 
@@ -114,7 +114,13 @@ Une fois activé, configurez-le de haut en bas :
 
 Cliquez sur **Enregistrer** pour les options facultatives. L’activation de l’assistant, le choix du service, la conservation de la clé et la vérification de la connexion sont enregistrés automatiquement.
 
+## Extensions facultatives
+
+Téléchargez l’[extension gratuite Markdown et Joplin](https://github.com/pistio/abidingword/releases/download/v0.5.3/markdown-joplin.awplugin). Dans **Paramètres → Extensions**, choisissez **Ajouter une extension…** et installez le fichier. Dans Étude ou Enseignement, enregistrez ou ouvrez des fichiers Markdown modifiables, ou connectez un carnet Joplin privé. Les transferts sont manuels et les versions différentes sont conservées. Fermez le message de copie du jeton dans Joplin avant de choisir **Chercher des carnets** dans Abiding Word. Le retrait de l’extension conserve vos documents et vos notes Joplin. Installez ce fichier dans Abiding Word, pas dans Joplin. Le Markdown modifiable fonctionne sans Joplin.
+
 ## Données et sauvegarde
+
+Une sauvegarde complète restaure votre travail dans Abiding Word, mais pas les extensions installées. Téléchargez et réinstallez les extensions après la restauration, puis reconnectez Joplin si nécessaire. Les notes de Joplin ne sont pas sauvegardées par Abiding Word.
 
 Le transfert d’un projet, la sauvegarde complète et les points de récupération automatiques ont chacun leur propre commande.
 

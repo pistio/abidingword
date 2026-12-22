@@ -23,9 +23,9 @@
 
 ## 업데이트
 
-이 버전은 직접 설치하세요. Linux에서는 업데이트를 직접 설치해야 합니다. 업데이트하기 전에 작업을 백업해 주세요.
+Windows에서는 **설정 → 업데이트 → 업데이트 확인**을 이용하세요. Linux에서는 직접 업데이트해야 합니다. 업데이트하기 전에 작업을 백업해 주세요.
 
-[Windows 릴리스 안내](https://github.com/pistio/abidingword/releases/tag/v0.5.2) · [Linux 릴리스 안내](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux)
+[Windows 릴리스 안내](https://github.com/pistio/abidingword/releases/tag/v0.5.3) · [Linux 릴리스 안내](https://github.com/pistio/abidingword/releases/tag/v0.5.3-linux)
 
 **개발·테스트 버전**은 별도입니다. 그 채널용으로 구성한 빌드에서는 **설정 → 업데이트 → 업데이트 확인**에서 새 테스트 버전이 있는지 확인할 수 있습니다. 안정판을 출시해도 이 채널은 바뀌지 않습니다.
 
@@ -115,7 +115,13 @@ AI(인공지능) 도우미는 [성경공부](12-study-help.md)와 [가르침 준
 
 선택 기능을 바꾼 뒤에는 **저장**을 누르세요. 도우미 켜기와 끄기, 서비스 고르기, 키 저장, 연결 확인은 자동으로 저장됩니다.
 
+## 선택형 추가 기능
+
+무료 [Markdown 및 Joplin 추가 기능](https://github.com/pistio/abidingword/releases/download/v0.5.3/markdown-joplin.awplugin)을 내려받으세요. **설정 → 플러그인**에서 **추가 기능 넣기…**를 선택하고 파일을 설치하세요. 성경공부와 가르침에서 편집 가능한 Markdown 파일을 저장하거나 열고, 비공개 Joplin 노트북에 연결할 수 있습니다. Joplin 전송은 직접 실행하며 서로 다른 버전은 그대로 보존됩니다. Joplin에서 토큰 복사 알림을 닫고 Abiding Word에서 **노트북 찾기**를 선택하세요. 추가 기능을 제거해도 문서와 Joplin 노트는 보존됩니다. 이 파일은 Joplin이 아닌 Abiding Word에서 설치하세요. 편집 가능한 Markdown은 Joplin 없이도 사용할 수 있습니다.
+
 ## 데이터와 백업
+
+전체 백업은 Abiding Word의 작업 내용을 복원하지만 설치한 추가 기능은 복원하지 않습니다. 복원 후 추가 기능을 다시 내려받아 설치하고 필요하면 Joplin을 다시 연결하세요. Joplin 자체의 노트는 Abiding Word에서 백업하지 않습니다.
 
 성경공부 모음 옮기기, 전체 백업, 자동 복원 지점은 서로 다른 기능입니다.
 

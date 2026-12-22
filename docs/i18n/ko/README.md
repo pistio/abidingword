@@ -11,7 +11,9 @@
 
 성경과 메모, 참고 자료를 나란히 펼쳐 놓고 읽으세요. 새롭게 발견한 내용과 출처를 함께 기록해 두었다가, 수업이나 설교, 소그룹 성경공부를 준비할 때 활용할 수 있습니다.
 
-**[Windows 11 x64용 다운로드](https://github.com/pistio/abidingword/releases/tag/v0.5.2)** · [Linux 다운로드](#linux-다운로드) · [사용자 안내서](guide/README.md) · [의견 보내기](#abiding-word를-함께-만들어-주세요)
+**[Windows 11 x64용 다운로드](https://github.com/pistio/abidingword/releases/tag/v0.5.3)** · [Linux 다운로드](#linux-다운로드) · [사용자 안내서](guide/README.md) · [의견 보내기](#abiding-word를-함께-만들어-주세요)
+
+**[무료 선택형 Markdown 및 Joplin 추가 기능](https://github.com/pistio/abidingword/releases/download/v0.5.3/markdown-joplin.awplugin)** · 별도로 내려받아 편집 가능한 Markdown 파일을 가져오거나 비공개 Joplin 노트북에 연결하세요.
 
 **Abiding Word는 앞으로도 무료로 제공되며, 무료 앱만으로 성경공부와 가르침 준비·발표를 온전히 할 수 있습니다.** 현재 무료로 제공되는 기능을 유료로 전환하지 않습니다. 핵심 성경공부·가르침 도구의 향후 개선도 무료로 제공됩니다.
 
@@ -46,20 +48,20 @@
 
 ### Windows 11 x64
 
-1. [Abiding Word 0.5.2 다운로드 페이지](https://github.com/pistio/abidingword/releases/tag/v0.5.2)의 **Assets**에서 Windows x64 설치 파일을 받으세요. 같은 곳에서 SHA-256 체크섬도 확인할 수 있습니다.
-2. 업데이트하기 전에 [성경공부를 백업하세요](guide/08-settings-updates-backups.md#backups-by-hand). 이 버전은 현재 안정판이지만 설치 파일이 서명되지 않아 Windows에서 알 수 없는 게시자 또는 SmartScreen 경고가 표시될 수 있습니다. 이 버전은 직접 설치하세요.
+1. [Abiding Word 0.5.3 다운로드 페이지](https://github.com/pistio/abidingword/releases/tag/v0.5.3)의 **Assets**에서 Windows x64 설치 파일을 받으세요. 같은 곳에서 SHA-256 체크섬도 확인할 수 있습니다.
+2. 업데이트하기 전에 [성경공부를 백업하세요](guide/08-settings-updates-backups.md#backups-by-hand). 이 버전은 현재 안정판이지만 설치 파일에 Windows 게시자 서명이 없어 Windows에서 알 수 없는 게시자 또는 SmartScreen 경고가 표시될 수 있습니다. Windows에서 이미 Abiding Word를 사용 중이라면 설정 → 업데이트에서 업데이트를 확인하세요.
 3. 앱을 열고 **성경 추가…**를 선택한 뒤 요한복음 15장을 열어 보세요. 화면 언어는 English, Deutsch, 한국어, Français, Español, Português 중에서 고를 수 있습니다.
 
 성경 읽기, 공부, 가르침 준비의 핵심 기능은 계정 없이 오프라인으로 사용할 수 있습니다. 외부 서비스와 연결한 도우미 같은 선택 기능은 직접 사용할 때 외부로 요청을 보냅니다. [공부와 자료 조사에 도움받는 방법](guide/12-study-help.md)을 확인해 보세요.
 
 ### Linux 다운로드
 
-- **[최신 Linux용 .deb](https://github.com/pistio/abidingword/releases/download/v0.5.2-linux/Abiding-Word_0.5.2_amd64.deb)**: 최신 Linux용 `.deb`에는 Debian 13이나 Ubuntu 24.04 LTS에서 제공하는 glibc 2.39 이상, GTK 3, WebKitGTK 4.1이 필요합니다.
+- **[최신 Linux용 .deb](https://github.com/pistio/abidingword/releases/download/v0.5.3-linux/Abiding-Word_0.5.3_amd64.deb)**: 최신 Linux용 `.deb`에는 Debian 13이나 Ubuntu 24.04 LTS에서 제공하는 glibc 2.39 이상, GTK 3, WebKitGTK 4.1이 필요합니다.
 
 > [!WARNING]
 > **0.5.1 · Debian 12 호환판: 시스템의 WebKitGTK 엔진에는 더 이상 Debian 보안 수정 사항이 제공되지 않습니다.** 호환성을 위해 제공하는 버전이며 일상적인 사용은 권장하지 않습니다. 사용한다면 신뢰할 수 있는 로컬 파일만 오프라인에서 열고 선택형 온라인 기능은 꺼 두세요. 가능하면 보안 지원을 받는 시스템을 사용하세요. [Debian 12 또는 Chromebook용 버전](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux#debian-12-and-chromebook-linux-compatibility)을 받기 전에 [Debian의 보안 공지](https://lists.debian.org/debian-security-announce/2026/msg00142.html)를 읽어 주세요.
 
-Linux 다운로드는 x86-64용이며 직접 업데이트해야 합니다. [설치 방법과 체크섬](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux)을 확인하세요.
+Linux 다운로드는 x86-64용이며 직접 업데이트해야 합니다. [설치 방법과 체크섬](https://github.com/pistio/abidingword/releases/tag/v0.5.3-linux)을 확인하세요.
 
 ## Abiding Word를 함께 만들어 주세요
 
@@ -75,4 +77,4 @@ Abiding Word를 개발하는 Johannes Kim입니다. Codex와 Claude Code의 도�
 
 [공개 의견 작성 안내](feedback.md)
 
-[Windows 릴리스 안내](https://github.com/pistio/abidingword/releases/tag/v0.5.2) · [Linux 릴리스 안내](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux)
+[Windows 릴리스 안내](https://github.com/pistio/abidingword/releases/tag/v0.5.3) · [Linux 릴리스 안내](https://github.com/pistio/abidingword/releases/tag/v0.5.3-linux)

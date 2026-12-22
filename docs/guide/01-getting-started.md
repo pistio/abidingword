@@ -8,19 +8,19 @@
 
 ## Install Abiding Word
 
-Download [Abiding Word 0.5.2 for Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.2).
+Download [Abiding Word 0.5.3 for Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.3).
 
 1. If you already use Abiding Word, make a full backup from
    [**Settings → Data and backup**](08-settings-updates-backups.md#backups-by-hand).
-2. Verify the installer against its published SHA-256 checksum. The installer is unsigned, so Windows may show an unknown-publisher or SmartScreen warning. If your device blocks unsigned apps or you cannot verify the download, stop.
+2. Verify the installer against its published SHA-256 checksum. The installer does not carry a Windows publisher signature, so Windows may show an unknown-publisher or SmartScreen warning. If your device blocks unsigned apps or you cannot verify the download, stop.
 3. Run setup and open **Abiding Word** from the Start menu.
 
 Scripture, Study and Teaching work offline once the app is installed. Setup
-may need an internet connection if Microsoft Edge WebView2 is missing. Install this release manually.
+may need an internet connection if Microsoft Edge WebView2 is missing. Already using Abiding Word on Windows? Check for updates in Settings → Updates.
 
 ### Linux (x86-64)
 
-Choose a [Linux 0.5.2 download](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux). The modern .deb is for supported systems such as Debian 13 or Ubuntu 24.04 LTS. Install Linux updates manually. Back up your work before upgrading.
+Choose a [Linux 0.5.3 download](https://github.com/pistio/abidingword/releases/tag/v0.5.3-linux). The modern .deb is for supported systems such as Debian 13 or Ubuntu 24.04 LTS. Install Linux updates manually. Back up your work before upgrading.
 
 > [!WARNING]
 > **Debian 12 and Chromebook Linux on Debian 12:** Debian has ended security support for WebKitGTK on this version. The separate compatibility download is not recommended for regular use. If you choose it, work offline with trusted local files and leave optional online features off. [Read the security advisory](https://lists.debian.org/debian-security-announce/2026/msg00142.html) before downloading. There is no macOS release yet.

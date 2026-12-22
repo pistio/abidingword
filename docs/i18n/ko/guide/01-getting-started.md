@@ -8,17 +8,17 @@
 
 ## Abiding Word 설치하기
 
-[Windows 11 x64용 Abiding Word 0.5.2](https://github.com/pistio/abidingword/releases/tag/v0.5.2)을 다운로드하세요.
+[Windows 11 x64용 Abiding Word 0.5.3](https://github.com/pistio/abidingword/releases/tag/v0.5.3)을 다운로드하세요.
 
 1. 이미 Abiding Word를 사용하고 있다면 [**설정 → 데이터와 백업**](08-settings-updates-backups.md#backups-by-hand)에서 전체 백업을 만드세요.
-2. 설치 파일의 SHA-256 체크섬이 게시된 값과 일치하는지 확인하세요. 설치 파일이 서명되지 않아 Windows에서 알 수 없는 게시자 또는 SmartScreen 경고가 표시될 수 있습니다. 기기가 서명되지 않은 앱을 차단하거나 다운로드한 파일을 검증할 수 없다면 설치를 중단하세요.
+2. 설치 파일의 SHA-256 체크섬이 게시된 값과 일치하는지 확인하세요. 설치 파일에 Windows 게시자 서명이 없어 Windows에서 알 수 없는 게시자 또는 SmartScreen 경고가 표시될 수 있습니다. 기기가 서명되지 않은 앱을 차단하거나 다운로드한 파일을 검증할 수 없다면 설치를 중단하세요.
 3. 설치 파일을 실행한 뒤 시작 메뉴에서 **Abiding Word**를 여세요.
 
-설치가 끝나면 성경, 성경공부, 성경 가르침 기능을 오프라인에서 사용할 수 있습니다. Microsoft Edge WebView2가 설치되어 있지 않다면 설치 중 인터넷 연결이 필요할 수 있습니다. 이 버전은 직접 설치하세요.
+설치가 끝나면 성경, 성경공부, 성경 가르침 기능을 오프라인에서 사용할 수 있습니다. Microsoft Edge WebView2가 설치되어 있지 않다면 설치 중 인터넷 연결이 필요할 수 있습니다. Windows에서 이미 Abiding Word를 사용 중이라면 설정 → 업데이트에서 업데이트를 확인하세요.
 
 ### Linux(x86-64)
 
-[Linux 0.5.2 다운로드](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux)에서 알맞은 파일을 받으세요. 최신 Linux용 `.deb`에는 Debian 13이나 Ubuntu 24.04 LTS에서 제공하는 glibc 2.39 이상, GTK 3, WebKitGTK 4.1이 필요합니다. 휴대용 압축 파일에도 같은 시스템 라이브러리가 필요합니다. Fedora 44에서 실행을 확인했으며 RPM 패키지는 아닙니다. Linux에서는 업데이트를 직접 설치해야 합니다. 업데이트하기 전에 작업을 백업해 주세요.). Debian 13 또는 Ubuntu 24.04 LTS처럼 보안 지원을 받는 시스템에서는 .deb 패키지를 사용하세요. 업데이트를 직접 설치하고 먼저 작업을 백업하세요.
+[Linux 0.5.3 다운로드](https://github.com/pistio/abidingword/releases/tag/v0.5.3-linux)에서 알맞은 파일을 받으세요. 최신 Linux용 `.deb`에는 Debian 13이나 Ubuntu 24.04 LTS에서 제공하는 glibc 2.39 이상, GTK 3, WebKitGTK 4.1이 필요합니다. 휴대용 압축 파일에도 같은 시스템 라이브러리가 필요합니다. Fedora 44에서 실행을 확인했으며 RPM 패키지는 아닙니다. Linux에서는 업데이트를 직접 설치해야 합니다. 업데이트하기 전에 작업을 백업해 주세요.). Debian 13 또는 Ubuntu 24.04 LTS처럼 보안 지원을 받는 시스템에서는 .deb 패키지를 사용하세요. 업데이트를 직접 설치하고 먼저 작업을 백업하세요.
 
 > [!WARNING]
 > **Debian 12와 Debian 12 기반 Chromebook Linux:** Debian은 이 버전의 WebKitGTK 보안 지원을 종료했습니다. 별도로 제공하는 호환판은 일상적인 사용을 권장하지 않습니다. 사용한다면 신뢰할 수 있는 로컬 파일만 오프라인에서 열고 선택형 온라인 기능은 꺼 두세요. 다운로드하기 전에 [보안 공지](https://lists.debian.org/debian-security-announce/2026/msg00142.html)를 확인하세요. macOS용 버전은 아직 없습니다.

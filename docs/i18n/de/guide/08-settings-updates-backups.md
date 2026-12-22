@@ -16,9 +16,9 @@ Jeder Bereich hat eine Zeile mit Namen und Status. Klicke darauf oder drücke **
 
 ## Updates
 
-Installiere diese Version manuell. Unter Linux installierst du Updates manuell. Sichere deine Arbeit vor einem Upgrade.
+Unter Windows nutzt du **Einstellungen → Updates → Nach Updates suchen**. Unter Linux installierst du Updates manuell. Sichere deine Arbeit vor einem Upgrade.
 
-[Versionshinweise für Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.2) · [Versionshinweise für Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux)
+[Versionshinweise für Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.3) · [Versionshinweise für Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.3-linux)
 
 **Entwicklung/Test** ist ein eigener Kanal. In den dafür vorgesehenen Testversionen prüfst du über **Einstellungen → Updates → Nach Updates suchen**, ob eine neuere Testversion vorliegt. Die stabile Veröffentlichung ändert an diesem Kanal nichts. Lesen, Studieren und Lehrvorbereitung erfordern im Kern keine Internetverbindung.
 
@@ -81,7 +81,13 @@ Der Assistent ist aus, bis du ihn ausdrücklich aktivierst. Er hilft bei [Studiu
 
 Speichere Änderungen an den Extras ausdrücklich. Assistent-Status, Dienstwahl, Schlüssel und Verbindungsprüfung werden unabhängig davon gespeichert.
 
+## Optionale Erweiterungen
+
+Lade die kostenlose [Markdown- und Joplin-Erweiterung](https://github.com/pistio/abidingword/releases/download/v0.5.3/markdown-joplin.awplugin) herunter. Wähle in **Einstellungen → Plugins** die Option **Erweiterung hinzufügen…** und installiere die Datei. In Studium und Lehrvorbereitung kannst du Markdown-Dateien speichern oder öffnen oder ein privates Joplin-Notizbuch verbinden. Die Übertragung erfolgt manuell; unterschiedliche Versionen bleiben erhalten. Schließe in Joplin nach dem Kopieren des Tokens die Meldung, bevor du in Abiding Word **Notizbücher suchen** wählst. Beim Entfernen der Erweiterung bleiben deine Dokumente und Joplin-Notizen erhalten. Installiere diese Datei in Abiding Word, nicht in Joplin. Bearbeitbares Markdown funktioniert auch ohne Joplin.
+
 ## Daten und Sicherung
+
+Eine vollständige Sicherung stellt deine Abiding-Word-Arbeit wieder her, nicht installierte Erweiterungen. Lade optionale Erweiterungen danach erneut herunter und installiere sie; verbinde Joplin bei Bedarf neu. Joplins eigene Notizen werden nicht von Abiding Word gesichert.
 
 **Projekt exportieren…** speichert ein Projekt als `.awproject` mit Studien, Lehreinheiten, Notizen, Materialien und Präsentationen. Wähle das Projekt in der Liste oder nutze **Info** im Projekt. Bibliotheksbücher, Bibeltexte und Folienvorlagen werden nur referenziert, nicht mit verpackt.
 

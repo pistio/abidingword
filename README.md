@@ -9,7 +9,9 @@
 
 Read with your Bible, notes and sources side by side. Keep track of what you found and where you found it. When it’s time to teach, turn that work into a lesson, sermon or group study.
 
-**[Download for Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.2)** · [Linux downloads](#linux-downloads) · [Read the user guide](docs/guide/README.md) · [Share feedback](#help-shape-abiding-word)
+**[Download for Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.3)** · [Linux downloads](#linux-downloads) · [Read the user guide](docs/guide/README.md) · [Share feedback](#help-shape-abiding-word)
+
+**[Free optional Markdown & Joplin add-on](https://github.com/pistio/abidingword/releases/download/v0.5.3/markdown-joplin.awplugin)** · Download separately; import editable Markdown or connect to a private Joplin notebook.
 
 **The complete Bible study and teaching app is free and will remain free.** Existing free capabilities will not move behind a paywall. Future improvements to the core study and teaching tools will also remain free.
 
@@ -43,22 +45,22 @@ Jesus places these commands at the centre of the Law and the Prophets ([Matthew 
 
 ### Windows 11 x64
 
-1. **[Get Abiding Word 0.5.2](https://github.com/pistio/abidingword/releases/tag/v0.5.2)** and select the Windows x64 installer under **Assets**. The release also includes a SHA-256 checksum.
-2. If you’re upgrading, [back up your studies first](docs/guide/08-settings-updates-backups.md#backups-by-hand). This is the current stable release, but the installer is unsigned, so Windows may show an unknown-publisher or SmartScreen warning. Install this release manually.
+1. **[Get Abiding Word 0.5.3](https://github.com/pistio/abidingword/releases/tag/v0.5.3)** and select the Windows x64 installer under **Assets**. The release also includes a SHA-256 checksum.
+2. If you’re upgrading, [back up your studies first](docs/guide/08-settings-updates-backups.md#backups-by-hand). This is the current stable release, but the installer does not carry a Windows publisher signature, so Windows may show an unknown-publisher or SmartScreen warning. Already using Abiding Word on Windows? Check for updates in Settings → Updates.
 3. Open the app, choose **Add a Bible**, and try John 15. The interface is available in English, Deutsch, 한국어, Français, Español and Português.
 
 Core reading, study and teaching work offline, without an account. Optional online tools, such as an assistant connected to an external provider, send requests when you choose to use them. [See how optional study help works](docs/guide/12-study-help.md).
 
 ### Linux downloads
 
-- **[Modern Linux .deb](https://github.com/pistio/abidingword/releases/download/v0.5.2-linux/Abiding-Word_0.5.2_amd64.deb)**: The modern `.deb` needs glibc 2.39 or newer, GTK 3 and WebKitGTK 4.1, as available on Debian 13 and Ubuntu 24.04 LTS.
+- **[Modern Linux .deb](https://github.com/pistio/abidingword/releases/download/v0.5.3-linux/Abiding-Word_0.5.3_amd64.deb)**: The modern `.deb` needs glibc 2.39 or newer, GTK 3 and WebKitGTK 4.1, as available on Debian 13 and Ubuntu 24.04 LTS.
 
 > [!WARNING]
 > **0.5.1 · Debian 12 compatibility download: the system WebKitGTK engine no longer receives Debian security fixes.** This is a compatibility option, not recommended for regular use. If you choose to use it, use trusted local files offline and keep optional online features off. Prefer a supported system. [Read Debian’s advisory](https://lists.debian.org/debian-security-announce/2026/msg00142.html) before [downloading the Debian 12 or Chromebook build](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux#debian-12-and-chromebook-linux-compatibility).
 
-Linux downloads are x86-64 and update manually. [Install instructions and checksums](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux).
+Linux downloads are x86-64 and update manually. [Install instructions and checksums](https://github.com/pistio/abidingword/releases/tag/v0.5.3-linux).
 
-[Windows release notes](https://github.com/pistio/abidingword/releases/tag/v0.5.2) · [Linux release notes](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux)
+[Windows release notes](https://github.com/pistio/abidingword/releases/tag/v0.5.3) · [Linux release notes](https://github.com/pistio/abidingword/releases/tag/v0.5.3-linux)
 
 ## Help shape Abiding Word
 

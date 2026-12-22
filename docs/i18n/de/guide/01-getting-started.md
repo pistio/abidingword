@@ -8,17 +8,17 @@
 
 ## Abiding Word installieren
 
-Lade [Abiding Word 0.5.2 für Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.2) herunter.
+Lade [Abiding Word 0.5.3 für Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.3) herunter.
 
 1. Wenn du Abiding Word bereits benutzt, erstelle unter [**Einstellungen → Daten und Sicherung**](08-settings-updates-backups.md#backups-by-hand) eine vollständige Sicherung.
-2. Vergleiche die SHA-256-Prüfsumme mit der veröffentlichten Prüfsumme. Das Installationsprogramm ist nicht signiert. Windows zeigt möglicherweise eine SmartScreen-Warnung an oder meldet einen unbekannten Herausgeber. Wenn dein Gerät unsignierte Apps blockiert oder du die Datei nicht überprüfen kannst, brich ab.
+2. Vergleiche die SHA-256-Prüfsumme mit der veröffentlichten Prüfsumme. Das Installationsprogramm hat keine Windows-Herausgebersignatur. Windows zeigt möglicherweise eine SmartScreen-Warnung an oder meldet einen unbekannten Herausgeber. Wenn dein Gerät unsignierte Apps blockiert oder du die Datei nicht überprüfen kannst, brich ab.
 3. Führe die Installation aus und öffne **Abiding Word** über das Startmenü.
 
-Nach der Installation funktionieren Bibel, Studien und Lehreinheiten offline. Die Installation benötigt unter Umständen Internetzugang, wenn Microsoft Edge WebView2 fehlt. Installiere diese Version manuell.
+Nach der Installation funktionieren Bibel, Studien und Lehreinheiten offline. Die Installation benötigt unter Umständen Internetzugang, wenn Microsoft Edge WebView2 fehlt. Wenn du Abiding Word unter Windows bereits nutzt, suche unter Einstellungen → Updates nach Updates.
 
 ### Linux (x86-64)
 
-Wähle einen [Linux-Download für 0.5.2](https://github.com/pistio/abidingword/releases/tag/v0.5.2-linux). Das .deb ist für unterstützte Systeme wie Debian 13 oder Ubuntu 24.04 LTS vorgesehen. Installiere Linux-Updates manuell und sichere vor einem Update deine Arbeit.
+Wähle einen [Linux-Download für 0.5.3](https://github.com/pistio/abidingword/releases/tag/v0.5.3-linux). Das .deb ist für unterstützte Systeme wie Debian 13 oder Ubuntu 24.04 LTS vorgesehen. Installiere Linux-Updates manuell und sichere vor einem Update deine Arbeit.
 
 > [!WARNING]
 > **Debian 12 und Chromebook-Linux mit Debian 12:** Debian liefert für WebKitGTK in dieser Version keine Sicherheitsupdates mehr. Der separate Kompatibilitätsdownload ist nicht für den regelmäßigen Gebrauch empfohlen. Wenn du ihn trotzdem nutzt, arbeite offline mit vertrauenswürdigen lokalen Dateien und lass optionale Online-Funktionen ausgeschaltet. Lies vor dem Download den [Sicherheitshinweis](https://lists.debian.org/debian-security-announce/2026/msg00142.html). Für macOS gibt es noch keine Version.
