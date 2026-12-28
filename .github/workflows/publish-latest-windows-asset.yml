@@ -1,0 +1,92 @@
+name: Publish fixed-name Windows stable download
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Existing approved Windows stable release tag (for example v0.5.3)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: latest-windows-stable-asset
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.release.prerelease == false && github.event.release.draft == false) }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify approved stable release and current latest tag
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          REQUESTED_TAG: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.event.release.tag_name }}
+        run: |
+          set -euo pipefail
+          tag="$REQUESTED_TAG"
+          if ! [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::Not an exact Windows stable version tag: $tag"
+            exit 1
+          fi
+          release="$(gh api "repos/$GH_REPO/releases/tags/$tag")"
+          if [[ "$(jq -r '.draft' <<<"$release")" != false || "$(jq -r '.prerelease' <<<"$release")" != false ]]; then
+            echo "::error::Draft or prerelease cannot be published as stable."
+            exit 1
+          fi
+          latest="$(gh api "repos/$GH_REPO/releases/latest" --jq '.tag_name')"
+          if [[ "$latest" != "$tag" ]]; then
+            echo "::notice::Tag $tag is not GitHub's latest stable release ($latest); skipping fixed-name alias."
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "publish=true" >> "$GITHUB_OUTPUT"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "version=${tag#v}" >> "$GITHUB_OUTPUT"
+
+      - name: Download and verify released Windows installer
+        if: steps.check.outputs.publish == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ steps.check.outputs.tag }}
+          VERSION: ${{ steps.check.outputs.version }}
+        run: |
+          set -euo pipefail
+          mkdir -p assets
+          gh release download "$TAG" --dir assets --pattern "Abiding-Word_${VERSION}_x64-setup.exe" --pattern 'SHA256SUMS.txt'
+          cd assets
+          installer="Abiding-Word_${VERSION}_x64-setup.exe"
+          test -s "$installer"
+          test -s SHA256SUMS.txt
+          expected="$(awk -v n="$installer" '{f=$2; sub(/^\*/, "", f); sub(/^\.\//, "", f); if (f==n) print $1}' SHA256SUMS.txt)"
+          if ! [[ "$expected" =~ ^[a-fA-F0-9]{64}$ ]]; then
+            echo "::error::Missing or malformed original installer checksum."
+            exit 1
+          fi
+          actual="$(sha256sum "$installer" | cut -d ' ' -f1)"
+          if [[ "${actual,,}" != "${expected,,}" ]]; then
+            echo "::error::Released installer does not match published checksum."
+            exit 1
+          fi
+          cp -- "$installer" Abiding-Word_latest_x64-setup.exe
+          sha256sum Abiding-Word_latest_x64-setup.exe > SHA256SUMS-latest.txt
+
+      - name: Add fixed-name asset to the same stable GitHub release
+        if: steps.check.outputs.publish == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ steps.check.outputs.tag }}
+        run: |
+          set -euo pipefail
+          gh release upload "$TAG" assets/Abiding-Word_latest_x64-setup.exe assets/SHA256SUMS-latest.txt --clobber
+          gh release view "$TAG" --json assets --jq '.assets[].name' | grep -Fx 'Abiding-Word_latest_x64-setup.exe'
+          gh release view "$TAG" --json assets --jq '.assets[].name' | grep -Fx 'SHA256SUMS-latest.txt'
+          echo "Published https://github.com/$GH_REPOSITORY/releases/latest/download/Abiding-Word_latest_x64-setup.exe"
