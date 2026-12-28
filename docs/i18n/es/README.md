@@ -56,7 +56,7 @@ Las funciones principales de lectura, estudio y enseñanza funcionan sin conexi�
 
 ### Descargas para Linux
 
-- **[Paquete .deb para Linux moderno](https://github.com/pistio/abidingword/releases/download/v0.5.3-linux/Abiding-Word_0.5.3_amd64.deb)**: El paquete `.deb` para sistemas actuales requiere glibc 2.39 o posterior, GTK 3 y WebKitGTK 4.1, disponibles en Debian 13 y Ubuntu 24.04 LTS.
+- **[Paquete .deb para Linux moderno](https://github.com/pistio/abidingword/releases/download/linux-stable-channel/Abiding-Word_latest_amd64.deb)**: El paquete `.deb` para sistemas actuales requiere glibc 2.39 o posterior, GTK 3 y WebKitGTK 4.1, disponibles en Debian 13 y Ubuntu 24.04 LTS.
 
 > [!WARNING]
 > **0.5.1 · Descarga de compatibilidad con Debian 12: Debian ya no publica correcciones de seguridad para el motor WebKitGTK de este sistema.** Es una opción de compatibilidad, no recomendada para el uso habitual. Si decides usarla, trabaja sin conexión con archivos locales de confianza y mantén desactivadas las funciones en línea opcionales. Es preferible usar un sistema con soporte. [Lee el aviso de Debian](https://lists.debian.org/debian-security-announce/2026/msg00142.html) antes de [descargar la versión para Debian 12 o Chromebook](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux#debian-12-and-chromebook-linux-compatibility).
