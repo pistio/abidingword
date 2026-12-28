@@ -56,7 +56,7 @@ Lesen, Studieren und die Vorbereitung von Lehreinheiten funktionieren im Kern of
 
 ### Linux-Downloads
 
-- **[.deb für aktuelle Linux-Systeme](https://github.com/pistio/abidingword/releases/download/v0.5.3-linux/Abiding-Word_0.5.3_amd64.deb)**: Das `.deb` für aktuelle Systeme benötigt glibc ab 2.39, GTK 3 und WebKitGTK 4.1, wie sie etwa Debian 13 und Ubuntu 24.04 LTS bereitstellen.
+- **[.deb für aktuelle Linux-Systeme](https://github.com/pistio/abidingword/releases/download/linux-stable-channel/Abiding-Word_latest_amd64.deb)**: Das `.deb` für aktuelle Systeme benötigt glibc ab 2.39, GTK 3 und WebKitGTK 4.1, wie sie etwa Debian 13 und Ubuntu 24.04 LTS bereitstellen.
 
 > [!WARNING]
 > **0.5.1 · Kompatibilitätsversion für Debian 12: Die WebKitGTK-Komponente des Systems erhält keine Sicherheitsupdates mehr von Debian.** Diese Version ist eine Ausweichmöglichkeit und nicht für den regelmäßigen Gebrauch empfohlen. Wenn du sie dennoch nutzt, arbeite offline mit vertrauenswürdigen lokalen Dateien und lass optionale Online-Funktionen ausgeschaltet. Nutze nach Möglichkeit ein unterstütztes System. Lies vor dem [Download für Debian 12 oder Chromebook-Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux#debian-12-and-chromebook-linux-compatibility) den [Sicherheitshinweis von Debian](https://lists.debian.org/debian-security-announce/2026/msg00142.html).
