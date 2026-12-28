@@ -92,4 +92,4 @@ jobs:
           gh release upload "$TAG" assets/Abiding-Word_latest_x64-setup.exe assets/SHA256SUMS-latest.txt --clobber
           gh release view "$TAG" --json assets --jq '.assets[].name' | grep -Fx 'Abiding-Word_latest_x64-setup.exe'
           gh release view "$TAG" --json assets --jq '.assets[].name' | grep -Fx 'SHA256SUMS-latest.txt'
-          echo "Published https://github.com/$GH_REPOSITORY/releases/latest/download/Abiding-Word_latest_x64-setup.exe"
+          echo "Published https://github.com/$GH_REPO/releases/latest/download/Abiding-Word_latest_x64-setup.exe"
