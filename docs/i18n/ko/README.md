@@ -11,6 +11,8 @@
 
 성경과 메모, 참고 자료를 나란히 펼쳐 놓고 읽으세요. 새롭게 발견한 내용과 출처를 함께 기록해 두었다가, 수업이나 설교, 소그룹 성경공부를 준비할 때 활용할 수 있습니다.
 
+**실전 안내:** [성경 연구에서 설교 준비까지](https://abidingword.pistio.co.uk/ko/resources/study-to-teaching) · [안내서와 자료](https://abidingword.pistio.co.uk/ko/resources/)
+
 **[Windows 11 x64용 다운로드](https://github.com/pistio/abidingword/releases/latest/download/Abiding-Word_latest_x64-setup.exe)** · [Linux 다운로드](#linux-다운로드) · [사용자 안내서](guide/README.md) · [의견 보내기](#abiding-word를-함께-만들어-주세요)
 
 **[무료 선택형 Markdown 및 Joplin 추가 기능](https://github.com/pistio/abidingword/releases/download/v0.5.3/markdown-joplin.awplugin)** · 별도로 내려받아 편집 가능한 Markdown 파일을 가져오거나 비공개 Joplin 노트북에 연결하세요.

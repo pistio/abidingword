@@ -11,6 +11,8 @@ Las capturas de Abiding Word 0.5.0 utilizan la Biblia Reina-Valera 1909 y ejempl
 
 Lee con la Biblia, tus apuntes y tus fuentes a la vista. Anota lo que descubres y de dónde procede. Cuando llegue el momento de enseñar, convierte ese trabajo en una lección, un sermón o un estudio en grupo.
 
+**Guía práctica:** [Del estudio bíblico al sermón](https://abidingword.pistio.co.uk/es/resources/study-to-teaching) · [Guías y recursos](https://abidingword.pistio.co.uk/es/resources/)
+
 **[Descargar para Windows 11 x64](https://github.com/pistio/abidingword/releases/latest/download/Abiding-Word_latest_x64-setup.exe)** · [Descargas para Linux](#descargas-para-linux) · [Leer la guía de usuario](guide/README.md) · [Enviar comentarios](#ayuda-a-mejorar-abiding-word)
 
 **[Complemento opcional gratuito de Markdown y Joplin](https://github.com/pistio/abidingword/releases/download/v0.5.3/markdown-joplin.awplugin)** · Descárgalo por separado para importar Markdown editable o conectar un cuaderno privado de Joplin.

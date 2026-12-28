@@ -11,6 +11,8 @@ Die Abbildungen zeigen Abiding Word 0.5.0 mit der Lutherbibel 1912 und eigens er
 
 Lies die Bibel, halte deine Notizen fest und ziehe deine Quellen heran, ohne zwischen Programmen zu wechseln. Halte fest, was du entdeckt hast und woher es stammt. Wenn du das Erarbeitete weitergeben möchtest, mach daraus eine Predigt, eine Unterrichtseinheit oder eine Bibelarbeit für deine Gruppe.
 
+**Praxisanleitung:** [Praxisanleitung vom Bibelstudium zur Predigt](https://abidingword.pistio.co.uk/de/resources/study-to-teaching) · [Ratgeber und Materialien](https://abidingword.pistio.co.uk/de/resources/)
+
 **[Für Windows 11 x64 herunterladen](https://github.com/pistio/abidingword/releases/latest/download/Abiding-Word_latest_x64-setup.exe)** · [Linux-Downloads](#linux-downloads) · [Handbuch lesen](guide/README.md) · [Rückmeldung geben](#abiding-word-mitgestalten)
 
 **[Kostenlose optionale Markdown- und Joplin-Erweiterung](https://github.com/pistio/abidingword/releases/download/v0.5.3/markdown-joplin.awplugin)** · Separat herunterladen; bearbeitbare Markdown-Dateien importieren oder ein privates Joplin-Notizbuch verbinden.

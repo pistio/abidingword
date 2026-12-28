@@ -9,6 +9,8 @@
 
 Read with your Bible, notes and sources side by side. Keep track of what you found and where you found it. When it’s time to teach, turn that work into a lesson, sermon or group study.
 
+**Practical walkthrough:** [Explore the study-to-teaching walkthrough](https://abidingword.pistio.co.uk/resources/study-to-teaching) · [Guides and resources](https://abidingword.pistio.co.uk/resources/)
+
 **[Download for Windows 11 x64](https://github.com/pistio/abidingword/releases/latest/download/Abiding-Word_latest_x64-setup.exe)** · [Linux downloads](#linux-downloads) · [Read the user guide](docs/guide/README.md) · [Share feedback](#help-shape-abiding-word)
 
 **[Free optional Markdown & Joplin add-on](https://github.com/pistio/abidingword/releases/download/v0.5.3/markdown-joplin.awplugin)** · Download separately; import editable Markdown or connect to a private Joplin notebook.

@@ -11,6 +11,8 @@ Les captures d’Abiding Word 0.5.0 utilisent la Bible Louis Segond 1910 et des 
 
 Lisez la Bible en gardant vos notes et vos sources sous les yeux. Gardez une trace de vos découvertes et de leur provenance. Le moment venu, servez-vous de ce travail pour préparer un cours, une prédication ou une étude en groupe.
 
+**Guide pratique :** [De l’étude biblique à la prédication](https://abidingword.pistio.co.uk/fr/resources/study-to-teaching) · [Guides et ressources](https://abidingword.pistio.co.uk/fr/resources/)
+
 **[Télécharger pour Windows 11 x64](https://github.com/pistio/abidingword/releases/latest/download/Abiding-Word_latest_x64-setup.exe)** · [Téléchargements Linux](#linux-downloads) · [Lire le guide d’utilisation](guide/README.md) · [Donner votre avis](#help-shape-abiding-word)
 
 **[Extension facultative gratuite Markdown et Joplin](https://github.com/pistio/abidingword/releases/download/v0.5.3/markdown-joplin.awplugin)** · Téléchargez-la séparément pour importer du Markdown modifiable ou connecter un carnet Joplin privé.

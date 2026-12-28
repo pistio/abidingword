@@ -11,6 +11,8 @@ As capturas do Abiding Word 0.5.0 usam a [Bíblia Livre](https://ebible.org/find
 
 Leia com a Bíblia, suas anotações e suas fontes lado a lado. Registre o que descobriu e onde encontrou cada informação. Na hora de ensinar, use esse trabalho para preparar uma aula, um sermão ou um estudo em grupo.
 
+**Guia prático:** [Do estudo bíblico à pregação](https://abidingword.pistio.co.uk/pt-BR/resources/study-to-teaching) · [Guias e recursos](https://abidingword.pistio.co.uk/pt-BR/resources/)
+
 **[Baixe para Windows 11 x64](https://github.com/pistio/abidingword/releases/latest/download/Abiding-Word_latest_x64-setup.exe)** · [Downloads para Linux](#downloads-para-linux) · [Leia o guia do usuário](guide/README.md) · [Envie sua opinião](#ajude-a-melhorar-o-abiding-word)
 
 **[Complemento opcional gratuito Markdown e Joplin](https://github.com/pistio/abidingword/releases/download/v0.5.3/markdown-joplin.awplugin)** · Baixe separadamente para importar Markdown editável ou conectar um caderno privado do Joplin.
