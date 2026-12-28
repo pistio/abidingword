@@ -11,7 +11,7 @@
 
 성경과 메모, 참고 자료를 나란히 펼쳐 놓고 읽으세요. 새롭게 발견한 내용과 출처를 함께 기록해 두었다가, 수업이나 설교, 소그룹 성경공부를 준비할 때 활용할 수 있습니다.
 
-**[Windows 11 x64용 다운로드](https://github.com/pistio/abidingword/releases/tag/v0.5.3)** · [Linux 다운로드](#linux-다운로드) · [사용자 안내서](guide/README.md) · [의견 보내기](#abiding-word를-함께-만들어-주세요)
+**[Windows 11 x64용 다운로드](https://github.com/pistio/abidingword/releases/latest/download/Abiding-Word_latest_x64-setup.exe)** · [Linux 다운로드](#linux-다운로드) · [사용자 안내서](guide/README.md) · [의견 보내기](#abiding-word를-함께-만들어-주세요)
 
 **[무료 선택형 Markdown 및 Joplin 추가 기능](https://github.com/pistio/abidingword/releases/download/v0.5.3/markdown-joplin.awplugin)** · 별도로 내려받아 편집 가능한 Markdown 파일을 가져오거나 비공개 Joplin 노트북에 연결하세요.
 
@@ -48,7 +48,7 @@
 
 ### Windows 11 x64
 
-1. [Abiding Word 0.5.3 다운로드 페이지](https://github.com/pistio/abidingword/releases/tag/v0.5.3)의 **Assets**에서 Windows x64 설치 파일을 받으세요. 같은 곳에서 SHA-256 체크섬도 확인할 수 있습니다.
+1. **[최신 Windows 안정판 설치 파일 다운로드](https://github.com/pistio/abidingword/releases/latest/download/Abiding-Word_latest_x64-setup.exe)** (`Abiding-Word_latest_x64-setup.exe`). 서명되지 않은 설치 파일의 경고창 안내와 선택적인 체크섬 확인 방법은 [웹사이트의 Windows 다운로드 항목](https://abidingword.pistio.co.uk/ko/#download)에서 확인하세요.
 2. 업데이트하기 전에 [성경공부를 백업하세요](guide/08-settings-updates-backups.md#backups-by-hand). 이 버전은 현재 안정판이지만 설치 파일에 Windows 게시자 서명이 없어 Windows에서 알 수 없는 게시자 또는 SmartScreen 경고가 표시될 수 있습니다. Windows에서 이미 Abiding Word를 사용 중이라면 설정 → 업데이트에서 업데이트를 확인하세요.
 3. 앱을 열고 **성경 추가…**를 선택한 뒤 요한복음 15장을 열어 보세요. 화면 언어는 English, Deutsch, 한국어, Français, Español, Português 중에서 고를 수 있습니다.
 
