@@ -53,7 +53,7 @@ Core reading, study and teaching work offline, without an account. Optional onli
 
 ### Linux downloads
 
-- **[Modern Linux .deb](https://github.com/pistio/abidingword/releases/download/v0.5.3-linux/Abiding-Word_0.5.3_amd64.deb)**: The modern `.deb` needs glibc 2.39 or newer, GTK 3 and WebKitGTK 4.1, as available on Debian 13 and Ubuntu 24.04 LTS.
+- **[Modern Linux .deb](https://github.com/pistio/abidingword/releases/download/linux-stable-channel/Abiding-Word_latest_amd64.deb)**: The modern `.deb` needs glibc 2.39 or newer, GTK 3 and WebKitGTK 4.1, as available on Debian 13 and Ubuntu 24.04 LTS.
 
 > [!WARNING]
 > **0.5.1 · Debian 12 compatibility download: the system WebKitGTK engine no longer receives Debian security fixes.** This is a compatibility option, not recommended for regular use. If you choose to use it, use trusted local files offline and keep optional online features off. Prefer a supported system. [Read Debian’s advisory](https://lists.debian.org/debian-security-announce/2026/msg00142.html) before [downloading the Debian 12 or Chromebook build](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux#debian-12-and-chromebook-linux-compatibility).
