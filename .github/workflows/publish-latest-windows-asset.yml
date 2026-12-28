@@ -3,6 +3,9 @@ name: Publish fixed-name Windows stable download
 on:
   release:
     types: [published]
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-latest-windows-asset.yml']
   workflow_dispatch:
     inputs:
       tag:
@@ -19,7 +22,7 @@ concurrency:
 
 jobs:
   publish:
-    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.release.prerelease == false && github.event.release.draft == false) }}
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'push' || (github.event.release.prerelease == false && github.event.release.draft == false) }}
     runs-on: ubuntu-latest
     steps:
       - name: Verify approved stable release and current latest tag
@@ -27,7 +30,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-          REQUESTED_TAG: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.event.release.tag_name }}
+          REQUESTED_TAG: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.event_name == 'push' && 'v0.5.3' || github.event.release.tag_name }}
         run: |
           set -euo pipefail
           tag="$REQUESTED_TAG"
