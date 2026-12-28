@@ -11,7 +11,7 @@ Die Abbildungen zeigen Abiding Word 0.5.0 mit der Lutherbibel 1912 und eigens er
 
 Lies die Bibel, halte deine Notizen fest und ziehe deine Quellen heran, ohne zwischen Programmen zu wechseln. Halte fest, was du entdeckt hast und woher es stammt. Wenn du das Erarbeitete weitergeben möchtest, mach daraus eine Predigt, eine Unterrichtseinheit oder eine Bibelarbeit für deine Gruppe.
 
-**[Für Windows 11 x64 herunterladen](https://github.com/pistio/abidingword/releases/tag/v0.5.3)** · [Linux-Downloads](#linux-downloads) · [Handbuch lesen](guide/README.md) · [Rückmeldung geben](#abiding-word-mitgestalten)
+**[Für Windows 11 x64 herunterladen](https://github.com/pistio/abidingword/releases/latest/download/Abiding-Word_latest_x64-setup.exe)** · [Linux-Downloads](#linux-downloads) · [Handbuch lesen](guide/README.md) · [Rückmeldung geben](#abiding-word-mitgestalten)
 
 **[Kostenlose optionale Markdown- und Joplin-Erweiterung](https://github.com/pistio/abidingword/releases/download/v0.5.3/markdown-joplin.awplugin)** · Separat herunterladen; bearbeitbare Markdown-Dateien importieren oder ein privates Joplin-Notizbuch verbinden.
 
@@ -48,7 +48,7 @@ Für Jesus hängen das ganze Gesetz und die Propheten an diesen beiden Geboten (
 
 ### Windows 11 x64
 
-1. Öffne [Abiding Word 0.5.3](https://github.com/pistio/abidingword/releases/tag/v0.5.3) und wähle unter **Assets** das Windows-x64-Installationsprogramm. Dort findest du auch eine SHA-256-Prüfsumme.
+1. **[Lade die aktuelle stabile Windows-Version herunter](https://github.com/pistio/abidingword/releases/latest/download/Abiding-Word_latest_x64-setup.exe)** (`Abiding-Word_latest_x64-setup.exe`). Eine bebilderte Anleitung zu Windows-Warnungen und die optionale Prüfsummenprüfung findest du auf der [Webseite unter Downloads](https://abidingword.pistio.co.uk/de/#download).
 2. [Sichere vor einem Update deine Studien](guide/08-settings-updates-backups.md#backups-by-hand). Das ist die aktuelle stabile Version, aber das Installationsprogramm hat keine Windows-Herausgebersignatur. Windows kann deshalb eine SmartScreen-Warnung oder den Hinweis auf einen unbekannten Herausgeber anzeigen. Wenn du Abiding Word unter Windows bereits nutzt, suche unter Einstellungen → Updates nach Updates.
 3. Öffne die App, wähle **Bibel hinzufügen** und schlage zum Einstieg Johannes 15 auf. Die Benutzeroberfläche gibt es auf Englisch, Deutsch, Koreanisch, Französisch, Spanisch und Portugiesisch.
 
