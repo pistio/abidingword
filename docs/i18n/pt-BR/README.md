@@ -56,7 +56,7 @@ A leitura, o estudo e a preparação do ensino funcionam sem internet e sem cont
 
 ### Downloads para Linux
 
-- **[Pacote .deb para Linux recente](https://github.com/pistio/abidingword/releases/download/v0.5.3-linux/Abiding-Word_0.5.3_amd64.deb)**: O pacote `.deb` para sistemas recentes exige glibc 2.39 ou superior, GTK 3 e WebKitGTK 4.1, disponíveis no Debian 13 e no Ubuntu 24.04 LTS.
+- **[Pacote .deb para Linux recente](https://github.com/pistio/abidingword/releases/download/linux-stable-channel/Abiding-Word_latest_amd64.deb)**: O pacote `.deb` para sistemas recentes exige glibc 2.39 ou superior, GTK 3 e WebKitGTK 4.1, disponíveis no Debian 13 e no Ubuntu 24.04 LTS.
 
 > [!WARNING]
 > **0.5.1 · Versão de compatibilidade com Debian 12: o WebKitGTK do sistema não recebe mais correções de segurança do Debian.** É uma alternativa de compatibilidade, não recomendada para uso regular. Se optar por usá-la, trabalhe sem internet com arquivos locais de confiança e deixe os recursos on-line opcionais desativados. Prefira um sistema com suporte. [Leia o aviso do Debian](https://lists.debian.org/debian-security-announce/2026/msg00142.html) antes de [baixar a versão para Debian 12 ou Chromebook](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux#debian-12-and-chromebook-linux-compatibility).
