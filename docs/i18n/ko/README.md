@@ -56,7 +56,7 @@
 
 ### Linux 다운로드
 
-- **[최신 Linux용 .deb](https://github.com/pistio/abidingword/releases/download/v0.5.3-linux/Abiding-Word_0.5.3_amd64.deb)**: 최신 Linux용 `.deb`에는 Debian 13이나 Ubuntu 24.04 LTS에서 제공하는 glibc 2.39 이상, GTK 3, WebKitGTK 4.1이 필요합니다.
+- **[최신 Linux용 .deb](https://github.com/pistio/abidingword/releases/download/linux-stable-channel/Abiding-Word_latest_amd64.deb)**: 최신 Linux용 `.deb`에는 Debian 13이나 Ubuntu 24.04 LTS에서 제공하는 glibc 2.39 이상, GTK 3, WebKitGTK 4.1이 필요합니다.
 
 > [!WARNING]
 > **0.5.1 · Debian 12 호환판: 시스템의 WebKitGTK 엔진에는 더 이상 Debian 보안 수정 사항이 제공되지 않습니다.** 호환성을 위해 제공하는 버전이며 일상적인 사용은 권장하지 않습니다. 사용한다면 신뢰할 수 있는 로컬 파일만 오프라인에서 열고 선택형 온라인 기능은 꺼 두세요. 가능하면 보안 지원을 받는 시스템을 사용하세요. [Debian 12 또는 Chromebook용 버전](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux#debian-12-and-chromebook-linux-compatibility)을 받기 전에 [Debian의 보안 공지](https://lists.debian.org/debian-security-announce/2026/msg00142.html)를 읽어 주세요.
