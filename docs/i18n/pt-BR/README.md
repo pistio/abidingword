@@ -11,7 +11,7 @@ As capturas do Abiding Word 0.5.0 usam a [Bíblia Livre](https://ebible.org/find
 
 Leia com a Bíblia, suas anotações e suas fontes lado a lado. Registre o que descobriu e onde encontrou cada informação. Na hora de ensinar, use esse trabalho para preparar uma aula, um sermão ou um estudo em grupo.
 
-**[Baixe para Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.3)** · [Downloads para Linux](#downloads-para-linux) · [Leia o guia do usuário](guide/README.md) · [Envie sua opinião](#ajude-a-melhorar-o-abiding-word)
+**[Baixe para Windows 11 x64](https://github.com/pistio/abidingword/releases/latest/download/Abiding-Word_latest_x64-setup.exe)** · [Downloads para Linux](#downloads-para-linux) · [Leia o guia do usuário](guide/README.md) · [Envie sua opinião](#ajude-a-melhorar-o-abiding-word)
 
 **[Complemento opcional gratuito Markdown e Joplin](https://github.com/pistio/abidingword/releases/download/v0.5.3/markdown-joplin.awplugin)** · Baixe separadamente para importar Markdown editável ou conectar um caderno privado do Joplin.
 
@@ -48,7 +48,7 @@ Jesus coloca esses mandamentos no centro da Lei e dos Profetas ([Mateus 22:36–
 
 ### Windows 11 x64
 
-1. **[Baixe o Abiding Word 0.5.3](https://github.com/pistio/abidingword/releases/tag/v0.5.3)** e escolha o instalador para Windows x64 em **Assets**. A página da versão também fornece a soma de verificação SHA-256.
+1. **[Baixe a versão estável mais recente para Windows](https://github.com/pistio/abidingword/releases/latest/download/Abiding-Word_latest_x64-setup.exe)** (`Abiding-Word_latest_x64-setup.exe`). Consulte o [site na seção de downloads](https://abidingword.pistio.co.uk/pt-BR/#download) para ver o guia ilustrado dos alertas do Windows e a verificação opcional do arquivo.
 2. Se estiver atualizando, [faça primeiro um backup dos seus estudos](guide/08-settings-updates-backups.md#backups-manuais). Esta é a versão estável atual, mas o instalador não tem assinatura de fornecedor do Windows. Por isso, o sistema pode exibir um aviso de fornecedor desconhecido ou do SmartScreen. Se você já usa o Abiding Word no Windows, verifique atualizações em Configurações → Atualizações.
 3. Abra o programa, escolha **Adicionar uma Bíblia** e experimente ler João 15. A interface está disponível em English, Deutsch, 한국어, Français, Español e Português.
 
