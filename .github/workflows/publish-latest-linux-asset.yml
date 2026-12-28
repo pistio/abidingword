@@ -1,0 +1,70 @@
+name: Publish fixed-name Linux stable download
+
+on:
+  release:
+    types: [published]
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-latest-linux-asset.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: latest-linux-stable-asset
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Identify latest approved Linux stable version
+        id: stable
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          # Linux has independent release tags; do not confuse latest Windows with latest Linux.
+          tags="$(gh api "repos/$GH_REPO/releases?per_page=100" --paginate --jq '.[] | select(.draft == false and .prerelease == false) | .tag_name' |
+            grep -E '^v[0-9]+\.[0-9]+\.[0-9]+-linux$' | sort -V)"
+          tag="$(printf '%s\n' "$tags" | tail -1)"
+          if [[ -z "$tag" ]]; then echo "::error::No published Linux stable release found."; exit 1; fi
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          version="${tag#v}"
+          echo "version=${version%-linux}" >> "$GITHUB_OUTPUT"
+
+      - name: Download and check the published Debian package
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ steps.stable.outputs.tag }}
+          VERSION: ${{ steps.stable.outputs.version }}
+        run: |
+          set -euo pipefail
+          mkdir -p assets
+          gh release download "$TAG" --dir assets --pattern "Abiding-Word_${VERSION}_amd64.deb" --pattern SHA256SUMS.txt
+          cd assets
+          original="Abiding-Word_${VERSION}_amd64.deb"
+          test -s "$original"
+          expected="$(awk -v n="$original" '{f=$2; sub(/^\*/, "", f); sub(/^\.\//, "", f); if (f==n) print $1}' SHA256SUMS.txt)"
+          [[ "$expected" =~ ^[a-fA-F0-9]{64}$ ]] || { echo "::error::Missing published hash for Linux package."; exit 1; }
+          actual="$(sha256sum "$original" | cut -d ' ' -f1)"
+          [[ "${actual,,}" == "${expected,,}" ]] || { echo "::error::Linux package checksum mismatch."; exit 1; }
+          cp -- "$original" Abiding-Word_latest_amd64.deb
+          sha256sum Abiding-Word_latest_amd64.deb > SHA256SUMS-latest-linux.txt
+
+      - name: Upload alias to dedicated Linux stable channel
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ steps.stable.outputs.tag }}
+        run: |
+          set -euo pipefail
+          if ! gh release view linux-stable-channel >/dev/null 2>&1; then
+            gh release create linux-stable-channel --title "Linux stable download channel" --notes "The fixed-name Debian package follows the latest published stable Linux release. See the versioned $TAG release for notes and archives." --prerelease --latest=false
+          fi
+          gh release upload linux-stable-channel assets/Abiding-Word_latest_amd64.deb assets/SHA256SUMS-latest-linux.txt --clobber
+          gh release view linux-stable-channel --json assets --jq '.assets[].name' | grep -Fx 'Abiding-Word_latest_amd64.deb'
+          echo "Linux stable alias: https://github.com/$GH_REPO/releases/download/linux-stable-channel/Abiding-Word_latest_amd64.deb"
