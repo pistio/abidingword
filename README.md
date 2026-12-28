@@ -9,7 +9,7 @@
 
 Read with your Bible, notes and sources side by side. Keep track of what you found and where you found it. When it’s time to teach, turn that work into a lesson, sermon or group study.
 
-**[Download for Windows 11 x64](https://github.com/pistio/abidingword/releases/tag/v0.5.3)** · [Linux downloads](#linux-downloads) · [Read the user guide](docs/guide/README.md) · [Share feedback](#help-shape-abiding-word)
+**[Download for Windows 11 x64](https://github.com/pistio/abidingword/releases/latest/download/Abiding-Word_latest_x64-setup.exe)** · [Linux downloads](#linux-downloads) · [Read the user guide](docs/guide/README.md) · [Share feedback](#help-shape-abiding-word)
 
 **[Free optional Markdown & Joplin add-on](https://github.com/pistio/abidingword/releases/download/v0.5.3/markdown-joplin.awplugin)** · Download separately; import editable Markdown or connect to a private Joplin notebook.
 
@@ -45,7 +45,7 @@ Jesus places these commands at the centre of the Law and the Prophets ([Matthew 
 
 ### Windows 11 x64
 
-1. **[Get Abiding Word 0.5.3](https://github.com/pistio/abidingword/releases/tag/v0.5.3)** and select the Windows x64 installer under **Assets**. The release also includes a SHA-256 checksum.
+1. **[Download the latest stable Windows installer](https://github.com/pistio/abidingword/releases/latest/download/Abiding-Word_latest_x64-setup.exe)** (`Abiding-Word_latest_x64-setup.exe`). For an illustrated explanation of unsigned-installer warnings and an optional checksum check, see the [website's Windows download section](https://abidingword.pistio.co.uk/#download).
 2. If you’re upgrading, [back up your studies first](docs/guide/08-settings-updates-backups.md#backups-by-hand). This is the current stable release, but the installer does not carry a Windows publisher signature, so Windows may show an unknown-publisher or SmartScreen warning. Already using Abiding Word on Windows? Check for updates in Settings → Updates.
 3. Open the app, choose **Add a Bible**, and try John 15. The interface is available in English, Deutsch, 한국어, Français, Español and Português.
 
