@@ -61,7 +61,7 @@ Les fonctions essentielles de lecture, d’étude et d’enseignement fonctionne
 <a id="linux-downloads"></a>
 ### Téléchargements Linux
 
-- **[Paquet .deb Linux moderne](https://github.com/pistio/abidingword/releases/download/v0.5.3-linux/Abiding-Word_0.5.3_amd64.deb)** : Le paquet `.deb` pour les systèmes récents nécessite glibc 2.39 ou une version ultérieure, GTK 3 et WebKitGTK 4.1, disponibles notamment sous Debian 13 et Ubuntu 24.04 LTS.
+- **[Paquet .deb Linux moderne](https://github.com/pistio/abidingword/releases/download/linux-stable-channel/Abiding-Word_latest_amd64.deb)** : Le paquet `.deb` pour les systèmes récents nécessite glibc 2.39 ou une version ultérieure, GTK 3 et WebKitGTK 4.1, disponibles notamment sous Debian 13 et Ubuntu 24.04 LTS.
 
 > [!WARNING]
 > **0.5.1 · Téléchargement compatible avec Debian 12 : le moteur WebKitGTK du système ne reçoit plus de correctifs de sécurité de Debian.** Cette version de compatibilité n’est pas recommandée pour un usage courant. Si vous choisissez de l’utiliser, travaillez hors ligne avec des fichiers locaux de confiance et laissez les fonctions en ligne facultatives désactivées. Préférez un système encore pris en charge. [Consultez l’avis de Debian](https://lists.debian.org/debian-security-announce/2026/msg00142.html) avant de [télécharger la version pour Debian 12 ou Chromebook](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux#debian-12-and-chromebook-linux-compatibility).
