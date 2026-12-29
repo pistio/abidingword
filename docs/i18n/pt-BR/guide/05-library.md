@@ -29,6 +29,20 @@ Sua **Biblioteca** reúne livros, artigos, notas de sermão e documentos. O Abid
 5. Confirme a inclusão.
 
 
+## Usar pastas conectadas (opcional)
+
+Em **Configurações → Dados e cópia de segurança → Pastas conectadas**, escolha **Conectar pasta** e informe o endereço WebDAV HTTPS, usuário e senha de aplicativo. No Nextcloud, copie o endereço WebDAV em Arquivos e crie uma senha de aplicativo nas configurações de segurança. A mesma conexão serve para fontes, backups e compartilhamento opcional.
+
+Na biblioteca, abra **Pastas conectadas** e navegue até uma subpasta. **Usar esta pasta como inicial** define a pasta inicial de Fontes. Marque a estrela para adicioná-la aos **Favoritos** (até 15 por conexão). Os favoritos aparecem logo abaixo de **Pastas conectadas**, no painel de Fontes à direita. Remover um favorito pede confirmação e não exclui a pasta.
+
+<p align="center">
+  <img src="../images/connected-folders.png" alt="Exemplo de pastas favoritas em Fontes à direita; nomes fictícios." width="900">
+</p>
+
+*Exemplo de pastas favoritas em Fontes à direita; nomes fictícios.*
+
+Para um arquivo, escolha **Salvar para uso off-line e abrir**; para vários, selecione até dez arquivos de fontes e salve a seleção. Eles são salvos um de cada vez, com indicação de progresso. As cópias ficam disponíveis off-line e os originais do servidor não são alterados ao salvar. Para uma Bíblia, escolha **Adicionar como Bíblia…** e revise edição, versículos reconhecidos e incertos, e licença antes de adicionar. Cancelar não altera a biblioteca de Bíblias. Exclua arquivos do servidor diretamente pelo serviço WebDAV.
+
 ## Livros sobre a passagem que você está lendo
 
 O painel **Fontes**, à direita, lista os livros da biblioteca ligados à passagem aberta à esquerda e indica por que cada um apareceu.
@@ -79,6 +93,8 @@ O arquivo original fica intacto. A exibição pode variar em relação a outros 
 <p align="center"><img src="../images/pdf-original.png" alt="Página original de um PDF fictício com referências bíblicas" width="900"></p>
 
 Em um PDF, **Original** também pode sublinhar as referências que puder localizar na página. Clique e escolha **Abrir na Bíblia**. A pesquisa pode abrir a página e marcar a ocorrência se a posição for conhecida com segurança; se não for possível garantir a posição exata, use **Leitura**. Em páginas que são só imagem, não há texto nativo para pesquisar ou clicar. O modo escolhido fica salvo por livro. Referências em cabeçalhos ou rodapés de página e em texto de lado ou da direita para a esquerda ficam sem link no PDF Original.
+
+No modo **Original** de PDF/EPUB, mantenha **Ctrl** e gire a roda do mouse para ajustar o zoom. Os controles de zoom do leitor continuam disponíveis.
 
 ## Marque seus livros
 

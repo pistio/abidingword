@@ -48,6 +48,8 @@ Abiding Word는 성경을 깊이 공부하는 데 쓰는 데스크톱 앱입니�
 - **글의 주인은 사용자입니다.** 직접 켜기 전에는 꺼져 있는 선택형 도우미가 가르침을 준비하면서 내가 쓴 글에 의견을 주고 표현을 다듬는 데 도움을 줄 수 있습니다. 대신 글을 쓰거나 내 글을 저절로 고치지는 않습니다. [가르침 준비하기](10-teaching.md)를 참고하세요.
 - **여섯 가지 화면 언어:** English, Deutsch, 한국어, Français, Español, Português.
 
+**0.5.4의 새 기능:** POZETEK부터 시작하고 설정에서 다른 공부 틀을 추가하거나 옮길 수 있습니다. [연결된 폴더](05-library.md)의 즐겨찾기 바로가기와 오프라인 저장, [데이터와 백업](08-settings-updates-backups.md)의 개별 WebDAV 폴더와 Joplin 연결 설정, [성경 읽기](02-reading-the-bible.md)의 원본 탐색 기능을 확인하세요.
+
 > [!NOTE]
 > 이 안내서는 [Abiding Word 0.5.4](https://github.com/pistio/abidingword/releases/tag/v0.5.4)을 기준으로 합니다. *예정*이라고 표시한 기능은 아직 사용할 수 없습니다.
 >

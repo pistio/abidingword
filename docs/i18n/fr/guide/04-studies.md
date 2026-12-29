@@ -11,30 +11,19 @@ Une **étude biblique** sert à **comprendre le texte biblique** : ce que vous y
 ## Commencer une étude
 
 <p align="center">
-  <img src="../images/new-study.png" alt="Formulaire d’une nouvelle étude en français." width="700">
+  <img src="../images/new-study.png" alt="Que souhaitez-vous étudier ?" width="760">
 </p>
 
-1. Cliquez sur **Nouvelle étude**, ou utilisez le formulaire de la page de départ.
-2. Indiquez ce que vous voulez étudier : un passage (`Jean 15,1-11`), un mot (`demeurer`) ou un sujet (`prière`).
-3. Choisissez le type d’étude :
+1. Cliquez sur **Nouvelle étude** et saisissez un passage, par exemple `Jean 15:1–11`.
+2. Gardez **Étude de passage** et le modèle **Étude guidée d’un passage biblique** (POZETEK), puis choisissez **Créer l’étude**. Au départ, seul POZETEK est proposé.
+3. Pour étudier un personnage, un mot, un livre entier ou un thème, ouvrez **Paramètres → Modèles → Étude biblique**, choisissez une méthode dans **Autres méthodes d’étude**, puis **Ajouter à ma liste**. Elle est disponible pour les nouvelles études. La masquer ne supprime aucune étude.
+4. Choisissez **Mon modèle** pour un modèle personnel ou **Plus d’options → Sans modèle** pour partir de zéro. Vous pouvez également modifier le titre proposé dans les options.
 
-   | Type | Sections de départ |
-   |---|---|
-   | **Étude de passage** | Texte · Observations · Contexte · Sens · Théologie · Application |
-   | **Étude de mot** | Mot · Occurrences · Éventail des sens · Passages clés · Conclusions |
-   | **Étude thématique** | Question ou sujet · Passages clés · Thèmes principaux · Conclusions · Application |
-   | **Préparation d’enseignement** | Étude de passage ouverte directement sur l’**Enseignement biblique**, pour choisir une prédication, une étude en groupe ou un cours |
+Observez les personnes, le lieu, le temps, les événements et le contexte du texte. Interprétez dans les explications, résumez le message central dans le noyau et ajoutez une application personnelle si nécessaire.
 
-   Dans **Plus d’options** : autres types d’étude (théologie biblique ou systématique, sans modèle ou avec vos propres modèles), et possibilité de donner votre propre titre.
-4. Cliquez sur **Créer l’étude**.
+Un modèle fournit une structure de départ, pas le texte. Ajoutez les parties facultatives au besoin. Le menu à trois points d'une partie permet de modifier sa place dans le plan ou de l'en retirer. Dans **Informations**, utilisez **Enregistrer comme mon modèle** pour réutiliser la structure : titres, indications, ordre et place dans le plan, sans textes, notes ni passages. Consultez les [paramètres et modèles](08-settings-updates-backups.md) pour les transférer vers un autre ordinateur.
 
-Chaque type part d’un **modèle** : quelques sections avec un titre et une indication qui disparaît lorsque vous commencez à écrire. Une ligne sous les choix énumère les sections proposées (*Commence par : Texte · Observations · …*). Les modèles fournis ne sont qu’un point de départ. Dans **Paramètres → Modèles**, utilisez **Enregistrer comme mon modèle** pour en créer une copie à personnaliser. D’autres sections utiles sont proposées à la fin de l’étude avec **Ajouter une section** (par exemple *Structure*, *Mots clés*, *Passages liés* et *Questions ouvertes* dans une étude de passage).
-
-Lorsqu’une version ultérieure simplifie le nom d’une section dans un modèle fourni, les études déjà créées affichent le nouveau libellé dans votre langue. Par exemple, la rubrique anglaise *Semantic Range* est devenue *Range of Meaning* dans la version 0.18.9. Les titres et indications que vous avez rédigés ne sont jamais modifiés.
-
-Chaque section peut être rattachée à une étape du **plan** de l’étude (*Texte, Compréhension, Théologie, Application, Public, Enseignement*). Le modèle propose ce rattachement. Vous pouvez le modifier dans les options de la section (**⋯ → Plan**) ou choisir de ne pas l’inclure dans le plan. Une section ajoutée avec votre propre titre n’est rattachée à aucune étape et reste à la suite de la section précédente.
-
-Pour réutiliser la structure d’une étude, ouvrez ses **Informations** et cliquez sur **Enregistrer comme mon modèle**. Le modèle reprend les sections, leurs titres et indications, leur ordre et leur place dans le plan. Vos textes, notes et passages restent dans l’étude. Votre modèle apparaît ensuite sous **Plus d’options** lors de la création d’une étude et peut être modifié dans **Paramètres → Modèles**.
+Pour un sermon, une étude de groupe ou une leçon, ouvrez ou créez un **enseignement biblique** dans une étude ou un projet.
 
 ## Regrouper des études en projets
 

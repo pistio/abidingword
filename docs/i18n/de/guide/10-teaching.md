@@ -82,6 +82,8 @@ Mit **Bibelstelle aufnehmen** verwendest du den Wortlaut der im Bibelbereich gew
 
 Sind bereits Folien angelegt, findest du auch unter **Materialien** den Präsentationsexport als PowerPoint, PDF, Vortragsblatt, Markdown oder Präsentationspaket.
 
+Für eine bearbeitbare Textkopie, die du wieder in Abiding Word öffnen kannst, nutze die optionale Erweiterung **Markdown & Joplin** statt eines Teilnehmerblatts. Siehe [Einstellungen](08-settings-updates-backups.md). Prüfe private Leiternotizen vor jeder Übertragung.
+
 ## Der optionale Assistent
 
 Schalte ihn unter [**Einstellungen → KI-Assistent**](08-settings-updates-backups.md#ai-assistant) ein. Danach steht die kleine **💡 KI-Hilfe** an den Abschnitten bereit.

@@ -64,6 +64,8 @@ Core reading, Study and Teaching do not require an internet connection.
 **Desk layout → Reset layout** puts the three panes back in their usual
 order and size. Your studies and library are not touched.
 
+Confirm the layout reset when asked, or cancel to keep your arrangement. It changes the layout, not your study or library.
+
 ## Bible texts
 
 <p align="center">
@@ -97,30 +99,15 @@ See [Looking after your library](05-library.md#looking-after-your-library-settin
 
 ## Templates
 
-A template is a reusable **starting structure**. Settings shows two kinds:
+A template is a starting structure. In **Settings → Templates → Bible Study**, **Guided Passage Study** (POZETEK) is shown by default. Select additional approved methods under **Other study methods**, then **Add to my list**. **Hide from my list** removes a method from the new-study choices only. The default POZETEK remains; your work is unchanged. **Save as my template** creates an editable personal copy of a built-in template. You can rename parts, write hints, change their order, add optional parts and assign them to the outline.
 
-- **Bible Study** templates: the parts a new study starts with (a passage
-  study: *Text, Observations, Context, Meaning, Theology, Application*). The
-  built-in ones can't be changed, but **Save as my template** makes your own
-  copy. In your own you can rename parts, add hints, change the order with
-  ▲ ▼, remove parts, tick **Add later** for a part you want offered under
-  *Add a part* rather than made at once, and choose where each part belongs
-  in the study **outline** (*Text, Understanding, Theology, Application,
-  Audience, Teaching*, or *Not in the outline*). Use as few or as many as you
-  like, in any order.
-- **Bible Teaching** templates: what a new teaching starts with, its kind and
-  its points, questions or steps. There is one built-in template for each
-  kind of teaching, which can't be changed. **Save as my template** beside one
-  makes your own copy, and **New Bible Teaching template…** starts one from
-  nothing. In your own you choose the kind, add, name, order and remove
-  points or steps, and give each step its kind.
+<p align="center">
+  <img src="images/templates.png" alt="Templates — Other study methods / Export… / Import…" width="760">
+</p>
 
-Your own templates have **Edit**, **Duplicate** and **Delete…**. You use a
-template when you begin a study or a teaching. Changing or deleting a
-template never changes a study or teaching already made from it.
+**Take templates to another computer:** select **Export…**, tick one or several Bible Study templates, and choose **Save file…** to create a single `.awstructure` file. Share only structures you have permission to distribute. Select **Import…** on the other computer, choose the file, review the names and parts, tick the templates you want, and confirm the selected import. A name already in use is given a new name; built-in templates become personal copies. Cancel or Escape adds nothing. No existing template or study is replaced. The file contains structure only: no study writing, Scripture text, notes, citations or books.
 
-These are not the **church templates** of a presentation (its colours, fonts
-and logo). Those are under *Church templates* in the presentation.
+**Bible Teaching** templates are separate. They organise the outline, points or steps of a sermon, group study or lesson. You can save and edit your own copies; changing or deleting any template does not change an existing study or teaching. Presentation church templates are slide designs and are managed in the presentation, not here.
 
 ## Language
 
@@ -221,7 +208,22 @@ service, keeping a key and checking the connection save by themselves.)
 
 ## Optional add-ons
 
-Download the free [Markdown & Joplin add-on](https://github.com/pistio/abidingword/releases/download/v0.5.4/markdown-joplin.awplugin). In **Settings → Plugins**, choose **Add an add-on…** and install the downloaded file. In Study or Teaching, save or open editable Markdown files or connect to a private Joplin notebook. Joplin transfers are manual; differing versions are preserved. In Joplin, close the token-copied message before choosing **Find notebooks** in Abiding Word. Removing the add-on keeps your documents and Joplin notes. Install this file in Abiding Word, not in Joplin. Editable Markdown works without Joplin.
+Download the free [Markdown & Joplin add-on](https://github.com/pistio/abidingword/releases/download/v0.5.4/markdown-joplin.awplugin). It is optional and separate from the app.
+
+1. Open **Settings → Plugins → Add an add-on…**, select the `.awplugin` file and choose **Install plugin**. Install it in Abiding Word, not Joplin.
+2. For editable Markdown only, open the **Markdown & Joplin** actions in your Project, Study or Teaching and use **Save as Markdown…** or **Open Markdown file…**. No Joplin connection is required.
+3. For Joplin, enable **Web Clipper** in Joplin Desktop, copy the token and save it in **Settings → Plugins → Joplin connection settings** using the port shown in Joplin. You can also open the same connection settings directly from the Markdown & Joplin panel.
+4. Choose **Connect to Joplin → Find notebooks** in your Project, Study or Teaching. Check the success or error message, select a private notebook, then review and approve each transfer.
+
+To bring an edited Joplin note back, choose **Find notes → Preview note → Import note**. Review the preview first; differing versions are preserved rather than silently overwritten.
+
+<p align="center">
+  <img src="images/joplin-settings.png" alt="Joplin connection settings before a token is saved." width="900">
+</p>
+
+*Joplin connection settings before a token is saved.*
+
+A transfer creates a new note rather than overwriting existing notes. This is manual editable-text transfer, not unattended sync or a full backup; images and document layout are not included. The token is stored securely on this computer, not in backups. Forgetting the connection or removing the add-on requires confirmation and does not delete your documents or Joplin notes.
 
 ## Data and backup
 
@@ -316,6 +318,16 @@ reach the warning and actions; the completion message also scrolls when needed.
 an interactive lesson (in English). It is added only when you ask, works
 without internet, and is yours to change or delete. Asking again while it is
 there adds nothing.
+
+### Optional WebDAV backups and workspace sharing
+
+Connect your account once under **Settings → Data and backup → Connected folders** (see [Your library](05-library.md)). Use separate private subfolders for backups and workspace sharing.
+
+- **WebDAV backups:** choose your connected account and **Folder for WebDAV backups → Choose a folder… → Use this folder**. Confirm the folder is private, then select **Back up to WebDAV**. This creates a manual full backup, not live sync. **Find backups** lists completed backups; download one and use the local restore option only after reviewing what it will replace.
+- **Save location:** work is always saved on this device first. To share across your own devices, choose a connection and **Folder for optional workspace sharing → Choose a folder… → Use this folder**, confirm the folder is private, then **Turn on WebDAV sync**. Use **Sync now** to check for changes. If a shared version is available, review before opening it; a local recovery copy is made before replacement. Conflicting changes are not silently overwritten. You can keep work on this device only.
+- Choosing a folder affects future operations; old files are not moved. Abiding Word creates its own child folders. Backups and shared work may include private notes and imported files, and are not encrypted by Abiding Word. Use private access-controlled folders, not public shares. Keep ordinary local backups.
+
+These features are for supported modern Windows and Linux. The older Debian 12/Chromebook compatibility edition should remain offline with trusted files.
 
 ## About this installation
 

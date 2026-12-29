@@ -10,29 +10,20 @@ Eine **Bibelstudie** dient dazu, den biblischen Text zu verstehen: Was fällt di
 
 ## Eine Studie beginnen
 
-<p align="center"><img src="../images/new-study.png" alt="Das Formular für ein neues Bibelstudium mit den verfügbaren Studienarten." width="700"></p>
+<p align="center">
+  <img src="../images/new-study.png" alt="Was möchtest du studieren?" width="760">
+</p>
 
-1. Klicke auf **Neues Bibelstudium** oder nutze das Formular auf dem Schreibtisch.
-2. Gib eine Stelle (`Joh 15,1–11`), ein Wort (`bleiben`) oder ein Thema (`Gebet`) ein.
-3. Wähle eine Studienart:
+1. Klicke auf **Neues Bibelstudium** und gib eine Bibelstelle ein, etwa `Joh 15,1–11`.
+2. Belasse **Bibeltextstudium** und die geführte Vorlage **POZETEK** und wähle **Bibelstudium erstellen**. Zu Beginn wird nur POZETEK angeboten.
+3. Für ein Personen-, Wort-, Bibelbuch- oder Themenstudium öffne **Einstellungen → Vorlagen → Bibelstudium**, wähle eine Methode unter **Weitere Studienmethoden** und gehe auf **Zur Auswahl hinzufügen**. Sie steht nun für neue Studien bereit. Ausblenden löscht keine bestehenden Studien.
+4. Mit **Meine Vorlage** nutzt du eine eigene Vorlage; unter **Weitere Optionen → Keine Vorlage** beginnst du ohne Vorlage. Dort lässt sich auch der vorgeschlagene Titel ändern.
 
-   | Art | Erste Abschnitte |
-   |---|---|
-   | **Bibeltextstudium** | Text · Beobachtungen · Zusammenhang · Bedeutung · Theologie · Anwendung |
-   | **Wortstudie** | Wort · Vorkommen · Bedeutungsbreite · Schlüsselstellen · Schlussfolgerungen |
-   | **Themenstudium** | Frage oder Thema · Schlüsselstellen · Hauptthemen · Schlussfolgerungen · Anwendung |
-   | **Lehre vorbereiten** | Eine Bibelstellenstudie mit geöffneter Lehransicht zur Wahl von Predigt, Gruppenbibelarbeit oder Unterricht |
+Beginne mit Beobachtungen zu Personen, Ort, Zeit, Ereignissen und Textzusammenhang. Deute den Text unter Erklärungen und fasse die zentrale Aussage im Kern zusammen. Ergänze bei Bedarf eine persönliche Anwendung.
 
-   Unter **Weitere Optionen** findest du biblisch-theologisches und systematisch-theologisches Studium, Personen- und Bibelbuchstudium, eigene Vorlagen sowie die Möglichkeit, ohne Vorlage zu beginnen und einen eigenen Titel einzugeben.
-4. Klicke auf **Bibelstudium erstellen**.
+Eine Vorlage gibt die Struktur vor, nicht den Inhalt. Ergänze weitere Abschnitte bei Bedarf. Über das Drei-Punkte-Menü eines Abschnitts kannst du seine Position in der Gliederung ändern oder ihn daraus herausnehmen. Öffne **Info** und wähle **Als eigene Vorlage speichern**, um eine Struktur wiederzuverwenden. Gespeichert werden Überschriften, Hinweise, Reihenfolge und Gliederung, nicht deine Texte, Notizen oder Bibelstellen. Wie du Vorlagen zwischen Geräten überträgst, steht unter [Einstellungen und Vorlagen](08-settings-updates-backups.md).
 
-Eine Vorlage gibt Abschnitte und kurze Schreibimpulse vor. Sie ist nur der Ausgangspunkt: Unter **Einstellungen → Vorlagen** kannst du eine Kopie als eigene Vorlage speichern und anpassen. Über **Abschnitt hinzufügen** am Ende kannst du etwa Aufbau, Schlüsselwörter, verwandte Bibelstellen oder offene Fragen ergänzen.
-
-Wird die Bezeichnung in einer eingebauten Vorlage geändert (etwa *Semantic Range* zu *Range of Meaning* in Version 0.18.9), zeigt die App auch vorhandene Studien mit der neuen Bezeichnung in deiner Sprache. Eigene Überschriften und Hinweise bleiben unangetastet.
-
-Ein Abschnitt kann einem Schritt der **Studienübersicht** zugeordnet sein: *Text, Verständnis, Theologie, Anwendung, Zuhörende, Lehre*. Die Vorlage legt die anfängliche Zuordnung fest. Über **⋯ → Gliederung** kannst du sie ändern oder den Abschnitt aus der Gliederung nehmen. Ein eigener Abschnitt ohne Zuordnung bleibt einfach hinter seinem Vorgänger.
-
-Um die Form wiederzuverwenden, öffne in der Studie **Info** und speichere sie als eigene Vorlage. Die Vorlage behält Abschnitte, Überschriften, Hinweise, Reihenfolge und Zuordnungen, aber keine Inhalte, Notizen oder Bibelstellen. Du findest sie beim Anlegen einer Studie unter **Weitere Optionen** und kannst sie in **Einstellungen → Vorlagen** bearbeiten.
+Für Predigten, Gruppenbibelarbeit und Unterricht kannst du eine **Bibellehre** in einem Studium oder Projekt öffnen oder erstellen.
 
 ## Projekte: zusammengehörige Studien bündeln
 

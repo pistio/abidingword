@@ -61,6 +61,8 @@ Allez à la page (PDF) ou au paragraphe (cliquez dessus dans **Texte**) où se t
 
 Cela fonctionne aussi pour les PDF numérisés : vous pouvez lire et marquer les pages, mais vous ne pouvez pas rechercher les mots contenus uniquement dans les images.
 
+**Affichage Original :** dans un PDF ou EPUB, maintenez **Ctrl** et tournez la molette pour zoomer. Lorsqu'un emplacement est identifié, suivez la référence jusqu'à cet endroit dans le document original, sans quitter cette vue. Un emplacement non identifié n'est pas deviné.
+
 ## Rechercher dans la Bible
 
 1. Dans la barre de l’application, en haut, vérifiez que le menu de recherche affiche **Bible**.

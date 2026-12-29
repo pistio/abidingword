@@ -79,6 +79,8 @@ As notas pessoais podem ser incluídas no seu manuscrito, não na folha de parti
 
 A opção de incluir a passagem bíblica usa apenas a edição indicada no painel **Bíblia**. Se nela faltar um versículo, o material informa qual versículo e conserva a referência. O texto só vai para o arquivo produzido no computador. Se já houver slides, **Materiais** também oferece a exportação da apresentação em PowerPoint, PDF, roteiro, Markdown ou pacote para apresentação.
 
+Para salvar uma cópia de texto editável que possa ser reaberta no Abiding Word, use o complemento opcional **Markdown & Joplin**, em vez do material para participantes. Consulte [Configurações](08-settings-updates-backups.md). Revise notas privadas do líder antes de enviar a um caderno.
+
 ## O assistente opcional
 
 O assistente começa desligado. Depois de ativá-lo em [Configurações → Assistente de IA](08-settings-updates-backups.md#assistente-de-ia), o comando **Ajuda da IA** aparece nas partes do ensino.

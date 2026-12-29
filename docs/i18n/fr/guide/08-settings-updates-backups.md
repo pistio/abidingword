@@ -46,6 +46,8 @@ Les fonctions principales de lecture, d’étude et d’enseignement ne nécessi
 
 **Agencer le bureau → Réinitialiser la disposition** remet les trois volets dans leur ordre habituel et à leur taille d’origine. Cela ne touche ni vos études ni votre bibliothèque.
 
+Confirmez la réinitialisation de la disposition ou annulez-la. Elle ne modifie que la disposition, jamais vos études ni vos sources.
+
 ## Traductions de la Bible
 
 <p align="center">
@@ -63,14 +65,15 @@ Retrouvez et triez vos livres et documents, corrigez leurs détails, classez-les
 
 ## Modèles
 
-Un modèle est une **structure de départ réutilisable**. Deux types figurent dans les paramètres :
+Un modèle est une structure de départ. Dans **Paramètres → Modèles → Étude biblique**, **Étude guidée d’un passage biblique** (POZETEK) apparaît au départ. Choisissez d'autres méthodes dans **Autres méthodes d’étude**, puis **Ajouter à ma liste**. **Masquer de ma liste** les masque uniquement dans les choix de nouvelles études. POZETEK et les études existantes restent inchangés. **Enregistrer comme mon modèle** crée une copie personnelle modifiable : titres, indications, ordre, parties facultatives et plan.
 
-- **Étude biblique** : les sections de départ d’une étude (pour une étude de passage : *Texte, Observations, Contexte, Sens, Théologie, Application*). Les modèles fournis ne sont pas modifiables, mais **Enregistrer comme mon modèle** en crée une copie à personnaliser. Vous pouvez renommer les sections, ajouter des indications, les réordonner avec ▲ ▼ ou les supprimer. Cochez **Ajouter plus tard** pour que la section soit proposée dans **Ajouter une section** au lieu d’être créée d’emblée. Choisissez enfin son emplacement dans le **plan** (*Texte, Compréhension, Théologie, Application, Public, Enseignement* ou hors du plan). Utilisez autant de sections que nécessaire, dans l’ordre de votre choix.
-- **Enseignement biblique** : le type et les points, questions ou étapes proposés quand vous créez un enseignement. Il existe un modèle fourni par type d’enseignement. Sans modifier ce modèle, choisissez **Enregistrer comme mon modèle** pour en faire une copie ou démarrez de zéro avec **Nouveau modèle d’enseignement biblique…**. Dans votre modèle, choisissez le type d’enseignement, ajoutez, nommez, réordonnez et supprimez les points et les étapes, puis indiquez le type de chaque étape.
+<p align="center">
+  <img src="../images/templates.png" alt="Modèles — Autres méthodes d’étude / Exporter… / Importer…" width="760">
+</p>
 
-Vos modèles proposent **Modifier**, **Dupliquer** et **Supprimer…**. Ils s’utilisent en commençant une étude ou un enseignement. Modifier ou supprimer un modèle ne change jamais les études ou enseignements déjà créés à partir de celui-ci.
+**Transférer des modèles :** choisissez **Exporter…**, sélectionnez un ou plusieurs modèles d'étude biblique, puis **Enregistrer le fichier…** pour créer un fichier `.awstructure`. Ne partagez que les modèles dont vous avez les droits. Sur l'autre ordinateur, choisissez **Importer…**, ouvrez le fichier, vérifiez les noms et les parties, sélectionnez ce qui vous intéresse et confirmez. Les noms déjà utilisés sont renommés; les modèles intégrés deviennent des copies personnelles. Annuler ou Échap n'ajoute rien. Aucun modèle ou étude existante n'est remplacé. Le fichier contient seulement la structure, sans texte d'étude, texte biblique, notes, citations ni livres.
 
-Il ne s’agit pas des **modèles d’église** qui règlent les couleurs, les polices et le logo des présentations. Ceux-ci se trouvent dans les paramètres de la présentation, sous **Modèles d’église**.
+Les modèles d'**enseignement biblique** sont séparés et organisent les parties des sermons, études de groupe et leçons. Vous pouvez créer et modifier des copies personnelles; modifier ou supprimer un modèle ne modifie pas les études ou enseignements existants. Les modèles de présentation de l'église se gèrent dans la présentation.
 
 ## Langue
 
@@ -116,7 +119,22 @@ Cliquez sur **Enregistrer** pour les options facultatives. L’activation de l�
 
 ## Extensions facultatives
 
-Téléchargez l’[extension gratuite Markdown et Joplin](https://github.com/pistio/abidingword/releases/download/v0.5.4/markdown-joplin.awplugin). Dans **Paramètres → Extensions**, choisissez **Ajouter une extension…** et installez le fichier. Dans Étude ou Enseignement, enregistrez ou ouvrez des fichiers Markdown modifiables, ou connectez un carnet Joplin privé. Les transferts sont manuels et les versions différentes sont conservées. Fermez le message de copie du jeton dans Joplin avant de choisir **Chercher des carnets** dans Abiding Word. Le retrait de l’extension conserve vos documents et vos notes Joplin. Installez ce fichier dans Abiding Word, pas dans Joplin. Le Markdown modifiable fonctionne sans Joplin.
+Téléchargez séparément l'[extension Markdown & Joplin gratuite](https://github.com/pistio/abidingword/releases/download/v0.5.4/markdown-joplin.awplugin).
+
+1. Ouvrez **Paramètres → Extensions → Ajouter une extension…**, choisissez le fichier `.awplugin`, puis **Installer l’extension**. Installez-le dans Abiding Word, pas dans Joplin.
+2. Dans un projet, une étude ou un enseignement, les actions **Markdown & Joplin** proposent **Enregistrer en Markdown…** et **Ouvrir un fichier Markdown…**, même sans connexion Joplin.
+3. Pour Joplin, activez **Web Clipper** dans Joplin Desktop, copiez le jeton et enregistrez-le dans **Paramètres → Extensions → Connexion à Joplin**, avec le port indiqué dans Joplin. Les mêmes paramètres sont accessibles directement dans le panneau Markdown & Joplin.
+4. Dans le projet, l'étude ou l'enseignement, choisissez **Se connecter à Joplin → Chercher des carnets**. Vérifiez le message de réussite ou d'erreur, choisissez un carnet privé et confirmez chaque transfert.
+
+Pour récupérer une note Joplin modifiée, choisissez **Chercher des notes → Aperçu de la note → Importer la note**. Vérifiez l’aperçu ; les versions divergentes sont conservées.
+
+<p align="center">
+  <img src="../images/joplin-settings.png" alt="Paramètres de connexion Joplin avant l’enregistrement du jeton." width="900">
+</p>
+
+*Paramètres de connexion Joplin avant l’enregistrement du jeton.*
+
+Le transfert crée une nouvelle note sans remplacer les anciennes. Il s'agit d'un transfert manuel de texte modifiable, non d'une synchronisation automatique ou d'une sauvegarde complète ; ni les images ni la mise en page ne sont incluses. Le jeton est conservé en sécurité sur cet ordinateur, hors des sauvegardes. Oublier la connexion ou retirer l'extension demande confirmation et ne supprime ni vos documents ni vos notes Joplin.
 
 ## Données et sauvegarde
 
@@ -155,6 +173,16 @@ Un point quotidien ne modifie jamais les fichiers importés. Si une ancienne cit
 La récupération se fait sur l’ordinateur. Elle n’envoie ni vos écrits ni vos sauvegardes à un service en ligne. La touche **Tab** permet d’accéder aux commandes, **Entrée** ou **Espace** de les activer. Si la fenêtre est étroite, faites défiler le panneau de récupération pour atteindre l’avertissement et les commandes. Au besoin, le message de confirmation se fait lui aussi défiler.
 
 **Ajouter le projet d’exemple** ajoute *Example: Abiding in Christ — John 15:1–11*. Le projet montre une étude biblique et comment elle devient une prédication, une étude en groupe et un cours interactif. Son contenu est en anglais. Il n’est ajouté qu’à votre demande, fonctionne hors ligne et peut être modifié ou supprimé. Répéter l’ajout quand il est déjà là ne crée rien de plus.
+
+### Sauvegardes WebDAV et partage facultatif de l'espace de travail
+
+Connectez le compte une fois dans **Paramètres → Données et sauvegarde → Dossiers connectés** (voir [Bibliothèque](05-library.md)). Choisissez des sous-dossiers privés distincts pour la sauvegarde et le partage.
+
+- **Sauvegardes WebDAV :** choisissez la connexion et **Dossier des sauvegardes WebDAV → Choisir un dossier… → Utiliser ce dossier**, confirmez que le dossier est privé puis **Sauvegarder sur WebDAV**. C'est une sauvegarde complète manuelle, pas une synchronisation en direct. **Rechercher des sauvegardes** liste les sauvegardes terminées ; téléchargez-en une et utilisez la restauration locale après vérification de ce qui sera remplacé.
+- **Emplacement de stockage :** les modifications sont toujours enregistrées d'abord sur cet appareil. Pour partager sur vos appareils, choisissez une connexion et **Dossier du partage facultatif de l’espace de travail → Choisir un dossier… → Utiliser ce dossier**, confirmez le dossier privé puis **Activer la synchronisation WebDAV**. Utilisez **Synchroniser maintenant**. Examinez une version partagée avant de l'ouvrir ; une copie de récupération locale est créée avant remplacement. Les modifications divergentes ne sont pas écrasées silencieusement. Vous pouvez revenir au stockage sur cet appareil uniquement.
+- Un changement de dossier s'applique aux opérations suivantes ; les anciens fichiers ne sont pas déplacés. Abiding Word crée ses propres sous-dossiers. Les copies peuvent inclure des notes privées et des fichiers importés et ne sont pas chiffrées par Abiding Word. Utilisez des dossiers privés à accès contrôlé et conservez vos sauvegardes locales.
+
+Réservé aux systèmes Windows et Linux modernes pris en charge. L'ancienne édition Debian 12/Chromebook doit rester hors ligne avec des fichiers locaux fiables.
 
 ## À propos de cette installation
 

@@ -10,26 +10,20 @@ O **Estudo bíblico** é o lugar para trabalhar na compreensão do texto: o que 
 
 ## Comece um estudo
 
-<p align="center"><img src="../images/new-study.png" alt="Formulário inicial com opções para criar um estudo bíblico" width="700"></p>
+<p align="center">
+  <img src="../images/new-study.png" alt="O que você gostaria de estudar?" width="760">
+</p>
 
-1. Clique em **Novo estudo** ou use o formulário da Mesa de estudo.
-2. Informe o que quer estudar: uma passagem (`João 15:1-11`), palavra (`permanecer`) ou tema (`oração`).
-3. Escolha o tipo de estudo:
+1. Clique em **Novo estudo** e informe uma passagem, por exemplo `João 15:1–11`.
+2. Mantenha **Estudo de passagem** e o modelo **Estudo guiado de uma passagem bíblica** (POZETEK), depois selecione **Criar estudo**. No início, apenas POZETEK aparece.
+3. Para estudar um personagem, uma palavra, um livro inteiro ou um tema, abra **Configurações → Modelos → Estudo bíblico**, escolha um método em **Outros métodos de estudo** e selecione **Adicionar à minha lista**. Ele aparecerá ao criar estudos. Ocultá-lo não exclui estudos existentes.
+4. Escolha **Meu modelo** para um modelo pessoal ou **Mais opções → Sem modelo** para começar sem modelo. Nas opções, você também pode alterar o título sugerido.
 
-   | Tipo | Seções iniciais |
-   |---|---|
-   | **Estudo de passagem** | Texto · Observações · Contexto · Sentido · Teologia · Aplicação |
-   | **Estudo de palavra** | Palavra · Ocorrências · Sentidos possíveis · Passagens principais · Conclusões |
-   | **Tema** | Pergunta ou tema · Passagens principais · Temas centrais · Conclusões · Aplicação |
-   | **Preparação para o ensino** | Abre um estudo de passagem direto no **Ensino bíblico**, onde você pode escolher sermão, estudo em grupo ou aula |
+Observe pessoas, lugar, tempo, acontecimentos e contexto do texto. Use as explicações para interpretar, resuma a mensagem central no núcleo e adicione uma aplicação pessoal se precisar.
 
-4. Em **Mais opções**, você encontra outros tipos, como teologia bíblica, teologia sistemática, estudo sem modelo ou seus próprios modelos, além da opção de personalizar o título. Clique em **Criar estudo**.
+O modelo oferece a estrutura inicial, não o texto. Adicione partes opcionais conforme precisar. No menu de três pontos de uma seção, altere sua posição no esboço ou deixe-a fora dele. Em **Informações**, escolha **Salvar como meu modelo** para reutilizar a estrutura: títulos, orientações, ordem e posição no esboço, sem textos, notas ou passagens. Consulte [Configurações e modelos](08-settings-updates-backups.md) para transferir modelos entre computadores.
 
-Os **modelos** fornecem algumas seções com títulos e orientações breves. A descrição abaixo do seletor mostra com quais seções o estudo começa. Em **Configurações → Modelos**, salve uma cópia editável de um modelo do programa. Outras seções, como estrutura, palavras-chave, passagens relacionadas e perguntas em aberto, estão disponíveis ao adicionar uma seção no fim do estudo. Se nomes ou instruções de um modelo padrão forem atualizados, a nova redação aparece nos estudos existentes. O programa nunca muda títulos ou instruções escritos por você.
-
-Cada seção pode fazer parte do esboço do estudo: texto, compreensão, teologia, aplicação, público e ensino. Você pode mudar essa classificação pelo menu **⋯** da seção ou deixá-la fora do esboço. Uma seção acrescentada com um título próprio não fica ligada automaticamente a nenhuma etapa; aparece depois da anterior.
-
-Para reutilizar a estrutura, abra as informações do estudo e salve-o como modelo próprio. Ele conserva as seções, os títulos, as orientações, a ordem e os lugares no esboço. Seu texto, suas notas e suas passagens ficam só no estudo. O novo modelo aparece em **Mais opções** e pode ser editado em **Configurações → Modelos**.
+Para preparar sermões, estudos em grupo ou aulas, abra ou crie um **ensino bíblico** em um estudo ou projeto.
 
 ## Projetos: reúna estudos relacionados
 

@@ -31,6 +31,20 @@ La **biblioteca** reúne tus propios libros, artículos, apuntes de sermones y d
 5. Elige el **tipo** (libro, artículo, apuntes, sermón, conferencia o documento) e indica si se puede compartir. Para un libro que compraste, lo prudente es marcarlo como copia personal que no se puede compartir.
 6. Pulsa el botón para añadirlo a la biblioteca.
 
+## Usar carpetas conectadas (opcional)
+
+En **Configuración → Datos y copia de seguridad → Carpetas conectadas**, elige **Conectar una carpeta** e introduce la dirección WebDAV HTTPS, nombre de usuario y contraseña de aplicación. En Nextcloud, copia la dirección WebDAV desde Archivos y crea una contraseña de aplicación en los ajustes de seguridad. La misma conexión sirve para fuentes, copias y espacio compartido opcional.
+
+En la biblioteca, abre **Carpetas conectadas** y navega hasta una subcarpeta. **Usar esta carpeta como inicio** define el inicio de Fuentes. Marca la estrella para añadir una carpeta a **Favoritos** (hasta 15 por conexión). Los favoritos aparecen directamente bajo **Carpetas conectadas** en el panel derecho de Fuentes. Quitar un favorito pide confirmación y no elimina la carpeta.
+
+<p align="center">
+  <img src="../images/connected-folders.png" alt="Ejemplo de carpetas favoritas en Fuentes a la derecha; nombres ficticios." width="900">
+</p>
+
+*Ejemplo de carpetas favoritas en Fuentes a la derecha; nombres ficticios.*
+
+Para un archivo, selecciona **Guardar sin conexión y abrir**; para varios, marca hasta diez archivos fuente y guarda la selección. Se guardan uno por uno, mostrando el progreso. Podrás leer las copias sin conexión; guardar no cambia los originales del servidor. Si es una Biblia, pulsa **Añadir como Biblia…** y revisa la edición, los versículos reconocidos e inciertos y la licencia antes de añadirla. Cancelar no cambia la biblioteca bíblica. Elimina archivos del servidor directamente desde el servicio WebDAV.
+
 ## Libros sobre el pasaje abierto
 
 El panel **Fuentes**, a la derecha, muestra qué libros de tu biblioteca hablan del pasaje abierto a la izquierda y explica **por qué** aparecen:
@@ -110,6 +124,8 @@ En la vista **Original** de un **PDF**, las referencias bíblicas que se pueden 
 > Esta parte de la aplicación es reciente y sigue en pruebas. Las referencias de encabezados y pies de página, así como las del texto girado o escrito de derecha a izquierda, se dejan sin enlace intencionadamente.
 
 <a id="marking-your-books"></a>
+En la vista **Original** de PDF/EPUB, mantén **Ctrl** y gira la rueda del ratón para cambiar el zoom. También están disponibles los controles de zoom del lector.
+
 ## Marcar tus libros
 
 Marca los libros como harías en papel: resalta una frase, escribe una nota al margen o deja un marcador. Abiding Word guarda tus marcas por separado, sin modificar el archivo.

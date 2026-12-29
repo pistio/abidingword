@@ -32,6 +32,8 @@ Wähle ein **helles**, **dunkles** oder, wo unterstützt, an das **System angepa
 
 **Schreibtisch einrichten → Anordnung zurücksetzen** stellt Anordnung und Größe der Bereiche wieder her. Studien und Bibliothek bleiben unberührt.
 
+Bestätige das Zurücksetzen der Anordnung oder brich ab. Nur die Anordnung wird verändert, nicht deine Studien oder Quellen.
+
 ## Bibelübersetzungen
 
 <p align="center"><img src="../images/bible-texts.png" alt="Die installierte Lutherbibel 1912 unter Bibelübersetzungen." width="660"></p>
@@ -47,12 +49,15 @@ Hier suchst und sortierst du deine Bücher, korrigierst Angaben, ordnest Kategor
 
 ## Vorlagen
 
-Eine Vorlage ist ein wiederverwendbarer **Ausgangspunkt**.
+Eine Vorlage ist eine wiederverwendbare Ausgangsstruktur. Unter **Einstellungen → Vorlagen → Bibelstudium** erscheint zunächst POZETEK. Wähle weitere verfügbare Methoden unter **Weitere Studienmethoden** und dann **Zur Auswahl hinzufügen**. **Aus Auswahl ausblenden** blendet eine Methode nur aus der Auswahl aus; POZETEK bleibt und vorhandene Studien werden nicht geändert. **Als eigene Vorlage speichern** erstellt eine bearbeitbare Kopie. Du kannst Abschnitte umbenennen, Hinweise und optionale Teile ergänzen, die Reihenfolge ändern und die Gliederung festlegen.
 
-- **Bibelstudium:** Die Vorlage legt Anfangsabschnitte fest, etwa Text, Beobachtungen, Zusammenhang, Bedeutung, Theologie und Anwendung. Eingebaute Vorlagen bleiben unverändert. Speichere eine eigene Kopie, um Abschnitte umzubenennen, Hinweise hinzuzufügen, mit **▲ ▼** umzuordnen oder Abschnitte zu entfernen. Markiere einen Abschnitt als später hinzuzufügen, wenn ihn die App nur vorschlagen soll. Weise jedem Abschnitt bei Bedarf einen Platz in der Gliederung zu.
-- **Biblische Lehre:** Die Vorlage legt Art, Punkte, Fragen oder Schritte fest. Zu jeder Lehrart gibt es eine eingebaute Vorlage. Kopiere sie als eigene Vorlage oder beginne mit einer leeren. Wähle die Lehrart und benenne, ordne, ergänze oder lösche Punkte und Schritte. Weise Schritten den passenden Typ zu.
+<p align="center">
+  <img src="../images/templates.png" alt="Vorlagen — Weitere Studienmethoden / Exportieren… / Importieren…" width="760">
+</p>
 
-Eigene Vorlagen lassen sich bearbeiten, duplizieren und löschen. Bereits angelegte Studien oder Lehreinheiten ändern sich dabei nicht. Vorlagen für Predigt- oder Gemeindefolien (Farben, Schrift und Logo) findest du getrennt in der Präsentation.
+**Vorlagen übertragen:** Wähle **Exportieren…**, markiere eine oder mehrere Bibelstudiumsvorlagen und speichere mit **Datei speichern…** eine `.awstructure`-Datei. Teile nur Vorlagen, die du verbreiten darfst. Am anderen Gerät wähle **Importieren…**, öffne die Datei, prüfe Namen und Abschnitte, markiere die gewünschten Vorlagen und bestätige den Import. Doppelte Namen erhalten einen neuen Namen, mitgelieferte Vorlagen werden persönliche Kopien. Abbrechen oder Esc fügt nichts hinzu. Keine vorhandene Vorlage und kein Studium wird ersetzt. Die Datei enthält nur Struktur, keine Texte, Bibeltexte, Notizen, Zitate oder Bücher.
+
+**Bibellehre:** Lehrvorlagen sind separat und geben den Aufbau einer Predigt, Gruppenbibelarbeit oder Lektion vor. Eigene Kopien lassen sich bearbeiten; Änderungen oder Löschen einer Vorlage wirken sich nicht auf bestehende Studien oder Lehreinheiten aus. Präsentationsdesigns der Gemeinde werden in der Präsentation verwaltet.
 
 ## Sprache
 
@@ -83,7 +88,22 @@ Speichere Änderungen an den Extras ausdrücklich. Assistent-Status, Dienstwahl,
 
 ## Optionale Erweiterungen
 
-Lade die kostenlose [Markdown- und Joplin-Erweiterung](https://github.com/pistio/abidingword/releases/download/v0.5.4/markdown-joplin.awplugin) herunter. Wähle in **Einstellungen → Plugins** die Option **Erweiterung hinzufügen…** und installiere die Datei. In Studium und Lehrvorbereitung kannst du Markdown-Dateien speichern oder öffnen oder ein privates Joplin-Notizbuch verbinden. Die Übertragung erfolgt manuell; unterschiedliche Versionen bleiben erhalten. Schließe in Joplin nach dem Kopieren des Tokens die Meldung, bevor du in Abiding Word **Notizbücher suchen** wählst. Beim Entfernen der Erweiterung bleiben deine Dokumente und Joplin-Notizen erhalten. Installiere diese Datei in Abiding Word, nicht in Joplin. Bearbeitbares Markdown funktioniert auch ohne Joplin.
+Lade die kostenlose [Markdown-&-Joplin-Erweiterung](https://github.com/pistio/abidingword/releases/download/v0.5.4/markdown-joplin.awplugin) separat herunter.
+
+1. Öffne **Einstellungen → Plugins → Erweiterung hinzufügen…**, wähle die `.awplugin`-Datei und dann **Plugin installieren**. Installiere sie in Abiding Word, nicht in Joplin.
+2. Im Projekt, Bibelstudium oder in der Lehreinheit wähle unter **Markdown & Joplin** den Befehl **Als Markdown speichern…** oder **Markdown-Datei öffnen…**. Dafür brauchst du keine Joplin-Verbindung.
+3. Für Joplin aktiviere in Joplin Desktop den **Web Clipper**, kopiere den Schlüssel und speichere ihn unter **Einstellungen → Plugins → Joplin-Verbindung** mit dem dort angezeigten Port. Dieselbe Verbindungseinstellung erreichst du direkt im Markdown-&-Joplin-Bereich.
+4. Wähle im Projekt, Studium oder in der Lehreinheit **Mit Joplin verbinden → Notizbücher suchen**. Prüfe die Erfolgsmeldung oder den Fehler, wähle ein privates Notizbuch und bestätige jede Übertragung.
+
+Um eine bearbeitete Joplin-Notiz zurückzuholen, wähle **Notizen suchen → Notiz ansehen → Notiz importieren**. Prüfe die Vorschau zuerst; unterschiedliche Versionen bleiben erhalten.
+
+<p align="center">
+  <img src="../images/joplin-settings.png" alt="Joplin-Verbindung vor dem Speichern eines Schlüssels." width="900">
+</p>
+
+*Joplin-Verbindung vor dem Speichern eines Schlüssels.*
+
+Die Übertragung erstellt eine neue Joplin-Notiz, ohne andere zu überschreiben. Es handelt sich um manuellen Texttransfer, nicht um automatische Synchronisierung oder eine vollständige Sicherung; Bilder und Layout werden nicht mitgenommen. Der Schlüssel bleibt sicher auf diesem Gerät, nicht in Sicherungen. Das Vergessen der Verbindung oder Entfernen der Erweiterung erfordert Bestätigung und löscht keine Dokumente oder Joplin-Notizen.
 
 ## Daten und Sicherung
 
@@ -118,6 +138,16 @@ Die laufende App legt pro UTC-Tag eine geprüfte Datenbankkopie an; bis zu siebe
 Importierte Dateien bleiben bei diesem Vorgang unverändert. Fehlt eine Datei, auf die ein älterer Nachweis verweist, bleibt sie weiterhin aus; für die Wiederherstellung der Datei brauchst du die vollständige Sicherung. Wiederherstellungspunkte müssen der aktuellen Datenbankversion entsprechen; andernfalls ist eine kompatible vollständige Sicherung nötig. Die Wiederherstellung läuft lokal. **Tab**, **Enter** und **Leertaste** bedienen die Schaltflächen; bei schmalem Fenster kannst du zu Warnung und Abschlussmeldung scrollen.
 
 Über **Beispielprojekt hinzufügen** erhältst du ein englisches Projekt zu Johannes 15,1–11 mit einer Studie und Beispielen für Predigt, Gruppenbibelarbeit und interaktiven Unterricht. Es wird nur auf Wunsch hinzugefügt, funktioniert offline und lässt sich ändern oder löschen. Solange es vorhanden ist, wird es nicht doppelt hinzugefügt.
+
+### WebDAV-Sicherungen und Arbeitsbereichssynchronisierung (optional)
+
+Verbinde dein Konto einmal unter **Einstellungen → Daten und Sicherung → Verbundene Ordner** (siehe [Bibliothek](05-library.md)). Nutze unterschiedliche private Unterordner für Sicherungen und Synchronisierung.
+
+- **WebDAV-Sicherungen:** Wähle Verbindung und **Ordner für WebDAV-Sicherungen → Ordner auswählen… → Diesen Ordner verwenden**. Bestätige, dass der Ordner privat ist, und wähle **Auf WebDAV sichern**. Dies ist eine manuelle Vollsicherung, keine Live-Synchronisierung. **Sicherungen suchen** zeigt vollständige Sicherungen; lade eine herunter und stelle sie lokal erst nach Prüfung wieder her.
+- **Speicherort:** Deine Arbeit wird zuerst lokal gespeichert. Wähle für mehrere eigene Geräte die Verbindung und **Ordner für die optionale Arbeitsbereichssynchronisierung → Ordner auswählen… → Diesen Ordner verwenden**, bestätige den privaten Ordner und aktiviere **WebDAV-Synchronisierung einschalten**. Mit **Jetzt synchronisieren** prüfst du Änderungen. Prüfe einen freigegebenen Stand vor dem Öffnen; vor dem Ersetzen wird eine lokale Wiederherstellungskopie angelegt. Unterschiedliche Bearbeitungen werden nicht unbemerkt überschrieben. Du kannst die Arbeit jederzeit nur lokal behalten.
+- Ein neuer Speicherort gilt für künftige Vorgänge; alte Dateien werden nicht verschoben. Abiding Word legt eigene Unterordner an. Sicherungen und gemeinsame Arbeitsstände können private Notizen und importierte Dateien enthalten; Abiding Word verschlüsselt sie nicht. Verwende private, zugriffsgeschützte Ordner und behalte lokale Sicherungen.
+
+Nur für unterstützte moderne Windows- und Linux-Systeme. Die alte Debian-12-/Chromebook-Ausgabe sollte offline mit vertrauenswürdigen lokalen Dateien bleiben.
 
 ## Über diese Installation
 

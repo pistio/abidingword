@@ -39,6 +39,20 @@ the right ones beside the passage you are studying.
    choice for books you bought.
 6. Click **Add to library**.
 
+## Using connected folders (optional)
+
+In **Settings → Data and backup → Connected folders**, choose **Connect a folder** and enter your HTTPS WebDAV address, user name and app password. For Nextcloud, copy the WebDAV address from Files and create an app password in its security settings. The same account can serve Sources, backups and optional workspace sharing without reconnecting.
+
+In Library, open **Connected folders** and browse to a subfolder. **Start in this folder** sets the starting folder for Sources. Mark a folder with the star to add it to **Favourites** (up to 15 per connection). These appear directly under **Connected folders** in the right-hand Sources pane; select one to jump straight there. Removing a favourite requires confirmation and does not delete the folder.
+
+<p align="center">
+  <img src="images/connected-folders.png" alt="Example of favourite folders in the right Sources pane; names are fictional." width="900">
+</p>
+
+*Example of favourite folders in the right Sources pane; names are fictional.*
+
+Select **Save offline and open** for one file or tick up to ten source files and use **Save selected**. Abiding Word saves them one at a time and shows progress. Saved copies work offline; the server originals are not changed by saving. If your file is a Bible, choose **Add as Bible…**, review its edition, recognised verses, uncertain parts and licence before adding. Cancel leaves the Bible library unchanged. To delete server files, use your WebDAV service directly.
+
 ## Books for the passage you are reading
 
 The **Sources** pane on the right always lists the books in your library that
@@ -141,6 +155,8 @@ underlined too. Click one and choose **Open in Bible**:
 > This part of Abiding Word is new and still being tested. Bible references in
 > page headers and footers, and in sideways or right-to-left text, are left
 > unclickable on purpose.
+
+In **Original** PDF/EPUB view, hold **Ctrl** and turn the mouse wheel to zoom. The zoom controls are also available in the reader.
 
 ## Marking your books
 

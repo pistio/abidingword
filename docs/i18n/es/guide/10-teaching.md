@@ -95,6 +95,8 @@ La opción para **incluir el pasaje bíblico** inserta el texto de la Biblia sel
 
 Tras preparar las diapositivas, puedes guardar la presentación desde **Materiales** en los mismos formatos que en la propia presentación: PowerPoint, PDF, guion del orador, Markdown o paquete para presentar.
 
+Para guardar una copia de texto editable que puedas volver a abrir en Abiding Word, usa el complemento opcional **Markdown & Joplin**, no la hoja para participantes. Consulta [Configuración](08-settings-updates-backups.md). Revisa las notas privadas del responsable antes de transferirlas.
+
 ## El asistente (opcional)
 
 El **Asistente de IA** está **desactivado** hasta que lo actives en [Configuración → Asistente de IA](08-settings-updates-backups.md#asistente-de-ia). Al activarlo, aparece un pequeño botón **💡 Ayuda de IA** junto a cada parte de la enseñanza.

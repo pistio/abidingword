@@ -61,6 +61,8 @@ Ve a la página (en un PDF) o pulsa el párrafo en **Texto**. Elige la opción p
 
 También funciona con PDF escaneados: puedes leer y marcar sus páginas, aunque no buscar palabras.
 
+**Vista Original:** en PDF o EPUB, mantén **Ctrl** y gira la rueda del ratón para ampliar o reducir. Si se conoce la ubicación de un pasaje, sigue la referencia directamente hasta ese lugar sin salir de la vista del documento original. No se inventan ubicaciones no identificadas.
+
 ## Buscar en la Biblia
 
 1. En la barra superior, comprueba que el selector de búsqueda indica **Escrituras**.

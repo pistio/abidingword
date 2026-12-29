@@ -52,6 +52,8 @@ path: **read the Word → understand it → teach it**.
   [Preparing to teach](10-teaching.md)).
 - **Six languages:** English, Deutsch, 한국어, Français, Español and Português.
 
+**New in 0.5.4:** POZETEK is the starting study method; add or share other templates from Settings. [Connected folders](05-library.md) now have direct favourites and offline saving, while [Settings and backups](08-settings-updates-backups.md) explain separate WebDAV destinations and the clearer optional Joplin connection. See [Reading the Bible](02-reading-the-bible.md) for original-document navigation.
+
 > [!NOTE]
 > This guide covers [Abiding Word 0.5.4](https://github.com/pistio/abidingword/releases/tag/v0.5.4). Features marked *planned* are not available yet.
 >

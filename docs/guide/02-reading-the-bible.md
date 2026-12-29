@@ -89,6 +89,8 @@ list.
 This works for scanned PDFs too: their pages can be read and marked, though
 their words cannot be searched.
 
+**Original view:** with a PDF or EPUB, hold **Ctrl** and turn the mouse wheel to zoom in or out. When a passage location is known, follow its reference directly to that location in the original document; the original view stays open instead of switching you to the verse-text view. If the location has not been identified, it is still not guessed.
+
 ## Searching the Bible
 
 1. In the app bar at the top, make sure the search menu says **Scripture**.

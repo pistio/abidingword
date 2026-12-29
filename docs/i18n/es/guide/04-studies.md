@@ -11,30 +11,19 @@ En un **estudio bíblico** trabajas para **comprender el texto bíblico**: qué 
 ## Iniciar un estudio
 
 <p align="center">
-  <img src="../images/new-study.png" alt="Formulario de nuevo estudio con opciones para estudiar un pasaje, una palabra o un tema, o preparar una enseñanza" width="700">
+  <img src="../images/new-study.png" alt="¿Qué te gustaría estudiar?" width="760">
 </p>
 
-1. Pulsa **Nuevo estudio** (también puedes usar el formulario de la pantalla inicial).
-2. Escribe qué quieres estudiar: un pasaje (`Juan 15:1-11`), una palabra (`permanecer`) o un tema (`oración`).
-3. Elige el tipo de estudio:
+1. Pulsa **Nuevo estudio** y escribe un pasaje, por ejemplo `Juan 15:1–11`.
+2. Mantén **Estudio de pasaje** y la plantilla **Estudio guiado de un pasaje bíblico** (POZETEK), y pulsa **Crear estudio**. Al principio solo aparece POZETEK.
+3. Para estudiar un personaje, una palabra, un libro entero o un tema, abre **Configuración → Plantillas → Estudio bíblico**, selecciona un método en **Otros métodos de estudio** y pulsa **Añadir a mi lista**. Ahora podrás elegirlo al crear un estudio. Ocultarlo no elimina los estudios anteriores.
+4. Usa **Mi plantilla** para una plantilla personal o **Más opciones → Sin plantilla** para empezar sin plantilla. En las opciones también puedes cambiar el título sugerido.
 
-   | Tipo | Apartados iniciales |
-   |---|---|
-   | **Estudio de un pasaje** | Texto · Observaciones · Contexto · Significado · Teología · Aplicación |
-   | **Estudio de una palabra** | Palabra · Apariciones · Campo de significados · Pasajes clave · Conclusiones |
-   | **Tema** | Pregunta o tema · Pasajes clave · Temas principales · Conclusiones · Aplicación |
-   | **Preparar una enseñanza** | Un estudio de un pasaje que se abre directamente en **Enseñanza bíblica**, listo para elegir un sermón, un estudio en grupo o una lección |
+Observa personas, lugar, tiempo, sucesos y contexto del texto. Usa las explicaciones para interpretar, resume el mensaje central en el núcleo y añade una aplicación personal si la necesitas.
 
-   En **Más opciones** puedes elegir otros tipos (teología bíblica, teología sistemática, sin plantilla o una plantilla propia) y escribir tu propio título.
-4. Pulsa **Crear estudio**.
+La plantilla ofrece una estructura inicial, no el contenido. Añade apartados opcionales cuando los necesites. En el menú de tres puntos de un apartado puedes modificar su posición en el esquema o dejarlo fuera. Abre **Información** y elige **Guardar como mi plantilla** para reutilizar la estructura: títulos, indicaciones, orden y lugar en el esquema, pero no textos, notas ni pasajes. Consulta [Configuración y plantillas](08-settings-updates-backups.md) para llevarlas a otro ordenador.
 
-Cada tipo parte de una **plantilla** sencilla: unos apartados con encabezados y una breve indicación que desaparece al escribir. Debajo de las opciones se indican los apartados iniciales. Las plantillas incluidas son un punto de partida. Usa **Guardar como mi plantilla** en **Configuración → Plantillas** para crear una copia y adaptarla. Si más adelante necesitas apartados como *Estructura*, *Palabras clave*, *Pasajes relacionados* o *Preguntas pendientes*, pulsa la opción para añadir un apartado al final del estudio.
-
-Si una versión posterior expresa de forma más clara el nombre de un apartado de una plantilla incluida, verás la nueva redacción en tu idioma también en estudios anteriores. Por ejemplo, en la versión 0.18.9 se aclaró el nombre del apartado sobre el campo de significados en el estudio de una palabra. Los títulos e indicaciones que tú hayas escrito no cambian.
-
-Cada apartado puede tener un lugar en el **esquema** del estudio: *Texto, Comprensión, Teología, Aplicación, Público, Enseñanza*. La plantilla propone una ubicación. Puedes cambiarla en las opciones del apartado (**⋯ → Esquema**) o dejarlo fuera del esquema. Un apartado con un título que añadas tú queda justo después del anterior, sin asignación a una fase.
-
-Para reutilizar la estructura de un estudio, abre **Información** y elige **Guardar como mi plantilla**. Se guardan los apartados, títulos, indicaciones, orden y ubicación en el esquema. Tus textos, notas y pasajes permanecen en el estudio. Al crear otro, encontrarás la plantilla en **Más opciones** y podrás editarla en **Configuración → Plantillas**.
+Para preparar un sermón, estudio en grupo o clase, abre o crea una **enseñanza bíblica** dentro de un estudio o proyecto.
 
 ## Proyectos: agrupar estudios relacionados
 

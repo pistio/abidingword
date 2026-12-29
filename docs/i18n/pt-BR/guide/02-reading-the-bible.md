@@ -57,6 +57,8 @@ Vá até a página do PDF ou, em **Texto**, clique no parágrafo. Escolha **Marc
 
 Isso também funciona com PDFs escaneados: você pode ler e marcar páginas, mas não pesquisar palavras nelas.
 
+**Modo Original:** em PDF ou EPUB, mantenha **Ctrl** pressionado e gire a roda do mouse para alterar o zoom. Quando a localização de uma passagem estiver identificada, siga sua referência diretamente para esse ponto no documento, sem sair da visualização Original. Localizações não identificadas não são adivinhadas.
+
 ## Pesquise na Bíblia
 
 1. No menu de pesquisa da barra superior, selecione **Bíblia**.

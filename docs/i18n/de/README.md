@@ -17,6 +17,8 @@ Lies die Bibel, halte deine Notizen fest und ziehe deine Quellen heran, ohne zwi
 
 **[Kostenlose optionale Markdown- und Joplin-Erweiterung](https://github.com/pistio/abidingword/releases/download/v0.5.4/markdown-joplin.awplugin)** · Separat herunterladen; bearbeitbare Markdown-Dateien importieren oder ein privates Joplin-Notizbuch verbinden.
 
+**0.5.4:** Direkte Ordnerfavoriten, übertragbare Bibelstudiumsvorlagen und übersichtlichere WebDAV- und Joplin-Einstellungen.
+
 **Abiding Word ist und bleibt eine vollwertige, kostenlose App für Bibelstudium und Lehre.** Bestehende kostenlose Funktionen werden nicht kostenpflichtig. Auch künftige Verbesserungen der zentralen Werkzeuge zum Studieren und Lehren bleiben kostenlos.
 
 Optionale Plugins sowie separat lizenzierte Bibelübersetzungen und Studienressourcen können künftig zum Kauf angeboten werden. Solche Angebote werden klar gekennzeichnet und separat bepreist. Sie sind für die vollwertige Nutzung der kostenlosen App nicht erforderlich.

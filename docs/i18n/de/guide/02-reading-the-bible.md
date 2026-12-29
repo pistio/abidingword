@@ -57,6 +57,8 @@ Gehe in einem PDF zur Seite oder klicke unter **Text** auf den Absatz, in dem di
 
 Das geht auch mit eingescannten PDFs: Du kannst die Seiten lesen und markieren, auch wenn sich ihr Text nicht durchsuchen lässt.
 
+**Originalansicht:** Halte bei PDF oder EPUB **Strg** gedrückt und drehe das Mausrad, um zu vergrößern oder zu verkleinern. Ist die Fundstelle einer Bibelstelle bekannt, öffnet die Referenz die Stelle direkt im Original; du bleibst in der Originalansicht. Nicht identifizierte Stellen werden nicht geraten.
+
 ## In der Bibel suchen
 
 1. Wähle oben in der App-Leiste den Suchbereich **Bibel**.

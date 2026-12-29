@@ -48,6 +48,8 @@ Abiding Word est une application de bureau pour étudier la Bible en profondeur.
 - **Vous êtes l’auteur.** Un assistant facultatif, désactivé par défaut, peut commenter et aider à affiner vos écrits en préparation d’un enseignement. Il ne rédige pas à votre place et ne modifie jamais votre texte de lui-même (voir [Préparer un enseignement](10-teaching.md)).
 - **Six langues :** français, anglais, allemand, coréen, espagnol et portugais.
 
+**Nouveautés de 0.5.4 :** POZETEK comme méthode de départ, modèles supplémentaires et transfert de structures dans les paramètres. Retrouvez les favoris directs et fichiers hors ligne dans les [dossiers connectés](05-library.md), les destinations WebDAV et la connexion Joplin dans les [paramètres](08-settings-updates-backups.md), et la navigation dans le document original dans [Lire la Bible](02-reading-the-bible.md).
+
 > [!NOTE]
 > Ce guide décrit [Abiding Word 0.5.4](https://github.com/pistio/abidingword/releases/tag/v0.5.4). Les captures proviennent de l’application de bureau ; certaines étapes d’installation diffèrent sous Windows et Linux. Les fonctions signalées comme *prévues* ne sont pas encore disponibles.
 >

@@ -44,6 +44,8 @@ O Abiding Word é um programa de computador para estudar a Bíblia com profundid
 - **O texto é seu.** Se ativar o assistente opcional, ele pode comentar e sugerir mudanças no que você escreve. Confira o que será enviado; nenhuma sugestão altera seu texto por conta própria. Veja [Prepare-se para ensinar](10-teaching.md).
 - **Seis idiomas:** English, Deutsch, 한국어, Français, Español e Português.
 
+**Novidades da versão 0.5.4:** POZETEK como método inicial e outros modelos selecionáveis e transferíveis nas configurações. Consulte [Pastas conectadas](05-library.md) para favoritos diretos e cópias off-line, [Configurações e backup](08-settings-updates-backups.md) para destinos WebDAV separados e conexão Joplin, e [Leitura da Bíblia](02-reading-the-bible.md) para navegar no documento original.
+
 > [!NOTE]
 > O guia se refere ao [Abiding Word 0.5.4](https://github.com/pistio/abidingword/releases/tag/v0.5.4). Recursos marcados como *planejados* ainda não estão disponíveis.
 >

@@ -96,6 +96,8 @@ Quelques options simples sont proposées à côté. **Mes notes personnelles** a
 
 Une fois les diapositives réalisées, **Enregistrer la présentation dans un fichier…** figure aussi dans les supports. Vous y retrouvez les mêmes possibilités d’export que dans la présentation : PowerPoint, PDF, feuillet de l’orateur, Markdown ou paquet de présentation.
 
+Pour une copie de texte modifiable que vous pourrez rouvrir dans Abiding Word, utilisez l'extension facultative **Markdown & Joplin** plutôt qu'une fiche pour les participants. Voir [Paramètres](08-settings-updates-backups.md). Vérifiez les notes privées du responsable avant tout transfert.
+
 ## L’assistant, si vous le souhaitez
 
 L’Assistant IA est **désactivé** tant que vous ne l’activez pas dans **Paramètres → Assistant IA** (voir [Paramètres](08-settings-updates-backups.md#ai-assistant)). Une fois activé, le bouton discret **💡 Aide IA** apparaît dans chaque partie de votre enseignement.

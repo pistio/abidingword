@@ -31,6 +31,20 @@ Votre **bibliothèque** rassemble vos livres, articles, notes de prédication et
 5. Choisissez le **genre** (livre, article, notes, prédication, cours, document) et indiquez si la source peut être partagée. Pour un livre acheté, choisissez par prudence la copie personnelle à ne pas partager.
 6. Confirmez l’ajout à la bibliothèque.
 
+## Utiliser des dossiers connectés (facultatif)
+
+Dans **Paramètres → Données et sauvegarde → Dossiers connectés**, choisissez **Connecter un dossier** et indiquez l'adresse WebDAV HTTPS, le nom d'utilisateur et un mot de passe d'application. Dans Nextcloud, copiez l'adresse WebDAV depuis Fichiers et créez un mot de passe d'application dans les paramètres de sécurité. La connexion peut servir aux sources, sauvegardes et au partage facultatif de l'espace.
+
+Dans la bibliothèque, ouvrez **Dossiers connectés** et choisissez un sous-dossier. **Utiliser ce dossier comme départ** définit le dossier de départ des Sources. Marquez un dossier par l'étoile pour l'ajouter aux **Favoris** (15 au maximum par connexion). Retrouvez-les directement sous **Dossiers connectés** dans le panneau Sources à droite. Retirer un favori demande confirmation et ne supprime pas le dossier.
+
+<p align="center">
+  <img src="../images/connected-folders.png" alt="Exemple de dossiers favoris dans Sources à droite ; noms fictifs." width="900">
+</p>
+
+*Exemple de dossiers favoris dans Sources à droite ; noms fictifs.*
+
+Choisissez **Enregistrer hors ligne et ouvrir** pour un fichier, ou sélectionnez jusqu'à dix fichiers sources et enregistrez la sélection. L'enregistrement se fait fichier par fichier avec indication de la progression. Les copies restent lisibles hors ligne ; les originaux du serveur ne sont pas modifiés par l'enregistrement. Pour une Bible, choisissez **Ajouter comme Bible…** et vérifiez l'édition, les versets reconnus et incertains ainsi que la licence avant de l'ajouter. Annuler ne change pas la bibliothèque biblique. Pour supprimer des fichiers distants, utilisez directement votre service WebDAV.
+
 ## Des livres pour le passage en cours
 
 Le volet **Sources** à droite répertorie les livres de votre bibliothèque qui traitent du passage ouvert à gauche et explique **pourquoi** ils sont proposés :
@@ -110,6 +124,8 @@ Dans la vue **Original** d’un **PDF**, les références reconnues sur la page 
 > Cette partie de l’application est récente et encore en cours de test. Les références figurant dans les en-têtes ou pieds de page, ainsi que dans du texte orienté de côté ou écrit de droite à gauche, ne sont volontairement pas cliquables.
 
 <a id="marking-your-books"></a>
+Dans l'affichage **Original** des PDF/EPUB, maintenez **Ctrl** et tournez la molette pour zoomer. Les commandes de zoom restent accessibles dans la liseuse.
+
 ## Annoter vos livres
 
 Annotez vos livres comme sur papier : surlignez une phrase, notez une idée dans la marge ou placez un signet. Vos marques sont conservées dans Abiding Word, jamais écrites dans vos fichiers.

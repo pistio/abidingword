@@ -139,6 +139,8 @@ Once you have made slides, **Save the presentation as a file…** is also in
 Materials: the same PowerPoint, PDF, speaker sheet, Markdown and delivery
 package as in the presentation itself.
 
+For an editable text copy that you can bring back into Abiding Word, use the optional **Markdown & Joplin** add-on instead of a participant handout. See [Settings → optional add-ons](08-settings-updates-backups.md). Review leader-only text before sending anything to a notebook.
+
 ## The assistant (optional)
 
 The AI Assistant is **off** until you turn it on in **Settings → AI

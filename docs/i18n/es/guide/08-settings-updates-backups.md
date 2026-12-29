@@ -46,6 +46,8 @@ La lectura, el estudio y la enseñanza no requieren conexión.
 
 La opción para **restablecer la distribución** devuelve los tres paneles a su tamaño y orden iniciales. Tus estudios y tu biblioteca quedan intactos.
 
+Confirma el restablecimiento de la disposición o cancélalo. Solo cambia la disposición de los paneles, no tus estudios ni fuentes.
+
 ## Traducciones de la Biblia
 
 <p align="center">
@@ -63,14 +65,15 @@ Busca y ordena tus libros y documentos, corrige sus datos, organízalos con cate
 
 ## Plantillas
 
-Una plantilla es una **estructura inicial reutilizable**. Configuración muestra dos tipos:
+Una plantilla es una estructura inicial. En **Configuración → Plantillas → Estudio bíblico** aparece **Estudio guiado de un pasaje bíblico** (POZETEK) de forma predeterminada. Selecciona otros métodos en **Otros métodos de estudio** y pulsa **Añadir a mi lista**. **Ocultar de mi lista** solo oculta el método al crear estudios; POZETEK y los estudios existentes se conservan. **Guardar como mi plantilla** crea una copia personal editable: apartados, títulos, indicaciones, orden, partes opcionales y esquema.
 
-- **Estudio bíblico**: los apartados con los que empieza un estudio. Para un pasaje: *Texto, Observaciones, Contexto, Significado, Teología, Aplicación*. Las plantillas incluidas no se pueden cambiar, pero **Guardar como mi plantilla** crea una copia propia. En ella puedes renombrar apartados, añadir indicaciones, ordenar con ▲ ▼, quitar apartados, marcarlos para **añadirlos después** en vez de crearlos al principio y asignarlos a una fase del **esquema** (*Texto, Comprensión, Teología, Aplicación, Público, Enseñanza*) o dejarlos fuera. Puedes usar los apartados que quieras, en el orden que prefieras.
-- **Enseñanza bíblica**: el tipo de enseñanza y los puntos, preguntas o pasos iniciales. Hay una plantilla incluida por tipo, que no se puede modificar. **Guardar como mi plantilla** crea una copia propia. También puedes crear una plantilla de enseñanza bíblica desde cero. En tu plantilla eliges el tipo y puedes añadir, nombrar, ordenar y quitar puntos o pasos, y asignar un tipo a cada paso.
+<p align="center">
+  <img src="../images/templates.png" alt="Plantillas — Otros métodos de estudio / Exportar… / Importar…" width="760">
+</p>
 
-Tus plantillas tienen las opciones **Editar**, **Duplicar** y **Eliminar…**. Las usas al iniciar un estudio o una enseñanza. Modificar o eliminar una plantilla no afecta a los estudios ni a las enseñanzas ya creados a partir de ella.
+**Transferir plantillas:** pulsa **Exportar…**, selecciona una o varias plantillas de estudio bíblico y elige **Guardar archivo…** para crear un archivo `.awstructure`. Comparte solo estructuras que tengas permiso para distribuir. En el otro equipo pulsa **Importar…**, abre el archivo, revisa nombres y apartados, marca las que quieras y confirma. Si un nombre ya existe, se añade con otro nombre; las plantillas incluidas se convierten en copias personales. Cancelar o Esc no añade nada. No se sustituye ningún estudio ni plantilla existente. Solo se incluye la estructura: no textos de estudio, texto bíblico, notas, citas ni libros.
 
-No son lo mismo que las **plantillas de iglesia** de una presentación, que definen sus colores, fuentes y logotipo. Esas se gestionan en la presentación.
+Las plantillas de **enseñanza bíblica** son independientes y organizan sermones, estudios en grupo o clases. Puedes editar copias propias; modificar o borrar una plantilla no altera estudios ni enseñanzas existentes. Las plantillas de presentación de la iglesia se gestionan en la presentación.
 
 ## Idioma
 
@@ -115,7 +118,22 @@ Pulsa **Guardar** para aplicar las opciones adicionales. La activación o desact
 
 ## Complementos opcionales
 
-Descarga el [complemento gratuito de Markdown y Joplin](https://github.com/pistio/abidingword/releases/download/v0.5.4/markdown-joplin.awplugin). En **Configuración → Complementos**, elige **Añadir complemento…** e instala el archivo. En Estudio o Enseñanza puedes guardar o abrir archivos Markdown editables, o conectar un cuaderno privado de Joplin. Las transferencias son manuales y las versiones distintas se conservan. Cierra el aviso de código copiado en Joplin antes de elegir **Buscar cuadernos** en Abiding Word. Al quitar el complemento, se conservan tus documentos y notas de Joplin. Instala este archivo en Abiding Word, no en Joplin. El Markdown editable funciona sin Joplin.
+Descarga el [complemento gratuito Markdown & Joplin](https://github.com/pistio/abidingword/releases/download/v0.5.4/markdown-joplin.awplugin) por separado.
+
+1. Abre **Configuración → Complementos → Añadir complemento…**, selecciona el archivo `.awplugin` y pulsa **Instalar complemento**. Instálalo en Abiding Word, no en Joplin.
+2. En un proyecto, estudio o enseñanza, utiliza las acciones **Markdown & Joplin → Guardar como Markdown…** o **Abrir archivo Markdown…**. No necesitas conectar Joplin para usar Markdown.
+3. Para Joplin, activa **Web Clipper** en Joplin Desktop, copia el token y guárdalo en **Configuración → Complementos → Conexión con Joplin** junto con el puerto mostrado en Joplin. Puedes abrir la misma configuración directamente en el panel Markdown & Joplin.
+4. En el proyecto, estudio o enseñanza pulsa **Conectar con Joplin → Buscar cuadernos**. Comprueba el mensaje de éxito o error, selecciona un cuaderno privado y confirma cada transferencia.
+
+Para recuperar una nota editada en Joplin, elige **Buscar notas → Vista previa de la nota → Importar nota**. Revisa la vista previa; se conservan las versiones diferentes.
+
+<p align="center">
+  <img src="../images/joplin-settings.png" alt="Ajustes de conexión Joplin antes de guardar el token." width="900">
+</p>
+
+*Ajustes de conexión Joplin antes de guardar el token.*
+
+Cada transferencia crea una nueva nota sin sustituir las anteriores. Es una transferencia manual de texto editable, no sincronización automática ni copia de seguridad completa; no incluye imágenes ni diseño. El token se guarda de forma segura en este equipo, fuera de las copias. Olvidar la conexión o retirar el complemento requiere confirmación y no borra tus documentos ni notas de Joplin.
 
 ## Datos y copia de seguridad
 
@@ -154,6 +172,16 @@ Recuperar una copia diaria no modifica los archivos importados. Si una cita anti
 La recuperación es local: no envía tus textos ni copias por Internet. Puedes llegar a los controles con **Tab** y activarlos con **Intro** o **Espacio**. En una ventana estrecha, desplaza el panel de recuperación para ver el aviso y los botones. El mensaje final también se puede desplazar si hace falta.
 
 La opción de **añadir el proyecto de ejemplo** incorpora *Example: Abiding in Christ — John 15:1–11*, en inglés. Muestra un estudio bíblico y cómo se convierte en un mensaje, un estudio bíblico en grupo y una lección interactiva. Solo se añade si lo pides, funciona sin conexión y puedes editarlo o borrarlo. Si ya existe, al pedirlo de nuevo no se añade otra copia.
+
+### Copias WebDAV y uso compartido opcional
+
+Conecta la cuenta una vez desde **Configuración → Datos y copia de seguridad → Carpetas conectadas** (consulta [Biblioteca](05-library.md)). Elige subcarpetas privadas distintas para copias y uso compartido.
+
+- **Copias de seguridad en WebDAV:** elige la conexión y **Carpeta para copias WebDAV → Elegir carpeta… → Usar esta carpeta**, confirma que la carpeta es privada y pulsa **Guardar copia en WebDAV**. Es una copia completa manual, no sincronización en directo. **Buscar copias** muestra las copias terminadas; descarga una y usa la restauración local tras revisar qué se reemplazará.
+- **Ubicación de guardado:** el trabajo siempre se guarda primero en este dispositivo. Para compartirlo entre tus dispositivos, elige conexión y **Carpeta para compartir el espacio de trabajo (opcional) → Elegir carpeta… → Usar esta carpeta**, confirma la carpeta privada y pulsa **Activar la sincronización con WebDAV**. Usa **Sincronizar ahora** para comprobar cambios. Revisa la versión compartida antes de abrirla; se guarda una copia local de recuperación antes de reemplazar el espacio. Los cambios distintos no se sobrescriben en silencio. Puedes volver al guardado solo local.
+- Cambiar la carpeta afecta a las operaciones futuras; los archivos antiguos no se mueven. Abiding Word crea sus propias subcarpetas. Las copias y el espacio compartido pueden incluir notas privadas y archivos importados, y no están cifrados por Abiding Word. Usa carpetas privadas con acceso controlado y conserva copias locales.
+
+Solo en Windows y Linux modernos compatibles. La versión antigua para Debian 12/Chromebook debe usarse sin conexión y con archivos locales de confianza.
 
 ## Acerca de esta instalación
 

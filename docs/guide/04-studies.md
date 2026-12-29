@@ -16,49 +16,19 @@ sermon, a group study, a lesson) is **Bible Teaching**: see
 ## Starting a study
 
 <p align="center">
-  <img src="images/new-study.png" alt="The new study form with the available study types." width="700">
+  <img src="images/new-study.png" alt="What would you like to study?" width="760">
 </p>
 
-1. Click **New study** (or use the form you see on the start page).
-2. Type what you want to study: a passage (`John 15:1-11`), a word (`abide`) or
-   a topic (`prayer`).
-3. Choose the kind of study:
+1. Click **New study** (or use the start-page form) and enter a passage, such as `John 15:1–11`.
+2. Keep **Passage study** and the **Guided Passage Study** template (POZETEK), then select **Create study**. POZETEK is the only built-in method shown by default.
+3. To study a person, word, whole book or topic, first open **Settings → Templates → Bible Study**, choose one under **Other study methods**, and select **Add to my list**. It is now available when creating a study. Hiding a method later does not delete existing studies.
+4. Choose **My template** when you have a personal template, or **More options → No template** to begin without one. You can also change the suggested title under **More options**.
 
-   | Kind | Starts with |
-   |---|---|
-   | **Passage study** | Text · Observations · Context · Meaning · Theology · Application |
-   | **Word study** | Word · Occurrences · Range of Meaning · Key Passages · Conclusions |
-   | **Topic** | Question / Topic · Key Passages · Main Themes · Conclusions · Application |
-   | **Teaching preparation** | A passage study, opened straight on its **Bible Teaching** side, ready to choose a sermon, group study or lesson |
+Start by observing people, place, time, events and text context; use Explanations for interpretation and Core for the central message. Add Personal application if needed.
 
-   Under **More options** you find more kinds (biblical theology, systematic
-   theology, no template, your own templates) and a title of your own.
-4. Click **Create study**.
+Each template supplies a starting structure, not the writing. The form previews its starting parts. Add optional parts when you need them; change a part’s place in the outline from its three-dot menu, or leave it outside the outline. To reuse a study’s shape, open its **Info** and choose **Save as my template**. The saved structure contains headings, hints, order and outline positions, not your writing, notes or passages. See [Settings and templates](08-settings-updates-backups.md) for sharing templates between computers.
 
-Each kind starts from a small **template**: a few headed parts, each with a
-short hint until you write in it. A line under the choices says what it
-starts with (*Starts with: Text · Observations · …*). The built-in templates
-are only a starting point: **Save as my template** in **Settings →
-Templates** gives you your own copy to change as you like. Parts you may want later (for a passage
-study: *Structure, Key Words, Related Scripture, Open Questions*) are offered
-when you click **Add a part** at the end of the study.
-
-When a later version words a built-in template more plainly (Word study's
-*Semantic Range* became *Range of Meaning* in v0.18.9), the parts of studies
-you already made are shown in the new wording, in your language. A heading
-or hint you wrote yourself is never changed.
-
-Each part can say where it belongs in the study's **outline** (*Text,
-Understanding, Theology, Application, Audience, Teaching*). The template says
-so to start with. You can change it in the part's options (**⋯ → Outline**),
-or choose *Not in the outline*. A part you add with your own heading belongs
-to no phase. It simply sits after the part before it.
-
-To use a study's shape again, open the study's **Info** and click **Save as my
-template**. The template keeps the parts, their headings and hints, their
-order and their places in the outline. Your writing, notes and passages stay
-in the study. Your template is then offered under *More options* when you
-start a study, and can be changed in **Settings → Templates**.
+For a sermon, group study or lesson, open or create a **Bible Teaching** within a study or project. You do not need to choose a separate teaching method when starting a Bible Study.
 
 ## Projects: keeping studies together
 

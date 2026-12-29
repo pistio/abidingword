@@ -33,6 +33,8 @@ O canal de desenvolvimento/teste é separado. Em versões configuradas para ele,
 
 Em **Organizar a mesa**, o botão **Redefinir disposição** devolve os três painéis aos tamanhos e à ordem iniciais. Estudos e biblioteca permanecem intactos.
 
+Confirme a redefinição do layout ou cancele. Isso altera somente a disposição dos painéis, não seus estudos nem fontes.
+
 ## Traduções da Bíblia
 
 <p align="center"><img src="../images/bible-texts.png" alt="Página de traduções com a Bíblia Livre adicionada" width="660"></p>
@@ -48,12 +50,15 @@ Encontre, ordene e corrija as informações dos seus livros e documentos, organi
 
 ## Modelos
 
-Um modelo é uma estrutura que você pode reutilizar.
+Um modelo é uma estrutura inicial. Em **Configurações → Modelos → Estudo bíblico**, **Estudo guiado de uma passagem bíblica** (POZETEK) aparece no início. Escolha outros métodos em **Outros métodos de estudo** e selecione **Adicionar à minha lista**. **Ocultar da minha lista** apenas oculta o método da lista de novos estudos. POZETEK e os estudos existentes permanecem. Com **Salvar como meu modelo**, crie uma cópia pessoal editável: seções, títulos, instruções, ordem, partes opcionais e esboço.
 
-- **Estudo bíblico:** define as seções iniciais, como texto, observações, contexto, sentido, teologia e aplicação. Os modelos fornecidos não podem ser editados, mas você pode salvá-los como modelo próprio. Na sua cópia, renomeie e remova seções, acrescente orientações, use **▲ ▼** para reordenar e escolha quais devem ficar disponíveis para adicionar depois. Indique a etapa do esboço: texto, compreensão, teologia, aplicação, público, ensino ou fora do esboço.
-- **Ensino bíblico:** define o tipo de ensino e seus pontos, perguntas ou etapas. Há um modelo fornecido por tipo. Faça uma cópia própria ou comece do zero. Na cópia, defina o tipo; acrescente, nomeie, ordene ou remova pontos e etapas; e indique o tipo de cada etapa.
+<p align="center">
+  <img src="../images/templates.png" alt="Modelos — Outros métodos de estudo / Exportar… / Importar…" width="760">
+</p>
 
-Seus modelos podem ser editados, duplicados ou excluídos. Mudar um modelo não altera os estudos ou ensinos já criados a partir dele. Modelos para o visual dos slides, com cores, fontes e logotipo, são separados: ficam entre os modelos da igreja na apresentação.
+**Transferir modelos:** selecione **Exportar…**, marque um ou vários modelos de estudo bíblico e escolha **Salvar arquivo…** para criar um arquivo `.awstructure`. Compartilhe apenas estruturas que tenha permissão para distribuir. No outro dispositivo, selecione **Importar…**, abra o arquivo, revise nomes e partes, escolha os modelos desejados e confirme. Nomes já utilizados recebem outro nome; modelos incluídos tornam-se cópias pessoais. Cancelar ou Esc não adiciona nada. Nenhum estudo nem modelo existente é substituído. O arquivo contém somente a estrutura, sem textos de estudo, texto bíblico, notas, citações ou livros.
+
+Os modelos de **ensino bíblico** são separados e organizam sermões, estudos em grupo ou aulas. Crie e edite suas próprias cópias. Alterar ou excluir um modelo não modifica estudos ou ensinos existentes. Modelos de design de slides da igreja são gerenciados na apresentação.
 
 ## Idioma
 
@@ -84,7 +89,22 @@ Salve as opções adicionais. Ativar ou desativar o assistente, escolher o servi
 
 ## Complementos opcionais
 
-Baixe o [complemento gratuito Markdown e Joplin](https://github.com/pistio/abidingword/releases/download/v0.5.4/markdown-joplin.awplugin). Em **Configurações → Plugins**, escolha **Adicionar complemento…** e instale o arquivo. Em Estudo ou Ensino, salve ou abra arquivos Markdown editáveis ou conecte um caderno privado do Joplin. As transferências são manuais e versões diferentes são preservadas. Feche a mensagem de token copiado no Joplin antes de escolher **Buscar cadernos** no Abiding Word. Ao remover o complemento, seus documentos e notas do Joplin permanecem intactos. Instale o arquivo no Abiding Word, e não no Joplin. O Markdown editável funciona sem o Joplin.
+Baixe separadamente o [complemento gratuito Markdown & Joplin](https://github.com/pistio/abidingword/releases/download/v0.5.4/markdown-joplin.awplugin).
+
+1. Abra **Configurações → Plugins → Adicionar complemento…**, selecione o arquivo `.awplugin` e escolha **Instalar extensão**. Instale no Abiding Word, não no Joplin.
+2. No projeto, estudo ou ensino, use as ações **Markdown & Joplin → Salvar como Markdown…** ou **Abrir arquivo Markdown…**. Não é necessário conectar o Joplin para usar Markdown.
+3. Para Joplin, ative o **Web Clipper** no Joplin Desktop, copie o token e salve em **Configurações → Plugins → Conexão com o Joplin**, com a porta exibida no Joplin. A mesma configuração de conexão fica disponível diretamente no painel Markdown & Joplin.
+4. No projeto, estudo ou ensino, escolha **Conectar ao Joplin → Buscar cadernos**. Verifique a mensagem de sucesso ou erro, selecione um caderno privado e confirme cada transferência.
+
+Para recuperar uma nota editada no Joplin, selecione **Buscar notas → Prévia da nota → Importar nota**. Confira a prévia; as versões divergentes são preservadas.
+
+<p align="center">
+  <img src="../images/joplin-settings.png" alt="Configurações da conexão Joplin antes de salvar o token." width="900">
+</p>
+
+*Configurações da conexão Joplin antes de salvar o token.*
+
+Cada transferência cria uma nova nota sem substituir as anteriores. É uma transferência manual de texto editável, não sincronização automática nem backup completo; imagens e diagramação não são incluídas. O token é guardado com segurança neste computador, fora dos backups. Esquecer a conexão ou remover o complemento exige confirmação e não apaga seus documentos nem notas do Joplin.
 
 ## Dados e cópia de segurança
 
@@ -123,6 +143,16 @@ A restauração diária não altera arquivos importados. Se uma citação antiga
 A recuperação é local: não envia texto nem backup à internet. Use **Tab** para percorrer as opções e **Enter** ou **Espaço** para acioná-las. Em janela estreita, role o painel e, se necessário, a mensagem final para ver os avisos e botões.
 
 A opção de adicionar o projeto de exemplo inclui *Example: Abiding in Christ — John 15:1–11*, com um estudo e exemplos de como transformá-lo em mensagem, estudo em grupo e aula interativa, em inglês. Só é incluído a pedido, funciona sem internet e pode ser editado ou apagado. Pedir novamente com o projeto presente não cria duplicata.
+
+### Backups WebDAV e compartilhamento opcional do espaço de trabalho
+
+Conecte sua conta uma vez em **Configurações → Dados e cópia de segurança → Pastas conectadas** (consulte [Biblioteca](05-library.md)). Use subpastas privadas diferentes para backups e compartilhamento.
+
+- **Backups no WebDAV:** selecione a conexão e **Pasta dos backups WebDAV → Escolher pasta… → Usar esta pasta**, confirme que a pasta é privada e escolha **Fazer backup no WebDAV**. É um backup completo manual, não sincronização em tempo real. **Buscar backups** lista backups concluídos; baixe um e use a restauração local após revisar o que será substituído.
+- **Local de armazenamento:** o trabalho sempre é salvo primeiro neste dispositivo. Para compartilhar entre seus dispositivos, escolha a conexão e **Pasta da sincronização opcional do espaço de trabalho → Escolher pasta… → Usar esta pasta**, confirme a pasta privada e selecione **Ativar a sincronização pelo WebDAV**. Use **Sincronizar agora** para verificar alterações. Revise uma versão compartilhada antes de abrir; uma cópia local de recuperação é feita antes da substituição. Edições divergentes não são sobrescritas em silêncio. Você pode voltar a salvar somente neste dispositivo.
+- Mudar a pasta vale para operações futuras; arquivos antigos não são movidos. Abiding Word cria suas próprias subpastas. Cópias e espaço compartilhado podem incluir notas privadas e arquivos importados, e não são criptografados pelo Abiding Word. Use pastas privadas com acesso controlado e mantenha backups locais.
+
+Somente para Windows e Linux modernos compatíveis. A edição antiga Debian 12/Chromebook deve funcionar off-line com arquivos locais confiáveis.
 
 ## Sobre esta instalação
 

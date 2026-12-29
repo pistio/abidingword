@@ -15,6 +15,8 @@ Read with your Bible, notes and sources side by side. Keep track of what you fou
 
 **[Free optional Markdown & Joplin add-on](https://github.com/pistio/abidingword/releases/download/v0.5.4/markdown-joplin.awplugin)** · Download separately; import editable Markdown or connect to a private Joplin notebook.
 
+**0.5.4:** favourite folders are now one click away, templates can be shared, and optional WebDAV backup and Joplin settings are clearer.
+
 **The complete Bible study and teaching app is free and will remain free.** Existing free capabilities will not move behind a paywall. Future improvements to the core study and teaching tools will also remain free.
 
 Optional plugins and separately licensed Bible translations and reference resources may be offered for purchase in the future. They will be clearly identified and priced separately, and are not required to use the complete free app.

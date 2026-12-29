@@ -25,6 +25,20 @@ In deiner **Bibliothek** liegen eigene Bücher, Artikel, Predigtnotizen und Doku
 Öffne **Quellen hinzufügen** im Quellenbereich oder in der Bibliothek und wähle eine Datei. Die App liest sie und zeigt eine Vorschau mit Dateityp, Seitenzahl, lesbarem Text und erkannten Verweisen. Prüfe **Titel**, **Verfasser** und **Sprache**. Die Sprache bestimmt mit, wie *Joh 3,16* oder *John 3:16* verstanden wird. Wähle den **Quellentyp** (Buch, Artikel, Notizen, Predigt, Vortrag, Dokument) und ob die Quelle weitergegeben werden darf. Bei gekauften Büchern ist *Eigene Kopie, nicht weitergeben* die sichere Wahl. Bestätige anschließend das Hinzufügen.
 
 
+## Verbundene Ordner nutzen (optional)
+
+Unter **Einstellungen → Daten und Sicherung → Verbundene Ordner** wähle **Ordner verbinden** und gib die HTTPS-WebDAV-Adresse, den Benutzernamen und ein App-Passwort ein. In Nextcloud kopierst du die Adresse aus Dateien und erstellst in den Sicherheitseinstellungen ein App-Passwort. Dieselbe Verbindung dient Quellen, Sicherungen und optionaler Synchronisierung.
+
+Öffne in der Bibliothek **Verbundene Ordner** und navigiere zum Unterordner. **Diesen Ordner als Startordner wählen** legt den Startordner für Quellen fest. Markiere Ordner mit dem Stern als **Favoriten** (höchstens 15 pro Verbindung). Sie erscheinen direkt unter **Verbundene Ordner** in der rechten Quellenspalte. Das Entfernen eines Favoriten erfordert Bestätigung und löscht den Ordner nicht.
+
+<p align="center">
+  <img src="../images/connected-folders.png" alt="Beispiel für Ordnerfavoriten in der rechten Quellenspalte; fiktive Namen." width="900">
+</p>
+
+*Beispiel für Ordnerfavoriten in der rechten Quellenspalte; fiktive Namen.*
+
+Wähle **Offline speichern und öffnen** oder markiere bis zu zehn Quelldateien und speichere die Auswahl. Die Dateien werden einzeln gespeichert; der Fortschritt wird angezeigt. Kopien sind offline verfügbar, Serveroriginale werden dabei nicht geändert. Für eine Bibeldokumentdatei wähle **Als Bibel hinzufügen…** und prüfe Ausgabe, erkannte und unsichere Verse sowie Lizenz vor dem Hinzufügen. Abbrechen ändert die Bibelliste nicht. Lösche Serverdateien nur direkt in deinem WebDAV-Dienst.
+
 ## Bücher zur aufgeschlagenen Bibelstelle
 
 Rechts zeigt **Quellen**, weshalb ein Buch zur Stelle passt. *Erwähnt Johannes 15,5* heißt, dass es den Vers zitiert oder darauf verweist. *Abschnitt zu Johannes 15,1–11* heißt, dass die Stelle in einer Überschrift genannt wird. *S. 12* oder *¶ 1* gibt Seite bzw. Absatz an. Übereinstimmende Überschriften stehen zuerst. Öffne das Buch direkt dort oder springe über die kleinen Zusatzzeilen zu weiteren Treffern im selben Buch. Die App stützt sich auf tatsächliche Verweise; sie rät nicht, was thematisch passen könnte.
@@ -61,6 +75,8 @@ Der Umschalter steht für PDF, EPUB und Word bereit. Die Datei selbst bleibt unv
 Sicher erkannte Bibelverweise sind auch im PDF-Original anklickbar. Kopf- und Fußzeilen, gedrehter und rechtsläufiger Text bleiben absichtlich ausgenommen. Die Suche öffnet die passende Seite und markiert das Wort, wenn die Position eindeutig ist. Reine Bildseiten melden, dass kein nativer Text verfügbar ist. Die App merkt sich für jedes Buch die zuletzt verwendete Ansicht.
 
 <a id="marking-your-books"></a>
+
+In der **Originalansicht** von PDF/EPUB kannst du mit **Strg + Mausrad** zoomen; die Schaltflächen im Lesebereich bleiben verfügbar.
 
 ## Bücher markieren
 
