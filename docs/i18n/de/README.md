@@ -15,7 +15,7 @@ Lies die Bibel, halte deine Notizen fest und ziehe deine Quellen heran, ohne zwi
 
 **[Für Windows 11 x64 herunterladen](https://github.com/pistio/abidingword/releases/latest/download/Abiding-Word_latest_x64-setup.exe)** · [Linux-Downloads](#linux-downloads) · [Handbuch lesen](guide/README.md) · [Rückmeldung geben](#abiding-word-mitgestalten)
 
-**[Kostenlose optionale Markdown- und Joplin-Erweiterung](https://github.com/pistio/abidingword/releases/download/v0.5.3/markdown-joplin.awplugin)** · Separat herunterladen; bearbeitbare Markdown-Dateien importieren oder ein privates Joplin-Notizbuch verbinden.
+**[Kostenlose optionale Markdown- und Joplin-Erweiterung](https://github.com/pistio/abidingword/releases/download/v0.5.4/markdown-joplin.awplugin)** · Separat herunterladen; bearbeitbare Markdown-Dateien importieren oder ein privates Joplin-Notizbuch verbinden.
 
 **Abiding Word ist und bleibt eine vollwertige, kostenlose App für Bibelstudium und Lehre.** Bestehende kostenlose Funktionen werden nicht kostenpflichtig. Auch künftige Verbesserungen der zentralen Werkzeuge zum Studieren und Lehren bleiben kostenlos.
 
@@ -63,7 +63,7 @@ Lesen, Studieren und die Vorbereitung von Lehreinheiten funktionieren im Kern of
 > [!WARNING]
 > **0.5.1 · Kompatibilitätsversion für Debian 12: Die WebKitGTK-Komponente des Systems erhält keine Sicherheitsupdates mehr von Debian.** Diese Version ist eine Ausweichmöglichkeit und nicht für den regelmäßigen Gebrauch empfohlen. Wenn du sie dennoch nutzt, arbeite offline mit vertrauenswürdigen lokalen Dateien und lass optionale Online-Funktionen ausgeschaltet. Nutze nach Möglichkeit ein unterstütztes System. Lies vor dem [Download für Debian 12 oder Chromebook-Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.1-linux#debian-12-and-chromebook-linux-compatibility) den [Sicherheitshinweis von Debian](https://lists.debian.org/debian-security-announce/2026/msg00142.html).
 
-Die Linux-Downloads sind für x86-64 vorgesehen. Updates werden manuell installiert. [Installationshinweise und Prüfsummen](https://github.com/pistio/abidingword/releases/tag/v0.5.3-linux).
+Die Linux-Downloads sind für x86-64 vorgesehen. Updates werden manuell installiert. [Installationshinweise und Prüfsummen](https://github.com/pistio/abidingword/releases/tag/v0.5.4-linux).
 
 ## Abiding Word mitgestalten
 
@@ -73,7 +73,7 @@ Wenn du mit Abiding Word eine Unterrichtseinheit, eine Predigt oder deine eigene
 
 Wenn du die weitere Arbeit mitfinanzieren möchtest, kannst du [Abiding Word auf Ko-fi unterstützen](https://ko-fi.com/pistio). Die App bleibt in jedem Fall kostenlos.
 
-[Handbuch](guide/README.md) · [Versionshinweise für Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.3) · [Versionshinweise für Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.3-linux) · [Bibelausgaben und Rechtehinweise](bible-editions.md)
+[Handbuch](guide/README.md) · [Versionshinweise für Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.4) · [Versionshinweise für Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.4-linux) · [Bibelausgaben und Rechtehinweise](bible-editions.md)
 
 In diesem öffentlichen Repository findest du Downloads, Dokumentation und die Möglichkeit, Rückmeldung zu geben. Die Entwicklung der App findet getrennt davon statt.
 

@@ -18,7 +18,7 @@ Os atalhos dão acesso a atualizações, aparência, textos bíblicos, fontes, m
 
 No Windows, use **Configurações → Atualizações** para verificar se há uma nova versão. No Linux, as atualizações são manuais. Faça um backup do seu trabalho antes de atualizar.
 
-[Notas da versão para Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.3) · [Notas da versão para Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.3-linux)
+[Notas da versão para Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.4) · [Notas da versão para Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.4-linux)
 
 O canal de desenvolvimento/teste é separado. Em versões configuradas para ele, **Configurações → Atualizações** permite verificar se há uma nova versão de teste. A versão estável não altera esse canal. Os principais recursos de leitura, estudo e ensino funcionam sem internet.
 
@@ -84,7 +84,7 @@ Salve as opções adicionais. Ativar ou desativar o assistente, escolher o servi
 
 ## Complementos opcionais
 
-Baixe o [complemento gratuito Markdown e Joplin](https://github.com/pistio/abidingword/releases/download/v0.5.3/markdown-joplin.awplugin). Em **Configurações → Plugins**, escolha **Adicionar complemento…** e instale o arquivo. Em Estudo ou Ensino, salve ou abra arquivos Markdown editáveis ou conecte um caderno privado do Joplin. As transferências são manuais e versões diferentes são preservadas. Feche a mensagem de token copiado no Joplin antes de escolher **Buscar cadernos** no Abiding Word. Ao remover o complemento, seus documentos e notas do Joplin permanecem intactos. Instale o arquivo no Abiding Word, e não no Joplin. O Markdown editável funciona sem o Joplin.
+Baixe o [complemento gratuito Markdown e Joplin](https://github.com/pistio/abidingword/releases/download/v0.5.4/markdown-joplin.awplugin). Em **Configurações → Plugins**, escolha **Adicionar complemento…** e instale o arquivo. Em Estudo ou Ensino, salve ou abra arquivos Markdown editáveis ou conecte um caderno privado do Joplin. As transferências são manuais e versões diferentes são preservadas. Feche a mensagem de token copiado no Joplin antes de escolher **Buscar cadernos** no Abiding Word. Ao remover o complemento, seus documentos e notas do Joplin permanecem intactos. Instale o arquivo no Abiding Word, e não no Joplin. O Markdown editável funciona sem o Joplin.
 
 ## Dados e cópia de segurança
 

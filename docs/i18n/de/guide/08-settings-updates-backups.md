@@ -18,7 +18,7 @@ Jeder Bereich hat eine Zeile mit Namen und Status. Klicke darauf oder drücke **
 
 Unter Windows nutzt du **Einstellungen → Updates → Nach Updates suchen**. Unter Linux installierst du Updates manuell. Sichere deine Arbeit vor einem Upgrade.
 
-[Versionshinweise für Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.3) · [Versionshinweise für Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.3-linux)
+[Versionshinweise für Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.4) · [Versionshinweise für Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.4-linux)
 
 **Entwicklung/Test** ist ein eigener Kanal. In den dafür vorgesehenen Testversionen prüfst du über **Einstellungen → Updates → Nach Updates suchen**, ob eine neuere Testversion vorliegt. Die stabile Veröffentlichung ändert an diesem Kanal nichts. Lesen, Studieren und Lehrvorbereitung erfordern im Kern keine Internetverbindung.
 
@@ -83,7 +83,7 @@ Speichere Änderungen an den Extras ausdrücklich. Assistent-Status, Dienstwahl,
 
 ## Optionale Erweiterungen
 
-Lade die kostenlose [Markdown- und Joplin-Erweiterung](https://github.com/pistio/abidingword/releases/download/v0.5.3/markdown-joplin.awplugin) herunter. Wähle in **Einstellungen → Plugins** die Option **Erweiterung hinzufügen…** und installiere die Datei. In Studium und Lehrvorbereitung kannst du Markdown-Dateien speichern oder öffnen oder ein privates Joplin-Notizbuch verbinden. Die Übertragung erfolgt manuell; unterschiedliche Versionen bleiben erhalten. Schließe in Joplin nach dem Kopieren des Tokens die Meldung, bevor du in Abiding Word **Notizbücher suchen** wählst. Beim Entfernen der Erweiterung bleiben deine Dokumente und Joplin-Notizen erhalten. Installiere diese Datei in Abiding Word, nicht in Joplin. Bearbeitbares Markdown funktioniert auch ohne Joplin.
+Lade die kostenlose [Markdown- und Joplin-Erweiterung](https://github.com/pistio/abidingword/releases/download/v0.5.4/markdown-joplin.awplugin) herunter. Wähle in **Einstellungen → Plugins** die Option **Erweiterung hinzufügen…** und installiere die Datei. In Studium und Lehrvorbereitung kannst du Markdown-Dateien speichern oder öffnen oder ein privates Joplin-Notizbuch verbinden. Die Übertragung erfolgt manuell; unterschiedliche Versionen bleiben erhalten. Schließe in Joplin nach dem Kopieren des Tokens die Meldung, bevor du in Abiding Word **Notizbücher suchen** wählst. Beim Entfernen der Erweiterung bleiben deine Dokumente und Joplin-Notizen erhalten. Installiere diese Datei in Abiding Word, nicht in Joplin. Bearbeitbares Markdown funktioniert auch ohne Joplin.
 
 ## Daten und Sicherung
 

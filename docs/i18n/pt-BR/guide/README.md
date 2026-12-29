@@ -45,6 +45,6 @@ O Abiding Word é um programa de computador para estudar a Bíblia com profundid
 - **Seis idiomas:** English, Deutsch, 한국어, Français, Español e Português.
 
 > [!NOTE]
-> O guia se refere ao [Abiding Word 0.5.3](https://github.com/pistio/abidingword/releases/tag/v0.5.3). Recursos marcados como *planejados* ainda não estão disponíveis.
+> O guia se refere ao [Abiding Word 0.5.4](https://github.com/pistio/abidingword/releases/tag/v0.5.4). Recursos marcados como *planejados* ainda não estão disponíveis.
 >
-> [Notas da versão para Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.3) · [Notas da versão para Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.3-linux)
+> [Notas da versão para Windows](https://github.com/pistio/abidingword/releases/tag/v0.5.4) · [Notas da versão para Linux](https://github.com/pistio/abidingword/releases/tag/v0.5.4-linux)

@@ -35,7 +35,7 @@ stays behind, exactly as you left it. Close them with **Cancel**/**Back** or
 
 On Windows, use **Settings → Updates → Check for updates**. Linux updates are manual. Back up your work before upgrading.
 
-[Windows release notes](https://github.com/pistio/abidingword/releases/tag/v0.5.3) · [Linux release notes](https://github.com/pistio/abidingword/releases/tag/v0.5.3-linux)
+[Windows release notes](https://github.com/pistio/abidingword/releases/tag/v0.5.4) · [Linux release notes](https://github.com/pistio/abidingword/releases/tag/v0.5.4-linux)
 
 **Development/Test** is separate. In builds configured for that channel, **Settings → Updates → Check for updates** checks for a newer test version. Nothing changes in that channel as a result of the Stable release.
 
@@ -221,7 +221,7 @@ service, keeping a key and checking the connection save by themselves.)
 
 ## Optional add-ons
 
-Download the free [Markdown & Joplin add-on](https://github.com/pistio/abidingword/releases/download/v0.5.3/markdown-joplin.awplugin). In **Settings → Plugins**, choose **Add an add-on…** and install the downloaded file. In Study or Teaching, save or open editable Markdown files or connect to a private Joplin notebook. Joplin transfers are manual; differing versions are preserved. In Joplin, close the token-copied message before choosing **Find notebooks** in Abiding Word. Removing the add-on keeps your documents and Joplin notes. Install this file in Abiding Word, not in Joplin. Editable Markdown works without Joplin.
+Download the free [Markdown & Joplin add-on](https://github.com/pistio/abidingword/releases/download/v0.5.4/markdown-joplin.awplugin). In **Settings → Plugins**, choose **Add an add-on…** and install the downloaded file. In Study or Teaching, save or open editable Markdown files or connect to a private Joplin notebook. Joplin transfers are manual; differing versions are preserved. In Joplin, close the token-copied message before choosing **Find notebooks** in Abiding Word. Removing the add-on keeps your documents and Joplin notes. Install this file in Abiding Word, not in Joplin. Editable Markdown works without Joplin.
 
 ## Data and backup
 
